@@ -1,0 +1,353 @@
+[
+  {
+    "id": "workflow-dose",
+    "title": "Make the note fit the prescription",
+    "text": "Check the medicine, dose and frequency in the copied note. Edit only when needed.",
+    "reference": "kkm-guide",
+    "topics": [
+      "Workflow"
+    ],
+    "kind": "Workflow"
+  },
+  {
+    "id": "workflow-response",
+    "title": "Make the response meaningful",
+    "text": "If the patient needs reinforcement, replace “Patient understood” with the finding and the next step.",
+    "reference": "kkm-guide",
+    "topics": [
+      "Workflow"
+    ],
+    "kind": "Workflow"
+  },
+  {
+    "id": "workflow-followup",
+    "title": "Leave a next step",
+    "text": "Record unresolved issues and arrange repeat counselling when understanding remains incomplete.",
+    "reference": "kkm-guide",
+    "topics": [
+      "Workflow"
+    ],
+    "kind": "Workflow"
+  },
+  {
+    "id": "workflow-access",
+    "title": "Accessible does not always mean usable",
+    "text": "For a patient with visual impairment, confirm they can use the supplied Braille or QR label.",
+    "reference": "kkm-guide",
+    "topics": [
+      "Accessibility"
+    ],
+    "kind": "Workflow"
+  },
+  {
+    "id": "workflow-caregiver",
+    "title": "Include the person helping at home",
+    "text": "Where appropriate, involve the caregiver and check their understanding too.",
+    "reference": "kkm-guide",
+    "topics": [
+      "Accessibility"
+    ],
+    "kind": "Workflow"
+  },
+  {
+    "id": "workflow-language",
+    "title": "Start with the patient’s needs",
+    "text": "Adapt explanations to the patient’s language, communication needs and level of understanding.",
+    "reference": "kkm-guide",
+    "topics": [
+      "Accessibility"
+    ],
+    "kind": "Workflow"
+  },
+  {
+    "id": "fukkm-match",
+    "title": "FUKKM: match the formulation",
+    "text": "Check generic name, strength and dosage form before using a formulary dose. Similar names can describe different products.",
+    "reference": "fukkm",
+    "topics": [
+      "Formulary"
+    ],
+    "kind": "Reference"
+  },
+  {
+    "id": "fukkm-indication",
+    "title": "Check the indication too",
+    "text": "FUKKM dosage and prescribing restrictions may depend on the indication. Check the exact entry.",
+    "reference": "fukkm",
+    "topics": [
+      "Formulary"
+    ],
+    "kind": "Reference"
+  },
+  {
+    "id": "fukkm-live",
+    "title": "Use the live formulary",
+    "text": "Check the official online FUKKM when a saved copy differs. Counselr does not mirror the full formulary.",
+    "reference": "fukkm",
+    "topics": [
+      "Formulary"
+    ],
+    "kind": "Reference"
+  },
+  {
+    "id": "fukkm-guide",
+    "title": "Use the current formulary guide",
+    "text": "The 2025 fourth edition replaces the 2012 formulary guideline. Keep the two editions distinct in references.",
+    "reference": "fukkm-guide",
+    "topics": [
+      "Formulary"
+    ],
+    "kind": "Reference"
+  },
+  {
+    "id": "nag-live",
+    "title": "NAG is a live reference",
+    "text": "Check NAG Online for the current infection-specific recommendation instead of relying on an old downloaded regimen.",
+    "reference": "nag",
+    "topics": [
+      "TB & infections"
+    ],
+    "kind": "Reference"
+  },
+  {
+    "id": "dmtac-progress",
+    "title": "Follow up the problem, not just the medicine",
+    "text": "At the next DMTAC visit, reassess the previous care plan and record whether the identified issue improved.",
+    "reference": "dmtac",
+    "topics": [
+      "Insulin & diabetes"
+    ],
+    "kind": "Workflow"
+  },
+  {
+    "id": "dmtac-phis",
+    "title": "A useful PHIS reference",
+    "text": "DMTAC Protocol 2022 includes PHIS documentation in Appendix 6 and session checklists in Appendix 8.",
+    "reference": "dmtac",
+    "topics": [
+      "Insulin & diabetes"
+    ],
+    "kind": "Reference"
+  },
+  {
+    "id": "dmtac-data",
+    "title": "Bring the glucose story into the session",
+    "text": "Review glucose records, adherence and medicine knowledge alongside relevant monitoring results.",
+    "reference": "dmtac",
+    "topics": [
+      "Insulin & diabetes"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "dm-target",
+    "title": "Use the patient’s target",
+    "text": "Glycaemic targets are individualised. Avoid copying a standard target into every patient’s note.",
+    "reference": "dm-cpg",
+    "topics": [
+      "Insulin & diabetes"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "dm-lifestyle",
+    "title": "Medication is one part of diabetes care",
+    "text": "Include practical diet and physical-activity advice suited to the patient’s circumstances.",
+    "reference": "dm-cpg",
+    "topics": [
+      "Insulin & diabetes"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "tb-adherence",
+    "title": "TB: agree on treatment support",
+    "text": "Confirm the prescribed regimen, expected duration and how adherence will be supported. Address barriers early.",
+    "reference": "tb-cpg",
+    "topics": [
+      "TB & infections"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "tb-warning",
+    "title": "TB: teach the warning signs",
+    "text": "Jaundice or new visual symptoms during TB therapy need prompt assessment. Link the advice to the medicines actually prescribed.",
+    "reference": "tb-cpg",
+    "topics": [
+      "TB & infections"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "tb-interaction",
+    "title": "Rifamycins need an interaction check",
+    "text": "Review other medicines when rifamycin treatment is started or stopped, including contraceptives and anticoagulants.",
+    "reference": "tb-cpg",
+    "topics": [
+      "TB & infections"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "methadone-missed",
+    "title": "Methadone: report missed doses",
+    "text": "Ask patients to contact the service after missed doses or vomiting; they should not replace doses themselves.",
+    "reference": "methadone-dispensing",
+    "topics": [
+      "Methadone"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "methadone-records",
+    "title": "Methadone: close the communication loop",
+    "text": "Record attendance, the dose supplied and relevant communication with the treating team.",
+    "reference": "methadone-dispensing",
+    "topics": [
+      "Methadone"
+    ],
+    "kind": "Workflow"
+  },
+  {
+    "id": "rmtac-date",
+    "title": "Check the edition before using a protocol",
+    "text": "The linked RMTAC protocol is the 2015 service reference. Check current KKM, GINA and GOLD recommendations for treatment decisions.",
+    "reference": "rmtac",
+    "topics": [
+      "Inhalers"
+    ],
+    "kind": "Reference"
+  },
+  {
+    "id": "gina-demonstrate",
+    "title": "Ask “show me”, not only “do you know?”",
+    "text": "Observe inhaler use, correct the error, then recheck technique with the device-specific checklist.",
+    "reference": "gina",
+    "topics": [
+      "Inhalers"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "gina-check-first",
+    "title": "Check technique before stepping up",
+    "text": "Poor control may reflect technique or adherence problems. Review both before attributing symptoms to treatment failure.",
+    "reference": "gina",
+    "topics": [
+      "Inhalers"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "gina-role",
+    "title": "Explain each asthma inhaler’s role",
+    "text": "Clarify the prescribed ICS-containing regimen and which inhaler is used for relief. Do not infer the role from colour alone.",
+    "reference": "gina",
+    "topics": [
+      "Inhalers"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "gina-action",
+    "title": "An action plan must be usable",
+    "text": "Check that the patient has an understandable written, digital or pictorial asthma plan for worsening symptoms.",
+    "reference": "gina",
+    "topics": [
+      "Inhalers"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "gina-reliever",
+    "title": "Reliever advice depends on the regimen",
+    "text": "Check age, product and prescribed action plan before discussing daily reliever limits; one number does not fit every inhaler.",
+    "reference": "gina",
+    "topics": [
+      "Inhalers"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "gold-coaching",
+    "title": "COPD: turn advice into a skill",
+    "text": "Ask the patient to practise how they will respond to worsening symptoms, using their individual action plan.",
+    "reference": "gold",
+    "topics": [
+      "Inhalers"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "gold-contact",
+    "title": "COPD: who should they call?",
+    "text": "Check that the worsening-symptom plan includes actions and contact details for help.",
+    "reference": "gold",
+    "topics": [
+      "Inhalers"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "gold-prevention",
+    "title": "COPD counselling extends beyond inhalers",
+    "text": "Discuss smoking or exposure reduction, recommended vaccination and suitable physical activity.",
+    "reference": "gold",
+    "topics": [
+      "Inhalers",
+      "Smoking cessation"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "ndmaps-technique",
+    "title": "Nicotine gum is not ordinary chewing gum",
+    "text": "Use slow chew-and-park technique. Hiccups or indigestion may improve when the technique is corrected.",
+    "reference": "ndmaps",
+    "topics": [
+      "Smoking cessation"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "ndmaps-products",
+    "title": "Ask about vaping as well as smoking",
+    "text": "The 2026 NDMaPS protocol includes vaping and heated tobacco. Ask about all nicotine products when planning support.",
+    "reference": "ndmaps",
+    "topics": [
+      "Smoking cessation"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "ndmaps-review",
+    "title": "A quit attempt needs follow-up",
+    "text": "Review withdrawal, adverse effects, triggers and barriers alongside medicine adherence and technique.",
+    "reference": "ndmaps",
+    "topics": [
+      "Smoking cessation"
+    ],
+    "kind": "Workflow"
+  },
+  {
+    "id": "cdc-water",
+    "title": "Nasal rinsing: water quality matters",
+    "text": "Use distilled, sterile, or boiled and cooled water. Untreated tap water is unsuitable for sinus irrigation.",
+    "reference": "cdc-rinse",
+    "topics": [
+      "Drops & ENT"
+    ],
+    "kind": "Counselling"
+  },
+  {
+    "id": "seebri-capsule",
+    "title": "Seebri capsules are for inhalation",
+    "text": "Check that the patient loads the capsule into the correct device and does not swallow it.",
+    "reference": "seebri-smPC",
+    "topics": [
+      "Inhalers"
+    ],
+    "kind": "Counselling"
+  }
+]

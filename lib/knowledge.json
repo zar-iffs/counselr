@@ -1,0 +1,319 @@
+[
+  {
+    "id": "kkm-guide",
+    "title": "KKM Medication Counselling Guideline",
+    "edition": "Fourth edition · 2025",
+    "publisher": "KKM",
+    "topics": [
+      "Workflow",
+      "Accessibility",
+      "Documentation",
+      "Topical",
+      "Methadone"
+    ],
+    "url": "https://pharmacy.moh.gov.my/en/documents/garis-panduan-kaunseling-ubat-ubatan-edisi-keempat-2025.html",
+    "checked": "24 Oct 2026",
+    "coverage": "Service workflow and documentation; incorporates the earlier virtual, topical and methadone counselling guides.",
+    "points": [
+      "Adapt counselling to the patient’s understanding and communication needs.",
+      "Assess understanding, record the session and arrange reinforcement or follow-up when needed.",
+      "For visual impairment, check that accessible labels can actually be used by the patient."
+    ],
+    "status": "Counselling summary"
+  },
+  {
+    "id": "kkm-checklists",
+    "title": "KKM Counselling Skills Checklists",
+    "edition": "Version 1/2026",
+    "publisher": "KKM",
+    "topics": [
+      "Medicines",
+      "Devices",
+      "Technique",
+      "Topical",
+      "Methadone"
+    ],
+    "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf",
+    "checked": "24 Oct 2026",
+    "coverage": "The main source for the expanded medicine and device checklists in Counselr. Each checklist links to its PDF page.",
+    "points": [
+      "Use the medicine-specific administration, adverse-effect, storage and precaution points during counselling.",
+      "Demonstrate the correct device sequence and ask for a return demonstration.",
+      "Product-specific instructions and the actual prescription determine the regimen; a generic checklist cannot replace them."
+    ],
+    "status": "156 checklists adapted"
+  },
+  {
+    "id": "fukkm",
+    "title": "FUKKM · MOH Medicines Formulary",
+    "edition": "Live online formulary",
+    "publisher": "KKM",
+    "topics": [
+      "Formulary",
+      "Indications",
+      "Dosage",
+      "Prescribing restrictions"
+    ],
+    "url": "https://pharmacy.moh.gov.my/en/apps/fukkm",
+    "checked": "24 Oct 2026",
+    "coverage": "Official live lookup for generic name, strength, dosage form, approved indications, dosage and prescriber restrictions.",
+    "points": [
+      "Match the exact strength, formulation and indication before using a formulary entry.",
+      "Check the prescriber category and any indication-specific restrictions.",
+      "Use the live entry for current information; the full formulary is not mirrored in Counselr."
+    ],
+    "status": "Live lookup + summary"
+  },
+  {
+    "id": "fukkm-guide",
+    "title": "Guideline for the MOH Drug Formulary",
+    "edition": "Fourth edition · 2025",
+    "publisher": "KKM",
+    "topics": [
+      "Formulary",
+      "Workflow"
+    ],
+    "url": "https://pharmacy.moh.gov.my/en/documents/guideline-ministry-health-malaysia-drug-formulary-fukkm-fourth-edition-2025.html",
+    "checked": "24 Oct 2026",
+    "coverage": "Formulary governance and use within MOH facilities. Supersedes the 2012 third edition.",
+    "points": [
+      "Use this guide for formulary processes and the live FUKKM for individual medicine entries.",
+      "Confirm current official information when a saved document and the online formulary differ."
+    ],
+    "status": "Reference summary"
+  },
+  {
+    "id": "nag",
+    "title": "National Antimicrobial Guideline · NAG Online",
+    "edition": "Fourth edition · 2024 · periodically updated",
+    "publisher": "KKM",
+    "topics": [
+      "Antimicrobials",
+      "TB & infections",
+      "Stewardship"
+    ],
+    "url": "https://sites.google.com/moh.gov.my/nag/home",
+    "checked": "24 Oct 2026",
+    "coverage": "Online national antimicrobial guidance. The publisher maintains updates on the live site.",
+    "points": [
+      "Check the current online recommendation for the infection and patient group.",
+      "A saved counselling note should not be used as a substitute for checking the antimicrobial regimen."
+    ],
+    "status": "Live reference + summary"
+  },
+  {
+    "id": "dmtac",
+    "title": "Diabetes MTAC Protocol",
+    "edition": "Third edition · 2022",
+    "publisher": "KKM",
+    "topics": [
+      "Insulin & diabetes",
+      "Adherence",
+      "Documentation"
+    ],
+    "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/dmtac-protocol-2022_0.pdf",
+    "checked": "24 Oct 2026",
+    "coverage": "Diabetes counselling, adherence assessment, pharmaceutical care planning and follow-up, including PHIS documentation.",
+    "points": [
+      "Review adherence, medicine knowledge, glucose records and relevant monitoring at each visit.",
+      "Record identified problems, actions and the next care plan; reassess progress at follow-up.",
+      "Appendix 6 addresses PHIS documentation; Appendix 8 contains session checklists."
+    ],
+    "status": "Workflow summary"
+  },
+  {
+    "id": "dm-cpg",
+    "title": "Management of Type 2 Diabetes Mellitus",
+    "edition": "Sixth edition · 2020 · Quick Reference Guide",
+    "publisher": "KKM",
+    "topics": [
+      "Insulin & diabetes",
+      "Monitoring",
+      "Lifestyle"
+    ],
+    "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/QR_T2DM_6th_Edition_QR_Guide_Digital.pdf",
+    "checked": "24 Oct 2026",
+    "coverage": "Clinical context for individualised glycaemic goals, lifestyle support and therapy review.",
+    "points": [
+      "Document the patient’s individualised target rather than assuming one target suits everyone.",
+      "Discuss diet and physical activity alongside medication use.",
+      "Review hypoglycaemia risk and renal function when checking treatment suitability."
+    ],
+    "status": "Counselling context"
+  },
+  {
+    "id": "tb-cpg",
+    "title": "Management of Tuberculosis",
+    "edition": "Fourth edition · 2021",
+    "publisher": "KKM",
+    "topics": [
+      "TB & infections",
+      "Adherence",
+      "Adverse effects"
+    ],
+    "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf",
+    "checked": "24 Oct 2026",
+    "coverage": "Patient-centred TB care, treatment support, adverse effects and drug interactions. Published by MaHTAS, MOH Malaysia.",
+    "points": [
+      "Clarify the prescribed regimen, duration and treatment-support arrangement.",
+      "Explain medicine-specific warning symptoms and how to obtain assessment.",
+      "Review rifamycin interactions; Appendix 6 lists first-line medicine adverse effects."
+    ],
+    "status": "Counselling summary"
+  },
+  {
+    "id": "ndmaps",
+    "title": "Nicotine Dependence Management Pharmacy Service Protocol",
+    "edition": "Third edition · 2026",
+    "publisher": "KKM",
+    "topics": [
+      "Smoking cessation",
+      "Nicotine dependence",
+      "Behavioural support",
+      "Documentation"
+    ],
+    "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "checked": "24 Oct 2026",
+    "coverage": "Current pharmacy nicotine-dependence service protocol, replacing the 2019 pharmacotherapy guide; includes smoking, vaping and heated tobacco.",
+    "points": [
+      "Combine medicine counselling with behavioural support and an individual quit plan.",
+      "At follow-up, review technique, adherence, adverse effects, withdrawal and barriers.",
+      "Appendix 5 provides pharmacotherapy counselling points; record assessments and plans in PHIS."
+    ],
+    "status": "Counselling summary"
+  },
+  {
+    "id": "methadone-dispensing",
+    "title": "Methadone Dispensing Guideline",
+    "edition": "Official portal publication · 2017",
+    "publisher": "KKM",
+    "topics": [
+      "Methadone",
+      "Supervised dosing",
+      "Workflow"
+    ],
+    "url": "https://pharmacy.moh.gov.my/en/documents/methadone-dispensing-guideline.html",
+    "checked": "24 Oct 2026",
+    "coverage": "Supporting service reference for supervised supply, records and communication with the prescriber. Older reference: confirm current local protocols.",
+    "points": [
+      "Record attendance, dosing and communication with the treating team.",
+      "Missed doses or vomiting after a dose require assessment under the service protocol, not patient-led dose replacement."
+    ],
+    "status": "Supporting service reference"
+  },
+  {
+    "id": "rmtac",
+    "title": "Respiratory MTAC Protocol · Asthma/COPD",
+    "edition": "Second edition · 2015",
+    "publisher": "KKM",
+    "topics": [
+      "Inhalers",
+      "Asthma",
+      "COPD",
+      "Adherence"
+    ],
+    "url": "https://pharmacy.moh.gov.my/en/documents/respiratory-medication-therapy-adherence-clinic-protocol-asthma-copd-adult-paediatric-2nd-edition.html",
+    "checked": "24 Oct 2026",
+    "coverage": "Supporting MOH respiratory pharmacy-service reference. Use current GINA/GOLD and KKM guidance for treatment recommendations.",
+    "points": [
+      "Use this older document for service context; do not assume its treatment recommendations reflect current evidence."
+    ],
+    "status": "Supporting service reference"
+  },
+  {
+    "id": "gina",
+    "title": "GINA · Asthma Strategy & Summary Guide",
+    "edition": "2026",
+    "publisher": "International",
+    "topics": [
+      "Inhalers",
+      "Asthma",
+      "Action plans"
+    ],
+    "url": "https://ginasthma.org/2026-gina-summary-guide/",
+    "checked": "24 Oct 2026",
+    "coverage": "Current asthma counselling context. Original reports remain on the publisher’s website.",
+    "points": [
+      "Check inhaler technique and adherence before assuming treatment failure.",
+      "Explain the prescribed ICS-containing treatment and each inhaler’s role.",
+      "Provide an understandable written, digital or pictorial action plan for worsening symptoms."
+    ],
+    "status": "Counselling summary"
+  },
+  {
+    "id": "gold",
+    "title": "GOLD · COPD Report & Pocket Guide",
+    "edition": "2026",
+    "publisher": "International",
+    "topics": [
+      "Inhalers",
+      "COPD",
+      "Smoking cessation",
+      "Action plans"
+    ],
+    "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
+    "checked": "24 Oct 2026",
+    "coverage": "Current COPD self-management and patient-education context. Original reports remain on the publisher’s website.",
+    "points": [
+      "Help patients practise self-management skills rather than relying on information alone.",
+      "Discuss smoking and exposure reduction, suitable activity and recommended vaccination.",
+      "An individual action plan should explain worsening symptoms, actions and whom to contact."
+    ],
+    "status": "Counselling summary"
+  },
+  {
+    "id": "cdc-rinse",
+    "title": "Safe Nasal and Sinus Rinsing",
+    "edition": "CDC · updated 2025",
+    "publisher": "International",
+    "topics": [
+      "Drops & ENT",
+      "Nasal irrigation"
+    ],
+    "url": "https://www.cdc.gov/naegleria/prevention/sinus-rinsing.html",
+    "checked": "24 Oct 2026",
+    "coverage": "Supplementary water-safety reference for nasal irrigation.",
+    "points": [
+      "Use distilled, sterile, or previously boiled and cooled water for sinus rinsing; untreated tap water is unsuitable."
+    ],
+    "status": "Supplementary safety reference"
+  },
+  {
+    "id": "seebri-smPC",
+    "title": "Seebri Breezhaler · Manufacturer Product Information",
+    "edition": "Current online SmPC · UK product",
+    "publisher": "International",
+    "topics": [
+      "Inhalers",
+      "Glycopyrronium",
+      "COPD"
+    ],
+    "url": "https://www.medicines.org.uk/emc/product/2840/smpc",
+    "checked": "24 Oct 2026",
+    "coverage": "Supplementary medicine-specific reference for the Seebri checklist. Confirm the locally supplied product and Malaysian product information.",
+    "points": [
+      "Inhalation capsules are used with the supplied device, not swallowed.",
+      "Discuss dry mouth and seek assessment for urinary retention symptoms."
+    ],
+    "status": "Product-specific reference"
+  },
+  {
+    "id": "bpf-kkm-inhaler-videos",
+    "title": "BPF KKM · Inhaler counselling videos",
+    "edition": "Official YouTube playlist",
+    "publisher": "KKM",
+    "topics": [
+      "Inhalers",
+      "Devices",
+      "Technique"
+    ],
+    "url": "https://www.youtube.com/playlist?list=PLy7a0s6nid_W_Adqb_L_bDVJEulB7FGDr",
+    "checked": "",
+    "coverage": "BPF KKM inhaler demonstrations, identified by the collection contributor as the official BPF KKM YouTube playlist. Available in Videos.",
+    "points": [
+      "Choose the demonstration that matches the patient’s inhaler device.",
+      "Ask the patient to demonstrate the technique back after viewing."
+    ],
+    "status": "KKM-derived video resource"
+  }
+]

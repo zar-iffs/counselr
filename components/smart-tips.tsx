@@ -1,0 +1,30 @@
+'use client';
+import {useCallback,useEffect,useRef,useState} from 'react';
+import {ArrowUpRight,BookOpen,Lightbulb,Pause,Play,RefreshCw} from 'lucide-react';
+import knowledge from '../lib/knowledge.json';
+import curated from '../lib/tips.json';
+import seed from '../lib/shared-seed.json';
+import {drawTips} from '../lib/tips-engine.mjs';
+type Tip={id:string;title:string;text:string;topics:string[];kind:string;url:string;ref:string;extraUrls?:string[]};
+const plain=(s:string)=>s.replace(/\*\*/g,'');
+const pool:Tip[]=[...curated.map(t=>{const r=knowledge.find(r=>r.id===t.reference)!;return {...t,url:r.url,ref:r.title+' · '+r.edition}}),...seed.filter(t=>t.author==='KKM-derived library').flatMap(t=>{
+ const priority=(s:string)=>/urgent|warning|critical|overdose|hypoglycaemia/i.test(s)?3:/common effects|main.*effects|side effect|adverse/i.test(s)?2:/technique|administration|storage|monitor|needle|prime|inhal|bleed|rash/i.test(s)?1:0;
+ const points=t.checklist.map((s,i)=>({s,i})).filter(p=>priority(p.s)>0).sort((a,b)=>priority(b.s)-priority(a.s)||a.i-b.i).slice(0,2).map(p=>p.s);
+ return points.map((s,i)=>({id:`check-${t.id}-${i}`,title:t.title,text:plain(s),topics:[t.category,'template:'+t.id],kind:'Medicine & device',url:t.checklistSource||t.source,ref:`KKM checklist v1/2026 · PDF p${t.page}`,extraUrls:('checklistSources' in t?t.checklistSources:[])?.filter(u=>u!==(t.checklistSource||t.source))}));
+})];
+export const SMART_TIP_COUNT=pool.length;
+export default function SmartTips({context:category,templateId,onReferences}:{context:string;templateId?:string;onReferences:()=>void}){
+ const context=templateId&&pool.some(t=>t.topics.includes('template:'+templateId))?'template:'+templateId:category;
+ const [tips,setTips]=useState<Tip[]>([]),[paused,setPaused]=useState(false);
+ const history=useRef<string[]>([]),displayed=useRef<string[]>([]);
+ const rotate=useCallback(()=>{
+  // Exclude the currently visible cards so manual refresh always changes the batch.
+  const result=drawTips(pool.filter(t=>!displayed.current.includes(t.id)),history.current,context,1);
+  history.current=[...history.current.filter(id=>!result.history.includes(id)),...result.history];
+  displayed.current=result.tips.map(t=>t.id);setTips(result.tips);
+  try{localStorage.setItem('cm-tip-history',JSON.stringify(history.current));}catch{}
+ },[context]);
+ useEffect(()=>{try{const saved=JSON.parse(localStorage.getItem('cm-tip-history')||'[]');history.current=Array.isArray(saved)?saved.filter(x=>typeof x==='string'):[]}catch{}rotate()},[rotate]);
+ useEffect(()=>{if(paused)return;const id=setInterval(()=>{if(document.visibilityState==='visible')rotate()},45000);return()=>clearInterval(id)},[rotate,paused]);
+ return <aside className="right-panel"><div className="tips-head"><span className="bulb"><Lightbulb size={19}/></span><h3>Smart Tips</h3><span className="tiny-dot"/></div><div className="tip-controls"><button className="text-button" onClick={rotate}><RefreshCw size={18}/>Next tip</button><button className="icon" onClick={()=>setPaused(!paused)} aria-label={paused?'Resume tip rotation':'Pause tip rotation'} title={paused?'Resume rotation':'Pause rotation'}>{paused?<Play size={18}/>:<Pause size={18}/>}</button></div><div className="tip-rotation-status">{paused?'Paused':'Auto · 45s'}</div><div className="tip-cards">{tips.map(t=><div className="tip" key={t.id}><span className="tip-number">{context&&t.topics.includes(context)?'RELATED TO YOUR TOPIC':t.kind.toUpperCase()}</span><h4>{t.title}</h4><p>{t.text}</p><a href={t.url} target="_blank" rel="noreferrer">{t.ref}<ArrowUpRight size={12}/></a>{t.extraUrls?.map(u=><a href={u} key={u} target="_blank" rel="noreferrer">Additional source<ArrowUpRight size={12}/></a>)}</div>)}</div><button className="tip-library-link" onClick={onReferences}><BookOpen size={18}/>References<ArrowUpRight size={16}/></button></aside>
+}

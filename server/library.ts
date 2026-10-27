@@ -1,0 +1,74 @@
+import {identity,database,type RuntimeEnv} from './platform';
+import shared from '../lib/shared-seed.json';
+const legacy:any[]=[];
+const legacyRefs:any[]=[];
+import coreVideos from '../lib/core-videos.json';
+import {videoSource} from '../lib/video-source.mjs';
+import {canRead,officialSource,publicRecord,canDeleteTemplate,topicFor,authorProfiles} from '../lib/content-policy.mjs';
+import {classifySource,manualClassification} from './source-classification.mjs';
+export const dynamic='force-dynamic';
+function readRecord(data:any){const r=publicRecord(data);return r.sourceClassification&&r.sourceClassification.method!=='user-declared'?{...r,sourceClassification:classifySource('',r.source||r.url||'')}:r}
+const json=(data:any,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'private, no-store','Vary':'Cookie'}});
+export async function GET(req:Request,bindings:RuntimeEnv){const env={...bindings,DB:database(bindings,req)};try{
+ const {userId,legacyOwner,email}=await identity(req,env),rows=await env.DB!.prepare('SELECT kind,payload FROM records').all();
+ const own=rows.results.map((r:any)=>({kind:r.kind,data:JSON.parse(r.payload)})).filter(r=>canRead(r.data,userId,legacyOwner));
+ const rank:Record<string,number>={'Insulin New':0,'Inhaler Follow-Up':1,'Tuberculosis / Tb':2,'Insulin Follow-Up':3};
+ const deleted=new Set(own.filter(r=>r.kind==='deleted-template').map(r=>r.data.templateId));
+ const bundled=[...shared.map(t=>({...t,canDelete:false})),...(legacyOwner?legacy.filter(t=>!deleted.has(t.id)).map(t=>({...t,canDelete:true})):[])].sort((a,b)=>(rank[a.title]??10)-(rank[b.title]??10)||a.title.localeCompare(b.title));
+ const templates:any[]=[...bundled,...own.filter(r=>r.kind==='template').map(r=>({...readRecord(r.data),canDelete:canDeleteTemplate(r.data,userId)}))];
+ const references=templates.filter(t=>t.source&&t.visibility!=='shared'&&t.author!=='KKM-derived library').map(t=>({id:'source-'+t.id,title:t.sourceName==='Manual entry'?t.title:t.sourceName+' · '+t.title,url:t.source,publisher:'Personal',sourceClassification:t.sourceClassification,edition:'Personal working source',topics:[t.category],coverage:'Added to your account. This working source has not been independently verified.',points:[],status:'Only you',checked:''}));
+ return json({templates,favourites:own.filter(r=>r.kind==='favourite'&&r.data.ownerId===userId).map(r=>r.data.templateId),defaultProfile:'Guest',profiles:authorProfiles([...(legacyOwner?[{id:'builtin-pf-zariff',title:'PF Zariff'}]:[]),...own.filter(r=>r.kind==='profile'&&(!legacyOwner||r.data.title!=='PF Zariff')).map(r=>readRecord(r.data))]),topics:own.filter(r=>r.kind==='topic').map(r=>r.data.title),videos:[...coreVideos,...own.filter(r=>r.kind==='video').map(r=>readRecord(r.data))],references:[...(legacyOwner?legacyRefs.map(r=>({...r,publisher:'Personal',status:'Only you'})):[]),...references.filter(r=>!legacy.some(t=>'source-'+t.id===r.id)),...own.filter(r=>r.kind==='reference').map(r=>readRecord(r.data))],identityAvailable:!!userId,accountLabel:userId?(email||'Counselr account'):''});
+ }catch{return json({error:'Library unavailable. Please retry.'},503)}}
+export async function POST(req:Request,bindings:RuntimeEnv){const env={...bindings,DB:database(bindings,req)};try{
+ const {userId}=await identity(req,env);if(!userId)return json({error:'Sign in to Counselr to save personal content.'},401);
+ const {kind,data}=await req.json() as any;
+ if(!['template','profile','topic','video','reference'].includes(kind)||!data||typeof data.title!=='string'||!data.title.trim()||data.title.length>180)return json({error:'Enter a title of up to 180 characters.'},400);
+ const id=crypto.randomUUID();let safe:any={id,title:data.title.trim(),ownerId:userId,visibility:'private'};
+ if(kind==='template'){
+  if(typeof data.text!=='string'||!data.text.trim()||data.text.length>25000)return json({error:'Template text is required (maximum 25,000 characters).'},400);
+  safe={...safe,text:data.text,category:topicFor(data.category,data.title,data.text),author:String(data.author||'Guest').slice(0,100),checklist:Array.isArray(data.checklist)?data.checklist.map(String).slice(0,40):[],source:String(data.source||''),sourceName:String(data.sourceName||'Personal source'),personalised:!!data.personalised,status:'Contributor draft',original:String(data.original||'').slice(0,25000),checklistSource:String(data.checklistSource||''),checklistSources:Array.isArray(data.checklistSources)?data.checklistSources.map(String):[],page:data.page,checklistPage:data.checklistPage};
+  safe.sourceClassification=data.entryMethod==='upload'||!data.sourceChoice?classifySource('',safe.source):manualClassification(data.sourceChoice);
+  if(data.visibility==='shared'&&officialSource(safe.source))safe.visibility='shared';
+ }
+ if(kind==='video'){
+  const parsed=videoSource(data.url);
+  safe={...safe,url:parsed.url,category:String(data.category||'Other medicines').slice(0,80),author:String(data.author||'Guest'),videoId:parsed.videoId,playlistId:parsed.playlistId,description:String(data.description||'').slice(0,1000),sourceName:'Personal video source',type:data.playlistId?'playlist':'video'};
+ }
+ if(kind==='reference'){
+  const uploaded=data.entryMethod==='upload';const u=data.url?new URL(data.url):null;if(!u&&!uploaded)return json({error:'Add a source URL or upload a PDF.'},400);if(u&&u.protocol!=='https:')return json({error:'Use a valid HTTPS source URL.'},400);
+  safe={...safe,url:u?.href||'',publisher:'Personal',edition:'Personal working source',topics:[topicFor(data.category,data.title,u?.pathname||String(data.sourceText||''))],coverage:'Added to your account. Not independently verified clinical guidance.',points:[],status:'Only you',checked:'',fileName:uploaded?String(data.fileName||'Uploaded PDF').slice(0,180):undefined,documentText:uploaded?String(data.sourceText||'').slice(0,60000):undefined,sourceClassification:classifySource('',u?.href||'')};
+ }
+ if(kind==='topic'&&safe.title.length>80)return json({error:'Topic names can have up to 80 characters.'},400);
+ await env.DB!.prepare('INSERT INTO records(id,kind,payload) VALUES(?,?,?)').bind(id,kind,JSON.stringify(safe)).run();
+ if(kind==='template'&&safe.personalised){const fid='favourite:'+userId+':'+id;await env.DB!.prepare('INSERT OR REPLACE INTO records(id,kind,payload) VALUES(?,?,?)').bind(fid,'favourite',JSON.stringify({ownerId:userId,visibility:'private',templateId:id})).run();}
+ return json(publicRecord(safe));
+ }catch{return json({error:'Could not save. Check the details and retry.'},400)}}
+
+export async function DELETE(req:Request,bindings:RuntimeEnv){const env={...bindings,DB:database(bindings,req)};try{
+ const {userId,legacyOwner}=await identity(req,env);if(!userId)return json({error:'Sign in to delete personal templates.'},401);
+ const {id}=await req.json() as any;if(typeof id!=='string')return json({error:'Template ID required.'},400);
+ if(shared.some(t=>t.id===id))return json({error:'KKM-derived templates cannot be deleted.'},403);
+ if(legacy.some(t=>t.id===id)){
+  if(!legacyOwner)return json({error:'Personal template not found.'},404);
+  const deletionId='deleted-template:'+userId+':'+id;
+  await env.DB!.prepare('INSERT OR IGNORE INTO records(id,kind,payload) VALUES(?,?,?)').bind(deletionId,'deleted-template',JSON.stringify({ownerId:userId,visibility:'private',templateId:id})).run();
+  return json({deleted:true});
+ }
+ const row=await env.DB!.prepare("SELECT payload FROM records WHERE id=? AND kind='template'").bind(id).first() as any;
+ if(!row)return json({error:'Personal template not found.'},404);
+ const record=JSON.parse(row.payload);if(!canDeleteTemplate(record,userId))return json({error:'Only your own private templates can be deleted.'},403);
+ await env.DB!.prepare("DELETE FROM records WHERE id=? AND kind='template' AND payload=?").bind(id,row.payload).run();return json({deleted:true});
+ }catch{return json({error:'Could not delete template. Retry.'},400)}}
+
+export async function PUT(req:Request,bindings:RuntimeEnv){const env={...bindings,DB:database(bindings,req)};try{
+ const {userId,legacyOwner}=await identity(req,env);if(!userId)return json({error:'Sign in to save favourites.'},401);
+ const {templateId,enabled}=await req.json() as any;if(typeof templateId!=='string'||typeof enabled!=='boolean')return json({error:'Valid template and favourite state required.'},400);
+ let readable=shared.some(t=>t.id===templateId)||(legacyOwner&&legacy.some(t=>t.id===templateId));
+ if(!readable){const row=await env.DB!.prepare("SELECT payload FROM records WHERE id=? AND kind='template'").bind(templateId).first() as any;readable=!!row&&canRead(JSON.parse(row.payload),userId,legacyOwner)}
+ if(!readable)return json({error:'Template not found.'},404);
+ const id='favourite:'+userId+':'+templateId;
+ if(enabled)await env.DB!.prepare('INSERT OR REPLACE INTO records(id,kind,payload) VALUES(?,?,?)').bind(id,'favourite',JSON.stringify({ownerId:userId,visibility:'private',templateId})).run();
+ else await env.DB!.prepare("DELETE FROM records WHERE id=? AND kind='favourite'").bind(id).run();
+ const rows=await env.DB!.prepare("SELECT payload FROM records WHERE kind='favourite'").all();
+ return json({favourites:rows.results.map((r:any)=>JSON.parse(r.payload)).filter(r=>r.ownerId===userId).map(r=>r.templateId)});
+ }catch{return json({error:'Could not save favourite. Retry.'},400)}}

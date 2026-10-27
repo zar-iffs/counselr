@@ -1,0 +1,1 @@
+import{POST}from'../../server/videos';import{identity}from'../../server/platform';export const onRequestPost=async({request,env}:any)=>{try{if(!(await identity(request,env)).userId)return Response.json({error:'Sign in to import personal videos.'},{status:401});return POST(request)}catch{return Response.json({error:'Sign in again.'},{status:401})}};
