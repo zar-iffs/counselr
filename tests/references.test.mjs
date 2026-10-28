@@ -23,3 +23,34 @@ test('a PDF reference saves with automatic title/topic and account ownership; em
  assert.equal((await post({title:'',url:'https://example.com/guide'})).status,200);assert.equal(saved[1].title,'Webpage title');
  assert.equal((await post({title:'',entryMethod:'upload',fileName:'Empty.pdf',sourceText:''})).status,400);
 });
+
+function libraryHarness(){
+ const saved=[],pairs=[];let signedIn=true;
+ const deps={'../lib/reference-title.mjs':{referenceTitle},'./import':{POST:async()=>Response.json({title:'Public source title'})},'./platform':{identity:async()=>({userId:signedIn?'owner-a':'',email:'owner@example.com'}),database:()=>({prepare:()=>({bind:(...args)=>({run:async()=>saved.push({kind:args[1],data:JSON.parse(args[2])})})})}),saveTemplateWithReference:async(_env,_req,t,r)=>pairs.push({t,r})},'../lib/shared-seed.json':[],'../lib/core-videos.json':[],'../lib/video-source.mjs':videoTools,'../lib/content-policy.mjs':policy,'./source-classification.mjs':classification};
+ const code=ts.transpileModule(fs.readFileSync('server/library.ts','utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.CommonJS}}).outputText;const exports={};new Function('exports','require',code)(exports,n=>{if(!(n in deps))throw Error(n);return deps[n]});
+ return{saved,pairs,logout:()=>{signedIn=false},post:(kind,data)=>exports.POST(new Request('https://test',{method:'POST',body:JSON.stringify({kind,data})}),{})};
+}
+import * as videoTools from '../lib/video-source.mjs';
+test('KKM templates require a source; only the source is shared in an atomic save',async()=>{
+ const h=libraryHarness(),note='A private counselling note that must not be published.';
+ assert.equal((await h.post('template',{title:'My note',text:note,sourceChoice:'kkm-derived'})).status,400);assert.equal(h.pairs.length,0);
+ assert.equal((await h.post('template',{title:'My note',text:note,visibility:'shared',sourceChoice:'kkm-derived',referenceSource:{url:'https://example.com/kkm-guideline',sourceChoice:'other'}})).status,200);
+ assert.equal(h.pairs.length,1);assert.equal(h.pairs[0].t.visibility,'private');assert.equal(h.pairs[0].r.visibility,'shared');assert.equal(h.pairs[0].t.referenceId,h.pairs[0].r.id);assert(!JSON.stringify(h.pairs[0].r).includes(note));
+ assert.equal((await h.post('template',{title:'Personal',text:note,sourceChoice:'other',visibility:'shared'})).status,200);assert.equal(h.saved[0].data.visibility,'private');
+});
+test('explicitly contributed references/videos are shared; non-KKM entries stay private and guests cannot add',async()=>{
+ const h=libraryHarness();
+ for(const choice of ['kkm-derived','other']){
+  assert.equal((await h.post('reference',{url:'https://example.com/guide',sourceChoice:choice})).status,200);
+  assert.equal(h.saved.at(-1).data.visibility,choice==='kkm-derived'?'shared':'private');
+  assert.equal((await h.post('video',{title:'Inhaler demo',url:'https://youtu.be/abcdefghijk',sourceChoice:choice})).status,200);
+  assert.equal(h.saved.at(-1).data.visibility,choice==='kkm-derived'?'shared':'private');assert.equal(h.saved.at(-1).data.category,'Inhalers');
+ }
+ h.logout();assert.equal((await h.post('video',{title:'Test',url:'https://youtu.be/abcdefghijk'})).status,401);
+});
+test('video link validation rejects unsupported providers, malformed IDs and fake YouTube paths',()=>{
+ for(const url of ['not a link','https://example.com/video','http://youtube.com/watch?v=abcdefghijk','https://youtube.com/watch?v=bad','https://youtube.com/@channel?list=PLabcdefghijk','https://youtube.com.evil.test/watch?v=abcdefghijk'])assert.throws(()=>videoTools.videoSource(url));
+ assert.equal(videoTools.videoSource('https://youtu.be/abcdefghijk').videoId,'abcdefghijk');
+ assert.equal(videoTools.videoSource('https://www.youtube.com/shorts/abcdefghijk').videoId,'abcdefghijk');
+ assert.equal(videoTools.videoSource('https://youtube.com/watch?v=abcdefghijk&list=PLabcdefghijk').playlistId,'PLabcdefghijk');
+});

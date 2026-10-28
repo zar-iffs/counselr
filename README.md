@@ -10,7 +10,7 @@ This repository contains the Cloudflare Pages migration of Counselr. The existin
 
 - Desktop-first React workspace, shared KKM-derived library, detailed PHIS notes, checklists, one rotating Smart Tip, videos, references and high-resolution glass icons.
 - Guest browsing and copying do not require login.
-- Google/email authentication uses Supabase. Favourites and personal records use verified account identity and database row-level security.
+- Google/email authentication uses Supabase. Favourites and personal records use verified account identity and database row-level security. KKM-derived reference and video contributions are shared; counselling templates stay private.
 - Source recognition is rule-based; AI source classification is not used.
 - Production login, database policies and end-to-end imports still need verification against the owner's configured Supabase project before release.
 - Private starting notes, personal references, credentials, old Git history and Sites deployment identity are excluded from this repository.
@@ -48,6 +48,10 @@ Do not upload the old Sites ZIP to this repository. It contains a different runt
 
 © 2026 Zar S. Third-party publications retain their respective rights.
 
-## Templates and references
+## Templates, sources and videos
 
-Add template creates a personal PHIS note from a title and user-written text. Topic and saved reference are optional. References → Add reference accepts either a URL or a PDF. Reference title and topic may be left blank: titles come from page metadata, filenames or URLs; topics use keyword matching. PDF extracted text is saved to the account; original PDF files remain on the user's device. No paid AI service is connected.
+Adding any template, reference or video requires login. A KKM-derived template requires a PDF or HTTPS URL source. The source reference is contributed to the shared knowledge base while the PHIS note remains private. Both records save in one database transaction. A personal template may omit its source.
+
+References and videos use source-first forms: URL/PDF, KKM or non-KKM selection, optional title and optional topic. Reference titles come from page metadata, filenames or readable URLs; video titles use YouTube metadata with a fallback. Topics use keyword matching. Video/playlist links are validated before preview and again when saved; supported formats are YouTube watch, Shorts, live, embed, youtu.be and playlist links. Metadata lookup failure does not prove a link is unavailable.
+
+References and videos explicitly submitted as KKM-derived are public community contributions, not independently verified publications. Non-KKM entries remain private. Existing private records are not republished by this change. PDF extracted text is saved; original files stay on the user's device. No paid AI service is connected.

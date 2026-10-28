@@ -1,6 +1,6 @@
 import {referenceTitle} from '../lib/reference-title.mjs';
 import {POST as importSource} from './import';
-import {identity,database,type RuntimeEnv} from './platform';
+import {identity,database,saveTemplateWithReference,type RuntimeEnv} from './platform';
 import shared from '../lib/shared-seed.json';
 const legacy:any[]=[];
 const legacyRefs:any[]=[];
@@ -13,7 +13,7 @@ function readRecord(data:any){const r=publicRecord(data);return r.sourceClassifi
 const json=(data:any,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'private, no-store','Vary':'Cookie'}});
 export async function GET(req:Request,bindings:RuntimeEnv){const env={...bindings,DB:database(bindings,req)};try{
  const {userId,legacyOwner,email}=await identity(req,env),rows=await env.DB!.prepare('SELECT kind,payload FROM records').all();
- const own=rows.results.map((r:any)=>({kind:r.kind,data:JSON.parse(r.payload)})).filter(r=>canRead(r.data,userId,legacyOwner));
+ const own=rows.results.map((r:any)=>({kind:r.kind,data:JSON.parse(r.payload)})).filter(r=>r.data.visibility==='shared'?['reference','video'].includes(r.kind)&&r.data.sourceClassification?.label==='kkm-derived':canRead(r.data,userId,legacyOwner));
  const rank:Record<string,number>={'Insulin New':0,'Inhaler Follow-Up':1,'Tuberculosis / Tb':2,'Insulin Follow-Up':3};
  const deleted=new Set(own.filter(r=>r.kind==='deleted-template').map(r=>r.data.templateId));
  const bundled=[...shared.map(t=>({...t,canDelete:false})),...(legacyOwner?legacy.filter(t=>!deleted.has(t.id)).map(t=>({...t,canDelete:true})):[])].sort((a,b)=>(rank[a.title]??10)-(rank[b.title]??10)||a.title.localeCompare(b.title));
@@ -21,31 +21,46 @@ export async function GET(req:Request,bindings:RuntimeEnv){const env={...binding
  const references=templates.filter(t=>t.source&&!t.referenceId&&t.visibility!=='shared'&&t.author!=='KKM-derived library').map(t=>({id:'source-'+t.id,title:t.sourceName==='Manual entry'?t.title:t.sourceName+' · '+t.title,url:t.source,publisher:'Personal',sourceClassification:t.sourceClassification,edition:'Personal working source',topics:[t.category],coverage:'Added to your account. This working source has not been independently verified.',points:[],status:'Only you',checked:''}));
  return json({templates,favourites:own.filter(r=>r.kind==='favourite'&&r.data.ownerId===userId).map(r=>r.data.templateId),defaultProfile:'Guest',profiles:authorProfiles([...(legacyOwner?[{id:'builtin-pf-zariff',title:'PF Zariff'}]:[]),...own.filter(r=>r.kind==='profile'&&(!legacyOwner||r.data.title!=='PF Zariff')).map(r=>readRecord(r.data))]),topics:own.filter(r=>r.kind==='topic').map(r=>r.data.title),videos:[...coreVideos,...own.filter(r=>r.kind==='video').map(r=>readRecord(r.data))],references:[...(legacyOwner?legacyRefs.map(r=>({...r,publisher:'Personal',status:'Only you'})):[]),...references.filter(r=>!legacy.some(t=>'source-'+t.id===r.id)),...own.filter(r=>r.kind==='reference').map(r=>readRecord(r.data))],identityAvailable:!!userId,accountLabel:userId?(email||'Counselr account'):''});
  }catch{return json({error:'Library unavailable. Please retry.'},503)}}
+async function referenceRecord(data:any,userId:string){
+ const uploaded=data.entryMethod==='upload';
+ if(uploaded&&(typeof data.sourceText!=='string'||!data.sourceText.trim()||data.sourceText.length>150000))throw Error('Choose a readable PDF with up to 150,000 characters of text.');
+ let url='';if(data.url){let u;try{u=new URL(data.url)}catch{throw Error('Use a valid public HTTPS source URL.')}if(u.protocol!=='https:'||u.username||u.password||u.port)throw Error('Use a valid public HTTPS source URL.');url=u.href;}
+ if(!url&&!uploaded)throw Error('Add a source URL or upload a PDF.');
+ let pageTitle='';if(!String(data.title||'').trim()&&url&&!uploaded){try{const r=await importSource(new Request('https://counselr.local/api/import',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({url})}));if(r.ok)pageTitle=(await r.json() as any).title||'';}catch{}}
+ const title=referenceTitle({...data,url,pageTitle}),isKkm=data.sourceChoice==='kkm-derived';
+ let id=crypto.randomUUID();if(isKkm){const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(uploaded?data.sourceText:url));id='shared-reference-'+Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('');}
+ return {id,title,ownerId:userId,visibility:isKkm?'shared':'private',url,publisher:isKkm?'KKM':'Personal',edition:isKkm?'Community-contributed KKM source':'Personal working source',topics:[topicFor(data.category,title,uploaded?data.sourceText:url)],coverage:isKkm?'KKM-derived source declared by a contributor. Not independently verified.':'Personal working source. Not independently verified.',points:[],status:isKkm?'Contributor-declared · shared':'Only you',checked:'',fileName:uploaded?String(data.fileName||'Uploaded PDF').slice(0,180):undefined,documentText:uploaded?data.sourceText:undefined,sourceClassification:data.sourceChoice?manualClassification(data.sourceChoice):classifySource('',url)};
+}
 export async function POST(req:Request,bindings:RuntimeEnv){const env={...bindings,DB:database(bindings,req)};try{
- const {userId}=await identity(req,env);if(!userId)return json({error:'Sign in to Counselr to save personal content.'},401);
+ const {userId,email}=await identity(req,env);if(!userId)return json({error:'Log in to add templates, references or videos.'},401);
  const {kind,data}=await req.json() as any;
- if(kind==='reference'&&data&&(!data.title||!String(data.title).trim())){let pageTitle='';if(data.url&&data.entryMethod!=='upload'){try{const r=await importSource(new Request('https://counselr.local/api/import',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({url:data.url})}));if(r.ok)pageTitle=(await r.json() as any).title||'';}catch{}}data.title=referenceTitle({...data,pageTitle});}
- if(!['template','profile','topic','video','reference'].includes(kind)||!data||typeof data.title!=='string'||!data.title.trim()||data.title.length>180)return json({error:'Enter a title of up to 180 characters.'},400);
- const id=crypto.randomUUID();let safe:any={id,title:data.title.trim(),ownerId:userId,visibility:'private'};
- if(kind==='template'){
-  if(typeof data.text!=='string'||!data.text.trim()||data.text.length>25000)return json({error:'Template text is required (maximum 25,000 characters).'},400);
-  safe={...safe,text:data.text,category:topicFor(data.category,data.title,data.text),author:String(data.author||'Guest').slice(0,100),checklist:Array.isArray(data.checklist)?data.checklist.map(String).slice(0,40):[],source:String(data.source||''),sourceName:String(data.sourceName||'Personal source'),personalised:!!data.personalised,referenceId:String(data.referenceId||'').slice(0,180),status:'Contributor draft',original:String(data.original||'').slice(0,25000),checklistSource:String(data.checklistSource||''),checklistSources:Array.isArray(data.checklistSources)?data.checklistSources.map(String):[],page:data.page,checklistPage:data.checklistPage};
-  safe.sourceClassification=data.entryMethod==='upload'||!data.sourceChoice?classifySource('',safe.source):manualClassification(data.sourceChoice);
-  if(data.visibility==='shared'&&officialSource(safe.source))safe.visibility='shared';
+ if(!['template','profile','topic','video','reference'].includes(kind)||!data)return json({error:'Choose a valid item to add.'},400);
+ let safe:any,reference:any;
+ if(kind==='reference')safe=await referenceRecord(data,userId);
+ else{
+  if(kind==='video'){
+   const parsed=videoSource(data.url);
+   if(!String(data.title||'').trim()){const {POST:readVideo}=await import('./videos');const r=await readVideo(new Request('https://counselr.local/api/videos',{method:'POST',body:JSON.stringify({url:parsed.url})}));const j=await r.json() as any;if(!r.ok)throw Error(j.error);data.title=j.collection.title;}
+  }
+  if(typeof data.title!=='string'||!data.title.trim()||data.title.length>180)throw Error('Enter a title of up to 180 characters.');
+  safe={id:crypto.randomUUID(),title:data.title.trim(),ownerId:userId,visibility:'private'};
+  if(kind==='template'){
+   if(typeof data.text!=='string'||!data.text.trim()||data.text.length>25000)throw Error('Template text is required (maximum 25,000 characters).');
+   if(data.sourceChoice==='kkm-derived'&&!data.referenceSource)throw Error('KKM-derived templates require a PDF or URL source. The reference will be shared; your template stays private.');
+   if(data.referenceSource)reference=await referenceRecord({...data.referenceSource,sourceChoice:data.sourceChoice==='kkm-derived'?'kkm-derived':'other'},userId);
+   safe={...safe,text:data.text,category:topicFor(data.category,data.title,data.text),author:email||'Counselr user',checklist:Array.isArray(data.checklist)?data.checklist.map(String).slice(0,40):[],source:reference?.url||String(data.source||''),sourceName:reference?.title||String(data.sourceName||'Personal source'),referenceId:reference?.id||String(data.referenceId||'').slice(0,180),personalised:!!data.personalised,status:'Personal template',original:String(data.original||'').slice(0,25000),checklistSource:String(data.checklistSource||''),checklistSources:Array.isArray(data.checklistSources)?data.checklistSources.map(String):[],page:data.page,checklistPage:data.checklistPage,sourceClassification:data.sourceChoice?manualClassification(data.sourceChoice):classifySource('',String(data.source||''))};
+  }
+  if(kind==='video'){
+   const parsed=videoSource(data.url),isKkm=data.sourceChoice==='kkm-derived';
+   safe={...safe,...parsed,category:topicFor(data.category,data.title),description:String(data.description||'').slice(0,1000),sourceName:isKkm?'Community-contributed KKM video':'Personal video source',sourceClassification:manualClassification(data.sourceChoice),visibility:isKkm?'shared':'private',type:parsed.playlistId?'playlist':'video'};
+  }
  }
- if(kind==='video'){
-  const parsed=videoSource(data.url);
-  safe={...safe,url:parsed.url,category:String(data.category||'Other medicines').slice(0,80),author:String(data.author||'Guest'),videoId:parsed.videoId,playlistId:parsed.playlistId,description:String(data.description||'').slice(0,1000),sourceName:'Personal video source',type:data.playlistId?'playlist':'video'};
- }
- if(kind==='reference'){
-  const uploaded=data.entryMethod==='upload';if(uploaded&&(typeof data.sourceText!=='string'||!data.sourceText.trim()||data.sourceText.length>150000))return json({error:'Choose a readable PDF with up to 150,000 characters of text.'},400);const u=data.url?new URL(data.url):null;if(!u&&!uploaded)return json({error:'Add a source URL or upload a PDF.'},400);if(u&&u.protocol!=='https:')return json({error:'Use a valid HTTPS source URL.'},400);
-  safe={...safe,url:u?.href||'',publisher:'Personal',edition:'Personal working source',topics:[topicFor(data.category,data.title,u?.pathname||String(data.sourceText||''))],coverage:'Added to your account. Not independently verified clinical guidance.',points:[],status:'Only you',checked:'',fileName:uploaded?String(data.fileName||'Uploaded PDF').slice(0,180):undefined,documentText:uploaded?String(data.sourceText||'').slice(0,150000):undefined,sourceClassification:classifySource('',u?.href||'')};
- }
- if(kind==='topic'&&safe.title.length>80)return json({error:'Topic names can have up to 80 characters.'},400);
- await env.DB!.prepare('INSERT INTO records(id,kind,payload) VALUES(?,?,?)').bind(id,kind,JSON.stringify(safe)).run();
- if(kind==='template'&&safe.personalised){const fid='favourite:'+userId+':'+id;await env.DB!.prepare('INSERT OR REPLACE INTO records(id,kind,payload) VALUES(?,?,?)').bind(fid,'favourite',JSON.stringify({ownerId:userId,visibility:'private',templateId:id})).run();}
+ if(kind==='topic'&&safe.title.length>80)throw Error('Topic names can have up to 80 characters.');
+ if(reference)await saveTemplateWithReference(bindings,req,safe,reference);
+ else await env.DB!.prepare(kind==='reference'&&safe.visibility==='shared'?'INSERT OR IGNORE INTO records(id,kind,payload) VALUES(?,?,?)':'INSERT INTO records(id,kind,payload) VALUES(?,?,?)').bind(safe.id,kind,JSON.stringify(safe)).run();
+ if(kind==='template'&&safe.personalised){const fid='favourite:'+userId+':'+safe.id;await env.DB!.prepare('INSERT OR REPLACE INTO records(id,kind,payload) VALUES(?,?,?)').bind(fid,'favourite',JSON.stringify({ownerId:userId,visibility:'private',templateId:safe.id})).run();}
  return json(publicRecord(safe));
- }catch{return json({error:'Could not save. Check the details and retry.'},400)}}
+ }catch(e:any){return json({error:e.message||'Could not save. Check the details and retry.'},400)}}
 
 export async function DELETE(req:Request,bindings:RuntimeEnv){const env={...bindings,DB:database(bindings,req)};try{
  const {userId,legacyOwner}=await identity(req,env);if(!userId)return json({error:'Sign in to delete personal templates.'},401);

@@ -3,10 +3,10 @@ import {useEffect,useRef,useState} from 'react';
 import {BookOpen,HelpCircle,Info,X,Search,Copy,CheckSquare} from 'lucide-react';
 const faq=[
  ['Can I browse as a guest?','Yes. Browse templates and references, watch videos and copy notes. Log in to save favourites and personal material.'],
- ['How do I add a template?','Log in and choose Add template. Enter a title and a reusable PHIS counselling note. Topic and reference are optional. Choose KKM-derived only when your note is based on a KKM source, then save.'],
+ ['How do I add a template?','Log in and choose Add template. Enter a title and a reusable PHIS counselling note. Topic and reference are optional. Choose the source type and attach a PDF or URL when using KKM-derived material, then save.'],
  ['Where are my personalised notes?','Use Save personalised favourite after editing a template. Your copy appears in Favourites. Use My templates in the source filter to find your own notes.'],
  ['How do I add a reference?','Open References → Add reference, then choose URL or PDF. Title and topic are optional: leave them blank for automatic suggestions. For PDFs, extracted text is saved; the original file stays on your device.'],
- ['Who can see my personal material?','Your personal templates, references, favourites and videos belong to your signed-in account. The sidebar shows the email you are using.'],
+ ['Who can see my personal material?','Your personal counselling templates and favourites belong to your signed-in account. The sidebar shows the email you are using.'],
  ['What do the topic shortcuts show?','All topics comes first. Other shortcuts follow the topics of templates you most recently copied in this browser. The topic dropdown always contains the full list.'],
  ['What should I check before copying?','Review the note against the counselling delivered and the source. Edit when needed, then copy into PHIS. Checklist ticks are session reminders and do not change the note.'],
  ['How do I reuse an exported library?','Export library downloads a JSON backup. Sign in, open References → Restore JSON backup, review the entries and save. Restored personal material belongs to the account you are using.']

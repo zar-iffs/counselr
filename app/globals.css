@@ -45,3 +45,5 @@ body{font-size:16px}.sidebar{width:260px;padding:26px 17px 18px}main{margin-left
 .upload-picker input[type=file]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 .special-instructions{display:block;margin-top:18px}
 .special-instructions textarea{display:block;width:100%}
+
+.source-fields{border:0;padding:0;margin:0;min-width:0}.source-fields>.tabs{margin-top:18px}.source-fields>label{display:block;margin:18px 0}.source-fields input:not([type=file]),.source-fields select{width:100%}.source-fields .notice{margin:14px 0}.template-source-section{border-top:1px solid var(--line);margin-top:20px;padding-top:14px}
