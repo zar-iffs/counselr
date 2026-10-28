@@ -4559,5 +4559,450 @@
       "method": "publisher-url",
       "reason": "Official KKM NDMaPS 2026 pharmacotherapy counselling guide; FUKKM where specified."
     }
+  },
+  {
+    "id": "kkm-methadone-category-01",
+    "title": "Methadone 01 — Kes baru (New case)",
+    "category": "Methadone",
+    "text": "Counselling code: 1 — Kes baru.\nCounselled on methadone — new case:\n\n• Purpose: Explained opioid-dependence treatment, withdrawal/craving control and the benefits of regular methadone with psychosocial support.\n• Administration: Take only the prescribed oral dose at the agreed daily time under the clinic’s supervision; never inject, share or increase it independently.\n• Early treatment: The dose is adjusted gradually by the prescriber. Report persistent withdrawal, cravings or troublesome sedation; avoid driving or machinery when drowsy, especially at initiation and after dose changes.\n• Missed/vomited dose: Contact the clinic for assessment; do not double, replace a vomited dose or restart an old dose independently.\n• Safety: Avoid alcohol and non-prescribed sedatives; arrange interaction review before starting, stopping or changing other medicines.\n• Emergency: Severe sleepiness, inability to wake or slow/difficult breathing requires immediate emergency help; do not give another dose. Discussed access to naloxone and caregiver training where locally available.\n• Continuity: Explained attendance, dispensing times and clinic rules. Arrange treatment continuity before travel, admission, detention or transfer.\n• Follow-up: Reinforced staged counselling during the first two weeks and reporting problems early.\n\nPatient understood.",
+    "checklist": [
+      "**Purpose:** Explained opioid-dependence treatment, withdrawal/craving control and the benefits of regular methadone with psychosocial support.",
+      "**Administration:** Take only the prescribed oral dose at the agreed daily time under the clinic’s supervision; never inject, share or increase it independently.",
+      "**Early treatment:** The dose is adjusted gradually by the prescriber. Report persistent withdrawal, cravings or troublesome sedation; avoid driving or machinery when drowsy, especially at initiation and after dose changes.",
+      "**Missed/vomited dose:** Contact the clinic for assessment; do not double, replace a vomited dose or restart an old dose independently.",
+      "**Safety:** Avoid alcohol and non-prescribed sedatives; arrange interaction review before starting, stopping or changing other medicines.",
+      "**Emergency:** Severe sleepiness, inability to wake or slow/difficult breathing requires immediate emergency help; do not give another dose. Discussed access to naloxone and caregiver training where locally available.",
+      "**Continuity:** Explained attendance, dispensing times and clinic rules. Arrange treatment continuity before travel, admission, detention or transfer.",
+      "**Session follow-up:** Assess withdrawal, sedation and adherence during the first treatment week; use the facility assessment form and discuss dose concerns with the prescriber.",
+      "**Session follow-up:** Provide staged counselling during the first two weeks; record topics covered and the next session."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=6",
+    "sourceName": "KKM methadone counselling · 2019 manual code 01",
+    "page": 6,
+    "status": "Source-derived draft",
+    "visibility": "shared",
+    "tags": [
+      "Methadone",
+      "Kes baru",
+      "New case",
+      "Code 01"
+    ],
+    "checklistSource": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+    "checklistSources": [
+      "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=6",
+      "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain"
+    ],
+    "sourceNotes": "Adapted from the two supplied KKM PDFs. Category 1: Kes baru. Manual printed p3 (PDF p4); session frequency printed p6 (PDF p7). Fixed dosing/replacement tables are not patient instructions; apply current facility assessment and prescribing protocols.",
+    "sourceReferences": [
+      {
+        "title": "KKM Manual Pelaksanaan Perkhidmatan Kaunseling Methadone (2019)",
+        "url": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+        "pages": "Category 1: printed p3 / uploaded PDF p4; session timing: printed p6 / PDF p7; code list: PDF p9."
+      },
+      {
+        "title": "KKM Garis Panduan Kaunseling Methadone (uploaded edition)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=6",
+        "pages": "Printed pp1–3 (PDF 6–8)."
+      },
+      {
+        "title": "FDA supplementary naloxone and emergency-response guidance",
+        "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain",
+        "pages": "Supplementary safety guidance; local availability and training apply."
+      }
+    ],
+    "original": ""
+  },
+  {
+    "id": "kkm-methadone-category-02",
+    "title": "Methadone 02 — Dos bawa balik (DBB / Take-home doses)",
+    "category": "Methadone",
+    "text": "Counselling code: 2 — Dos bawa balik.\nCounselled on methadone — take-home doses (DBB):\n\n• Eligibility: Explained that DBB requires clinic approval and reassessment of stability, understanding, adherence and safe storage; follow the authorised supply arrangement.\n• Correct dose: Use the individually labelled dose for the stated day and prescribed time. Drink orally as instructed; never combine days, share, inject or take extra doses.\n• Storage: Keep labelled containers securely locked, out of sight and reach of children and other people, away from heat and sunlight. Follow the supplied storage label and clinic instructions.\n• Missed/lost/vomited dose: Contact the clinic promptly; do not replace, double or borrow a dose. Follow return/disposal instructions for unused medicine.\n• Poisoning risk: Even a small amount may be fatal to another person. Suspected accidental ingestion or overdose requires immediate emergency help; do not wait for symptoms or induce vomiting.\n• Emergency plan: Explained warning signs of severe sedation or slowed breathing, avoiding alcohol/sedatives, and caregiver access to naloxone/training where available.\n\nPatient understood.",
+    "checklist": [
+      "**Eligibility:** Explained that DBB requires clinic approval and reassessment of stability, understanding, adherence and safe storage; follow the authorised supply arrangement.",
+      "**Correct dose:** Use the individually labelled dose for the stated day and prescribed time. Drink orally as instructed; never combine days, share, inject or take extra doses.",
+      "**Storage:** Keep labelled containers securely locked, out of sight and reach of children and other people, away from heat and sunlight. Follow the supplied storage label and clinic instructions.",
+      "**Missed/lost/vomited dose:** Contact the clinic promptly; do not replace, double or borrow a dose. Follow return/disposal instructions for unused medicine.",
+      "**Poisoning risk:** Even a small amount may be fatal to another person. Suspected accidental ingestion or overdose requires immediate emergency help; do not wait for symptoms or induce vomiting.",
+      "**Emergency plan:** Explained warning signs of severe sedation or slowed breathing, avoiding alcohol/sedatives, and caregiver access to naloxone/training where available.",
+      "**Session follow-up:** Confirm understanding by asking the patient to explain the daily labels, locked storage and emergency actions.",
+      "**Session follow-up:** Reassess DBB stability using the facility assessment form; counsel at first DBB supply and periodically as needed."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=16",
+    "sourceName": "KKM methadone counselling · 2019 manual code 02",
+    "page": 16,
+    "status": "Source-derived draft",
+    "visibility": "shared",
+    "tags": [
+      "Methadone",
+      "Dos bawa balik",
+      "Take-home doses (DBB)",
+      "Code 02"
+    ],
+    "checklistSource": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+    "checklistSources": [
+      "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=16",
+      "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain"
+    ],
+    "sourceNotes": "Adapted from the two supplied KKM PDFs. Category 2: Dos bawa balik. Manual printed p4 (PDF p5); session frequency printed p6 (PDF p7). Fixed dosing/replacement tables are not patient instructions; apply current facility assessment and prescribing protocols.",
+    "sourceReferences": [
+      {
+        "title": "KKM Manual Pelaksanaan Perkhidmatan Kaunseling Methadone (2019)",
+        "url": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+        "pages": "Category 2: printed p4 / uploaded PDF p5; session timing: printed p6 / PDF p7; code list: PDF p9."
+      },
+      {
+        "title": "KKM Garis Panduan Kaunseling Methadone (uploaded edition)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=16",
+        "pages": "Printed pp11–12 (PDF 16–17)."
+      },
+      {
+        "title": "FDA supplementary naloxone and emergency-response guidance",
+        "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain",
+        "pages": "Supplementary safety guidance; local availability and training apply."
+      }
+    ],
+    "original": ""
+  },
+  {
+    "id": "kkm-methadone-category-03",
+    "title": "Methadone 03 — Kesan sampingan (Adverse effects)",
+    "category": "Methadone",
+    "text": "Counselling code: 3 — Kesan sampingan.\nCounselled on methadone — adverse effects:\n\n• Common effects: Discussed constipation, nausea/vomiting, drowsiness, sweating, dry mouth/dental problems, weight change and reduced sexual function; report persistent or troublesome symptoms.\n• Constipation: Discussed fibre, activity and appropriate fluids within any fluid restriction, plus the agreed laxative plan. Severe abdominal pain, vomiting or inability to pass stool needs assessment.\n• Nausea/oral care: Food may improve nausea if compatible with the clinic’s dosing instructions. Maintain brushing, regular dental review and reduced sugary drinks; sugar-free gum may help dry mouth.\n• Drowsiness: Avoid driving/machinery while affected and avoid alcohol or non-prescribed sedatives. Report worsening sedation for prompt dose/interaction review.\n• Sleep/other effects: Discussed regular sleep routines and review of stimulants. Seek clinical review for persistent sweating, oedema, fatigue or sexual problems; do not change the dose or add sleeping medicines independently.\n• Urgent symptoms: Inability to wake or slow/difficult breathing requires emergency help. Fainting or marked palpitations needs urgent medical assessment.\n\nPatient understood.",
+    "checklist": [
+      "**Common effects:** Discussed constipation, nausea/vomiting, drowsiness, sweating, dry mouth/dental problems, weight change and reduced sexual function; report persistent or troublesome symptoms.",
+      "**Constipation:** Discussed fibre, activity and appropriate fluids within any fluid restriction, plus the agreed laxative plan. Severe abdominal pain, vomiting or inability to pass stool needs assessment.",
+      "**Nausea/oral care:** Food may improve nausea if compatible with the clinic’s dosing instructions. Maintain brushing, regular dental review and reduced sugary drinks; sugar-free gum may help dry mouth.",
+      "**Drowsiness:** Avoid driving/machinery while affected and avoid alcohol or non-prescribed sedatives. Report worsening sedation for prompt dose/interaction review.",
+      "**Sleep/other effects:** Discussed regular sleep routines and review of stimulants. Seek clinical review for persistent sweating, oedema, fatigue or sexual problems; do not change the dose or add sleeping medicines independently.",
+      "**Urgent symptoms:** Inability to wake or slow/difficult breathing requires emergency help. Fainting or marked palpitations needs urgent medical assessment.",
+      "**Session follow-up:** Record the reported symptom, onset, severity, dose timing, co-medications and substances; distinguish adverse effects from withdrawal or intoxication.",
+      "**Session follow-up:** Reassess symptoms after management and refer/discuss with the prescriber when necessary."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=9",
+    "sourceName": "KKM methadone counselling · 2019 manual code 03",
+    "page": 9,
+    "status": "Source-derived draft",
+    "visibility": "shared",
+    "tags": [
+      "Methadone",
+      "Kesan sampingan",
+      "Adverse effects",
+      "Code 03"
+    ],
+    "checklistSource": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+    "checklistSources": [
+      "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=9"
+    ],
+    "sourceNotes": "Adapted from the two supplied KKM PDFs. Category 3: Kesan sampingan. Manual printed p4 (PDF p5); session frequency printed p6 (PDF p7). Fixed dosing/replacement tables are not patient instructions; apply current facility assessment and prescribing protocols.",
+    "sourceReferences": [
+      {
+        "title": "KKM Manual Pelaksanaan Perkhidmatan Kaunseling Methadone (2019)",
+        "url": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+        "pages": "Category 3: printed p4 / uploaded PDF p5; session timing: printed p6 / PDF p7; code list: PDF p9."
+      },
+      {
+        "title": "KKM Garis Panduan Kaunseling Methadone (uploaded edition)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=9",
+        "pages": "Printed pp4–6 (PDF 9–11)."
+      }
+    ],
+    "original": ""
+  },
+  {
+    "id": "kkm-methadone-category-04",
+    "title": "Methadone 04 — Komplians (Adherence and missed doses)",
+    "category": "Methadone",
+    "text": "Counselling code: 4 — Komplians.\nCounselled on methadone — adherence and missed doses:\n\n• Daily attendance: Reinforced treatment benefits and regular supervised dosing. Explored practical barriers to attendance and agreed reminders, support and a follow-up plan.\n• Missed doses: Contact the clinic as soon as a dose is missed; never double or use stored/borrowed methadone to catch up.\n• Tolerance: Explained that tolerance may fall after treatment gaps and resuming the previous dose can cause overdose. The clinic will assess missed days, current opioid use and intoxication before deciding the dose or re-induction.\n• Withdrawal: Discussed cravings, yawning, watery eyes/runny nose, aches, sweating, restlessness, insomnia and diarrhoea; report symptoms rather than self-adjusting.\n• Vomited dose: Report the time of vomiting and whether dosing was witnessed. Any replacement requires clinic/prescriber assessment; do not take another dose independently.\n• Safety/continuity: Avoid alcohol and non-prescribed sedatives. Arrange verified continuity for travel, hospitalisation or detention. Inability to wake or slowed breathing requires emergency help.\n\nPatient understood.",
+    "checklist": [
+      "**Daily attendance:** Reinforced treatment benefits and regular supervised dosing. Explored practical barriers to attendance and agreed reminders, support and a follow-up plan.",
+      "**Missed doses:** Contact the clinic as soon as a dose is missed; never double or use stored/borrowed methadone to catch up.",
+      "**Tolerance:** Explained that tolerance may fall after treatment gaps and resuming the previous dose can cause overdose. The clinic will assess missed days, current opioid use and intoxication before deciding the dose or re-induction.",
+      "**Withdrawal:** Discussed cravings, yawning, watery eyes/runny nose, aches, sweating, restlessness, insomnia and diarrhoea; report symptoms rather than self-adjusting.",
+      "**Vomited dose:** Report the time of vomiting and whether dosing was witnessed. Any replacement requires clinic/prescriber assessment; do not take another dose independently.",
+      "**Safety/continuity:** Avoid alcohol and non-prescribed sedatives. Arrange verified continuity for travel, hospitalisation or detention. Inability to wake or slowed breathing requires emergency help.",
+      "**Session follow-up:** Review missed-day history, barriers, intoxication/withdrawal and other opioid use; seek prescriber review when dose reassessment is needed.",
+      "**Session follow-up:** Document the agreed attendance plan and reassess adherence; do not apply a fixed missed-dose reduction without clinical assessment."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=8",
+    "sourceName": "KKM methadone counselling · 2019 manual code 04",
+    "page": 8,
+    "status": "Source-derived draft",
+    "visibility": "shared",
+    "tags": [
+      "Methadone",
+      "Komplians",
+      "Adherence and missed doses",
+      "Code 04"
+    ],
+    "checklistSource": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+    "checklistSources": [
+      "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=8"
+    ],
+    "sourceNotes": "Adapted from the two supplied KKM PDFs. Category 4: Komplians. Manual printed p4 (PDF p5); session frequency printed p6 (PDF p7). Fixed dosing/replacement tables are not patient instructions; apply current facility assessment and prescribing protocols.",
+    "sourceReferences": [
+      {
+        "title": "KKM Manual Pelaksanaan Perkhidmatan Kaunseling Methadone (2019)",
+        "url": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+        "pages": "Category 4: printed p4 / uploaded PDF p5; session timing: printed p6 / PDF p7; code list: PDF p9."
+      },
+      {
+        "title": "KKM Garis Panduan Kaunseling Methadone (uploaded edition)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=8",
+        "pages": "Printed pp1, 3–4, 10–11 (PDF 6, 8–9, 15–16)."
+      }
+    ],
+    "original": ""
+  },
+  {
+    "id": "kkm-methadone-category-05",
+    "title": "Methadone 05 — Interaksi ubat (Drug interactions)",
+    "category": "Methadone",
+    "text": "Counselling code: 5 — Interaksi ubat.\nCounselled on methadone — drug interactions:\n\n• Medicine review: Explained the need for a full medication review, including prescriptions, OTC cough/cold/pain products, supplements, traditional remedies, alcohol and other substances, before any start, stop or dose change.\n• Interaction effects: Other medicines may reduce methadone effect and trigger withdrawal, or increase toxicity/sedation. Examples requiring review include rifampicin, some HIV medicines, antiepileptics and sedatives; the action depends on the exact combination.\n• Administration: Follow the confirmed plan for methadone and the interacting treatment; separating doses does not prevent every interaction. Do not change or stop either treatment independently.\n• Monitor both changes: Report new cravings, withdrawal, excessive sleepiness or slowed breathing during treatment and after an interacting medicine is stopped; the methadone dose may need prescriber review.\n• TB/HIV/hepatitis care: Reinforced continuing prescribed treatment, adherence, follow-up and infection-prevention advice relevant to the condition.\n• Urgent symptoms: Severe sedation or slow/difficult breathing requires emergency help; fainting or marked palpitations needs urgent assessment.\n\nPatient understood.",
+    "checklist": [
+      "**Medicine review:** Explained the need for a full medication review, including prescriptions, OTC cough/cold/pain products, supplements, traditional remedies, alcohol and other substances, before any start, stop or dose change.",
+      "**Interaction effects:** Other medicines may reduce methadone effect and trigger withdrawal, or increase toxicity/sedation. Examples requiring review include rifampicin, some HIV medicines, antiepileptics and sedatives; the action depends on the exact combination.",
+      "**Administration:** Follow the confirmed plan for methadone and the interacting treatment; separating doses does not prevent every interaction. Do not change or stop either treatment independently.",
+      "**Monitor both changes:** Report new cravings, withdrawal, excessive sleepiness or slowed breathing during treatment and after an interacting medicine is stopped; the methadone dose may need prescriber review.",
+      "**TB/HIV/hepatitis care:** Reinforced continuing prescribed treatment, adherence, follow-up and infection-prevention advice relevant to the condition.",
+      "**Urgent symptoms:** Severe sedation or slow/difficult breathing requires emergency help; fainting or marked palpitations needs urgent assessment.",
+      "**Session follow-up:** Identify the exact drug, dose, start/stop dates and interaction; agree monitoring during and after the interacting treatment.",
+      "**Session follow-up:** Counsel when interacting treatment starts, including anti-TB/HIV medicines; communicate dose concerns to the prescriber."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=11",
+    "sourceName": "KKM methadone counselling · 2019 manual code 05",
+    "page": 11,
+    "status": "Source-derived draft",
+    "visibility": "shared",
+    "tags": [
+      "Methadone",
+      "Interaksi ubat",
+      "Drug interactions",
+      "Code 05"
+    ],
+    "checklistSource": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+    "checklistSources": [
+      "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=11"
+    ],
+    "sourceNotes": "Adapted from the two supplied KKM PDFs. Category 5: Interaksi ubat. Manual printed p4 (PDF p5); session frequency printed p6 (PDF p7). Fixed dosing/replacement tables are not patient instructions; apply current facility assessment and prescribing protocols.",
+    "sourceReferences": [
+      {
+        "title": "KKM Manual Pelaksanaan Perkhidmatan Kaunseling Methadone (2019)",
+        "url": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+        "pages": "Category 5: printed p4 / uploaded PDF p5; session timing: printed p6 / PDF p7; code list: PDF p9."
+      },
+      {
+        "title": "KKM Garis Panduan Kaunseling Methadone (uploaded edition)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=11",
+        "pages": "Printed pp6–8 (PDF 11–13)."
+      }
+    ],
+    "original": ""
+  },
+  {
+    "id": "kkm-methadone-category-06",
+    "title": "Methadone 06 — Dadah terlarang / Polisubstans (Other substance use)",
+    "category": "Methadone",
+    "text": "Counselling code: 6 — Dadah terlarang / Polisubstans.\nCounselled on methadone — other substance use:\n\n• Disclosure and support: Discussed substance use without judgement, including heroin/other opioids, benzodiazepines, alcohol and stimulants; explored triggers and offered treatment-team support.\n• Combined risk: Methadone with alcohol, sedatives or other opioids can cause dangerous sedation, respiratory depression and death. Stimulants do not make the combination safe; avoid using additional substances to manage cravings or adverse effects.\n• Clinic review: Report recent use, intoxication, missed doses or worsening cravings before dosing. The treatment team must assess safety and dose adequacy; do not increase or stop methadone independently.\n• Harm reduction: Discussed HIV/hepatitis risk, avoiding shared injecting equipment, appropriate testing and access to locally available harm-reduction services.\n• Overdose response: Inability to wake or slowed breathing requires immediate emergency help. Discussed naloxone access and training for the patient/support person where available; emergency care is still required after naloxone.\n• Follow-up: Agreed continued engagement with methadone care and support for the other substance use.\n\nPatient understood.",
+    "checklist": [
+      "**Disclosure and support:** Discussed substance use without judgement, including heroin/other opioids, benzodiazepines, alcohol and stimulants; explored triggers and offered treatment-team support.",
+      "**Combined risk:** Methadone with alcohol, sedatives or other opioids can cause dangerous sedation, respiratory depression and death. Stimulants do not make the combination safe; avoid using additional substances to manage cravings or adverse effects.",
+      "**Clinic review:** Report recent use, intoxication, missed doses or worsening cravings before dosing. The treatment team must assess safety and dose adequacy; do not increase or stop methadone independently.",
+      "**Harm reduction:** Discussed HIV/hepatitis risk, avoiding shared injecting equipment, appropriate testing and access to locally available harm-reduction services.",
+      "**Overdose response:** Inability to wake or slowed breathing requires immediate emergency help. Discussed naloxone access and training for the patient/support person where available; emergency care is still required after naloxone.",
+      "**Follow-up:** Agreed continued engagement with methadone care and support for the other substance use.",
+      "**Session follow-up:** Assess the substance, timing, route, frequency, reasons for use, intoxication and overdose risk; arrange clinician review when indicated.",
+      "**Session follow-up:** Provide counselling when screening is positive or use is disclosed; assess adherence and dose adequacy for additional opioid use."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=13",
+    "sourceName": "KKM methadone counselling · 2019 manual code 06",
+    "page": 13,
+    "status": "Source-derived draft",
+    "visibility": "shared",
+    "tags": [
+      "Methadone",
+      "Dadah terlarang / Polisubstans",
+      "Other substance use",
+      "Code 06"
+    ],
+    "checklistSource": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+    "checklistSources": [
+      "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=13",
+      "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain"
+    ],
+    "sourceNotes": "Adapted from the two supplied KKM PDFs. Category 6: Dadah terlarang / Polisubstans. Manual printed p4 (PDF p5); session frequency printed p6 (PDF p7). Fixed dosing/replacement tables are not patient instructions; apply current facility assessment and prescribing protocols.",
+    "sourceReferences": [
+      {
+        "title": "KKM Manual Pelaksanaan Perkhidmatan Kaunseling Methadone (2019)",
+        "url": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+        "pages": "Category 6: printed p4 / uploaded PDF p5; session timing: printed p6 / PDF p7; code list: PDF p9."
+      },
+      {
+        "title": "KKM Garis Panduan Kaunseling Methadone (uploaded edition)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=13",
+        "pages": "Printed pp1, 6–10, 12 (PDF 6, 11–15, 17)."
+      },
+      {
+        "title": "FDA supplementary naloxone and emergency-response guidance",
+        "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain",
+        "pages": "Supplementary safety guidance; local availability and training apply."
+      }
+    ],
+    "original": ""
+  },
+  {
+    "id": "kkm-methadone-category-07",
+    "title": "Methadone 07 — Perubahan dos (naik/turun) (Dose increase or decrease)",
+    "category": "Methadone",
+    "text": "Counselling code: 7 — Perubahan dos (naik/turun).\nCounselled on methadone — dose increase or decrease:\n\n• Confirm change: Explained the prescribed new dose, start date and reason for change. Use only the current labelled dose; do not combine old and new supplies or make further changes independently.\n• Dose increase: Discussed the balance between withdrawal/craving control and oversedation. Watch for increasing sleepiness, slurred speech, unsteadiness or slowed breathing over the following days; avoid alcohol and non-prescribed sedatives.\n• Emergency action: Inability to wake or slow/difficult breathing requires immediate emergency help; do not give another dose. Naloxone may be used if available with appropriate training, while emergency help is sought.\n• Dose decrease: Discussed possible cravings, restlessness, aches, runny nose, insomnia or diarrhoea. Report symptoms promptly; do not compensate with extra methadone or other opioids.\n• Daily safety: Keep clinic attendance and monitoring; avoid driving/machinery when drowsy. Report missed or vomited doses and new or stopped medicines.\n• Review: Explained that the prescriber reassesses the balance of effectiveness and adverse effects before further adjustment.\n\nPatient understood.",
+    "checklist": [
+      "**Confirm change:** Explained the prescribed new dose, start date and reason for change. Use only the current labelled dose; do not combine old and new supplies or make further changes independently.",
+      "**Dose increase:** Discussed the balance between withdrawal/craving control and oversedation. Watch for increasing sleepiness, slurred speech, unsteadiness or slowed breathing over the following days; avoid alcohol and non-prescribed sedatives.",
+      "**Emergency action:** Inability to wake or slow/difficult breathing requires immediate emergency help; do not give another dose. Naloxone may be used if available with appropriate training, while emergency help is sought.",
+      "**Dose decrease:** Discussed possible cravings, restlessness, aches, runny nose, insomnia or diarrhoea. Report symptoms promptly; do not compensate with extra methadone or other opioids.",
+      "**Daily safety:** Keep clinic attendance and monitoring; avoid driving/machinery when drowsy. Report missed or vomited doses and new or stopped medicines.",
+      "**Review:** Explained that the prescriber reassesses the balance of effectiveness and adverse effects before further adjustment.",
+      "**Session follow-up:** Record whether the dose increased or decreased, prescribed dose/date and reason; assess sedation, withdrawal, adherence and interacting substances.",
+      "**Session follow-up:** Reassess after the change and communicate concerns to the prescriber; document only the relevant increase/decrease branch."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=13",
+    "sourceName": "KKM methadone counselling · 2019 manual code 07",
+    "page": 13,
+    "status": "Source-derived draft",
+    "visibility": "shared",
+    "tags": [
+      "Methadone",
+      "Perubahan dos (naik/turun)",
+      "Dose increase or decrease",
+      "Code 07"
+    ],
+    "checklistSource": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+    "checklistSources": [
+      "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=13",
+      "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain"
+    ],
+    "sourceNotes": "Adapted from the two supplied KKM PDFs. Category 7: Perubahan dos (naik/turun). Manual printed p5 (PDF p6); session frequency printed p6 (PDF p7). Fixed dosing/replacement tables are not patient instructions; apply current facility assessment and prescribing protocols.",
+    "sourceReferences": [
+      {
+        "title": "KKM Manual Pelaksanaan Perkhidmatan Kaunseling Methadone (2019)",
+        "url": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+        "pages": "Category 7: printed p5 / uploaded PDF p6; session timing: printed p6 / PDF p7; code list: PDF p9."
+      },
+      {
+        "title": "KKM Garis Panduan Kaunseling Methadone (uploaded edition)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=13",
+        "pages": "Printed pp1–5, 8–11 (PDF 6–10, 13–16)."
+      },
+      {
+        "title": "FDA supplementary naloxone and emergency-response guidance",
+        "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain",
+        "pages": "Supplementary safety guidance; local availability and training apply."
+      }
+    ],
+    "original": ""
+  },
+  {
+    "id": "kkm-methadone-category-08",
+    "title": "Methadone 08 — Rujukan / Pindah masuk (Referral or transfer-in)",
+    "category": "Methadone",
+    "text": "Counselling code: 8 — Rujukan / Pindah masuk.\nCounselled on methadone — referral or transfer-in:\n\n• Orientation: Explained the receiving clinic’s dispensing times, attendance/identification requirements, contact details and arrangements for weekends or holidays.\n• Verified continuity: Explained that the receiving team must confirm the treatment record, current prescribed dose, last administered dose and any take-home supply before continuing; avoid duplicate dosing across facilities.\n• Treatment review: Reviewed the purpose of methadone, correct oral use, supervision/DBB arrangements, adverse effects, overdose warning signs and medicine/substance interactions as needed.\n• Missed/vomited doses: Report any treatment gaps or vomiting; do not restart an old dose or take replacement doses independently. Tolerance and current clinical status require assessment.\n• Ongoing care: Keep appointments and report current medicines, other substances and health concerns. Arrange continuity before travel, admission or detention.\n• Safety: Avoid alcohol/non-prescribed sedatives and driving while drowsy. Severe sedation or slow/difficult breathing requires emergency help.\n\nPatient understood.",
+    "checklist": [
+      "**Orientation:** Explained the receiving clinic’s dispensing times, attendance/identification requirements, contact details and arrangements for weekends or holidays.",
+      "**Verified continuity:** Explained that the receiving team must confirm the treatment record, current prescribed dose, last administered dose and any take-home supply before continuing; avoid duplicate dosing across facilities.",
+      "**Treatment review:** Reviewed the purpose of methadone, correct oral use, supervision/DBB arrangements, adverse effects, overdose warning signs and medicine/substance interactions as needed.",
+      "**Missed/vomited doses:** Report any treatment gaps or vomiting; do not restart an old dose or take replacement doses independently. Tolerance and current clinical status require assessment.",
+      "**Ongoing care:** Keep appointments and report current medicines, other substances and health concerns. Arrange continuity before travel, admission or detention.",
+      "**Safety:** Avoid alcohol/non-prescribed sedatives and driving while drowsy. Severe sedation or slow/difficult breathing requires emergency help.",
+      "**Session follow-up:** Verify referral/prescription documents, dose, last administration, missed days and remaining DBB with the originating facility before supply.",
+      "**Session follow-up:** Assess understanding and reinforce the required topics for transfer-in or long-term referral; document outstanding issues and follow-up."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=6",
+    "sourceName": "KKM methadone counselling · 2019 manual code 08",
+    "page": 6,
+    "status": "Source-derived draft",
+    "visibility": "shared",
+    "tags": [
+      "Methadone",
+      "Rujukan / Pindah masuk",
+      "Referral or transfer-in",
+      "Code 08"
+    ],
+    "checklistSource": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+    "checklistSources": [
+      "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=6"
+    ],
+    "sourceNotes": "Adapted from the two supplied KKM PDFs. Category 8: Rujukan / Pindah masuk. Manual printed p5 (PDF p6); session frequency printed p6 (PDF p7). Fixed dosing/replacement tables are not patient instructions; apply current facility assessment and prescribing protocols.",
+    "sourceReferences": [
+      {
+        "title": "KKM Manual Pelaksanaan Perkhidmatan Kaunseling Methadone (2019)",
+        "url": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+        "pages": "Category 8: printed p5 / uploaded PDF p6; session timing: printed p6 / PDF p7; code list: PDF p9."
+      },
+      {
+        "title": "KKM Garis Panduan Kaunseling Methadone (uploaded edition)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=6",
+        "pages": "Printed pp1–4, 12 (PDF 6–9, 17)."
+      }
+    ],
+    "original": ""
+  },
+  {
+    "id": "kkm-methadone-category-09",
+    "title": "Methadone 09 — Pemberhentian sukarela (Voluntary discontinuation / gradual taper)",
+    "category": "Methadone",
+    "text": "Counselling code: 9 — Pemberhentian sukarela.\nCounselled on methadone — voluntary discontinuation / gradual taper:\n\n• Shared decision: Discussed the benefits of continuing methadone, reasons for wanting to stop and support needs. Any reduction must follow an individual prescriber-supervised gradual taper; do not stop abruptly.\n• Withdrawal: Explained possible cravings, aches, yawning, runny nose, restlessness, poor sleep, nausea or diarrhoea. Report symptoms early so the treatment team can review the pace and plan.\n• Relapse prevention: Discussed triggers, coping strategies, counselling/support contacts and keeping follow-up during and after tapering. Seek help promptly if cravings or opioid use recur.\n• Tolerance and overdose: Explained that reduced tolerance makes return to a previous opioid dose dangerous. Do not restart old methadone doses or self-treat with other opioids; re-entry/re-induction requires clinical assessment.\n• Emergency preparation: Discussed naloxone access and caregiver training where available; suspected overdose still requires immediate emergency care.\n• Continuity: Agreed to contact the treatment team before further dose changes and to review withdrawal, wellbeing and the wish to continue tapering at follow-up.\n\nPatient understood.",
+    "checklist": [
+      "**Shared decision:** Discussed the benefits of continuing methadone, reasons for wanting to stop and support needs. Any reduction must follow an individual prescriber-supervised gradual taper; do not stop abruptly.",
+      "**Withdrawal:** Explained possible cravings, aches, yawning, runny nose, restlessness, poor sleep, nausea or diarrhoea. Report symptoms early so the treatment team can review the pace and plan.",
+      "**Relapse prevention:** Discussed triggers, coping strategies, counselling/support contacts and keeping follow-up during and after tapering. Seek help promptly if cravings or opioid use recur.",
+      "**Tolerance and overdose:** Explained that reduced tolerance makes return to a previous opioid dose dangerous. Do not restart old methadone doses or self-treat with other opioids; re-entry/re-induction requires clinical assessment.",
+      "**Emergency preparation:** Discussed naloxone access and caregiver training where available; suspected overdose still requires immediate emergency care.",
+      "**Continuity:** Agreed to contact the treatment team before further dose changes and to review withdrawal, wellbeing and the wish to continue tapering at follow-up.",
+      "**Session follow-up:** Assess the patient’s goals, reasons, stability, withdrawal and relapse risk; discuss the individual plan with the prescriber.",
+      "**Session follow-up:** Reassess withdrawal and support needs; arrange prompt clinical review or treatment re-entry when necessary."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=16",
+    "sourceName": "KKM methadone counselling · 2019 manual code 09",
+    "page": 16,
+    "status": "Source-derived draft",
+    "visibility": "shared",
+    "tags": [
+      "Methadone",
+      "Pemberhentian sukarela",
+      "Voluntary discontinuation / gradual taper",
+      "Code 09"
+    ],
+    "checklistSource": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+    "checklistSources": [
+      "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=16",
+      "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain"
+    ],
+    "sourceNotes": "Adapted from the two supplied KKM PDFs. Category 9: Pemberhentian sukarela. Manual printed p5 (PDF p6); session frequency printed p6 (PDF p7). Fixed dosing/replacement tables are not patient instructions; apply current facility assessment and prescribing protocols.",
+    "sourceReferences": [
+      {
+        "title": "KKM Manual Pelaksanaan Perkhidmatan Kaunseling Methadone (2019)",
+        "url": "https://sites.google.com/moh.gov.my/portalfarmasipkdkt/methadone",
+        "pages": "Category 9: printed p5 / uploaded PDF p6; session timing: printed p6 / PDF p7; code list: PDF p9."
+      },
+      {
+        "title": "KKM Garis Panduan Kaunseling Methadone (uploaded edition)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/garis-panduan-kaunseling-methadone.pdf#page=16",
+        "pages": "Printed pp1–3, 10–11 (PDF 6–8, 15–16)."
+      },
+      {
+        "title": "FDA supplementary naloxone and emergency-response guidance",
+        "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-recommends-health-care-professionals-discuss-naloxone-all-patients-when-prescribing-opioid-pain",
+        "pages": "Supplementary safety guidance; local availability and training apply."
+      }
+    ],
+    "original": ""
   }
 ]
