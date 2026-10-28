@@ -315,5 +315,26 @@
       "Ask the patient to demonstrate the technique back after viewing."
     ],
     "status": "KKM-derived video resource"
+  },
+  {
+    "id": "kkm-ndmaps-2026",
+    "title": "Nicotine Dependence Management Pharmacy Service Protocol (NDMaPS)",
+    "edition": "Third edition · 2026",
+    "publisher": "KKM",
+    "topics": [
+      "Smoking cessation",
+      "Nicotine dependence",
+      "NRT",
+      "Varenicline"
+    ],
+    "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "checked": "28 Oct 2026",
+    "coverage": "Pharmacotherapy counselling in Appendix 5, printed pages 25–31 (PDF pages 33–39). Replaces the 2019 pharmacy smoking cessation guide.",
+    "points": [
+      "Covers nicotine gum, patch, mouth spray, varenicline, cytisine, bupropion SR and nortriptyline.",
+      "Counselr notes are adapted documentation drafts; check the prescribed regimen and supplied product before copying.",
+      "The separate 24-hour patch regimen and varenicline treatment duration are cross-referenced to FUKKM."
+    ],
+    "status": "8 counselling templates adapted"
   }
 ]

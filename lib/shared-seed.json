@@ -4298,5 +4298,266 @@
     "checklistPage": 389,
     "briefText": "Counselled on Zidovudine / Lamivudine: indication and prescribed dose, frequency and duration, correct administration and adherence, missed-dose action, relevant adverse effects and their management, storage and safe handling. Patient understood.",
     "visibility": "shared"
+  },
+  {
+    "id": "kkm-smoking-gum",
+    "title": "Nicotine gum",
+    "category": "Smoking cessation",
+    "text": "Counselled on Nicotine gum:\n\n• Purpose: Relieves nicotine withdrawal; use the prescribed strength and schedule. When used alone, the protocol advises one piece every 1–2 hours; with a patch, use for breakthrough cravings as directed. Maximum 24 pieces daily.\n• Technique: Chew slowly until the taste develops, then hold between cheek and gum. Repeat gentle chewing and parking for about 30 minutes; do not chew continuously like ordinary gum.\n• Food and drinks: Avoid food and drinks other than water for 15 minutes beforehand; do not eat or drink with gum in the mouth.\n• Effects: Mouth discomfort, hiccups, indigestion or jaw ache may improve when technique is corrected.\n• Precautions: Tell the pharmacist about pregnancy/breastfeeding, a heart attack within two weeks, serious arrhythmia or worsening angina before NRT use.\n\nPatient understood and able to demonstrate the technique.",
+    "checklist": [
+      "Purpose: Relieves nicotine withdrawal; use the prescribed strength and schedule. When used alone, the protocol advises one piece every 1–2 hours; with a patch, use for breakthrough cravings as directed. Maximum 24 pieces daily.",
+      "Technique: Chew slowly until the taste develops, then hold between cheek and gum. Repeat gentle chewing and parking for about 30 minutes; do not chew continuously like ordinary gum.",
+      "Food and drinks: Avoid food and drinks other than water for 15 minutes beforehand; do not eat or drink with gum in the mouth.",
+      "Effects: Mouth discomfort, hiccups, indigestion or jaw ache may improve when technique is corrected.",
+      "Precautions: Tell the pharmacist about pregnancy/breastfeeding, a heart attack within two weeks, serious arrhythmia or worsening angina before NRT use."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "sourceName": "KKM NDMaPS Protocol, 3rd edition (2026)",
+    "page": 33,
+    "status": "KKM-derived counselling draft",
+    "tags": [
+      "Smoking cessation",
+      "Nicotine dependence"
+    ],
+    "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "checklistPage": 33,
+    "checklistSources": [],
+    "briefText": "Counselled on Nicotine gum:\n\n• Purpose: Relieves nicotine withdrawal; use the prescribed strength and schedule. When used alone, the protocol advises one piece every 1–2 hours; with a patch, use for breakthrough cravings as directed. Maximum 24 pieces daily.\n• Technique: Chew slowly until the taste develops, then hold between cheek and gum. Repeat gentle chewing and parking for about 30 minutes; do not chew continuously like ordinary gum.\n• Food and drinks: Avoid food and drinks other than water for 15 minutes beforehand; do not eat or drink with gum in the mouth.\n• Effects: Mouth discomfort, hiccups, indigestion or jaw ache may improve when technique is corrected.\n• Precautions: Tell the pharmacist about pregnancy/breastfeeding, a heart attack within two weeks, serious arrhythmia or worsening angina before NRT use.\n\nPatient understood and able to demonstrate the technique.",
+    "visibility": "shared",
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "publisher-url",
+      "reason": "Official KKM NDMaPS 2026 pharmacotherapy counselling guide; FUKKM where specified."
+    }
+  },
+  {
+    "id": "kkm-smoking-patch-16h",
+    "title": "Nicotine patch — 16-hour",
+    "category": "Smoking cessation",
+    "text": "Counselled on Nicotine patch — 16-hour:\n\n• Schedule: Apply the prescribed patch in the morning and remove at bedtime. This template is for 16-hour products.\n• Taper: Follow the prescribed step-down plan. KKM regimen for ≥15 cigarettes/day: 25 mg for 8 weeks, 15 mg for 2 weeks, then 10 mg for 2 weeks. For <15/day: 15 mg for 8 weeks, then 10 mg for 4 weeks. Use one patch daily.\n• Application: Use intact, relatively hairless skin such as the upper arm, chest or hip. Change application sites to reduce irritation; avoid reusing the same site within the week.\n• Disposal: Fold the used patch onto itself and put it back in its pouch before disposal.\n• Effects: Discuss skin irritation, headache, dizziness, nausea or disturbed sleep/vivid dreams with the pharmacist.\n• Precautions: Tell the pharmacist about pregnancy/breastfeeding, a heart attack within two weeks, serious arrhythmia or worsening angina before NRT use.\n\nPatient understood and able to demonstrate the technique.",
+    "checklist": [
+      "Schedule: Apply the prescribed patch in the morning and remove at bedtime. This template is for 16-hour products.",
+      "Taper: Follow the prescribed step-down plan. KKM regimen for ≥15 cigarettes/day: 25 mg for 8 weeks, 15 mg for 2 weeks, then 10 mg for 2 weeks. For <15/day: 15 mg for 8 weeks, then 10 mg for 4 weeks. Use one patch daily.",
+      "Application: Use intact, relatively hairless skin such as the upper arm, chest or hip. Change application sites to reduce irritation; avoid reusing the same site within the week.",
+      "Disposal: Fold the used patch onto itself and put it back in its pouch before disposal.",
+      "Effects: Discuss skin irritation, headache, dizziness, nausea or disturbed sleep/vivid dreams with the pharmacist.",
+      "Precautions: Tell the pharmacist about pregnancy/breastfeeding, a heart attack within two weeks, serious arrhythmia or worsening angina before NRT use."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "sourceName": "KKM NDMaPS Protocol, 3rd edition (2026) + FUKKM",
+    "page": 34,
+    "status": "KKM-derived counselling draft",
+    "tags": [
+      "Smoking cessation",
+      "Nicotine dependence"
+    ],
+    "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "checklistPage": 34,
+    "checklistSources": [
+      "https://pharmacy.moh.gov.my/ms/apps/fukkm?page=36"
+    ],
+    "briefText": "Counselled on Nicotine patch — 16-hour:\n\n• Schedule: Apply the prescribed patch in the morning and remove at bedtime. This template is for 16-hour products.\n• Taper: Follow the prescribed step-down plan. KKM regimen for ≥15 cigarettes/day: 25 mg for 8 weeks, 15 mg for 2 weeks, then 10 mg for 2 weeks. For <15/day: 15 mg for 8 weeks, then 10 mg for 4 weeks. Use one patch daily.\n• Application: Use intact, relatively hairless skin such as the upper arm, chest or hip. Change application sites to reduce irritation; avoid reusing the same site within the week.\n• Disposal: Fold the used patch onto itself and put it back in its pouch before disposal.\n• Effects: Discuss skin irritation, headache, dizziness, nausea or disturbed sleep/vivid dreams with the pharmacist.\n• Precautions: Tell the pharmacist about pregnancy/breastfeeding, a heart attack within two weeks, serious arrhythmia or worsening angina before NRT use.\n\nPatient understood and able to demonstrate the technique.",
+    "visibility": "shared",
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "publisher-url",
+      "reason": "Official KKM NDMaPS 2026 pharmacotherapy counselling guide; FUKKM where specified."
+    }
+  },
+  {
+    "id": "kkm-smoking-patch-24h",
+    "title": "Nicotine patch — 24-hour",
+    "category": "Smoking cessation",
+    "text": "Counselled on Nicotine patch — 24-hour:\n\n• Schedule: Apply to intact skin on waking; replace after 24 hours. This template is for 24-hour products, not the 16-hour patch.\n• Taper: Follow the prescribed plan. FUKKM regimen for >10 cigarettes/day: 21 mg daily for 6 weeks, 14 mg for 2 weeks, then 7 mg for 2 weeks. For ≤10/day: 14 mg for 6 weeks, then 7 mg for 2 weeks.\n• Application: Use intact, relatively hairless skin such as the upper arm, chest or hip. Change application sites to reduce irritation; avoid reusing the same site within the week.\n• Disposal: Fold the used patch onto itself and put it back in its pouch before disposal.\n• Effects: Discuss skin irritation, headache, dizziness, nausea or disturbed sleep/vivid dreams with the pharmacist.\n• Precautions: Tell the pharmacist about pregnancy/breastfeeding, a heart attack within two weeks, serious arrhythmia or worsening angina before NRT use.\n\nPatient understood and able to demonstrate the technique.",
+    "checklist": [
+      "Schedule: Apply to intact skin on waking; replace after 24 hours. This template is for 24-hour products, not the 16-hour patch.",
+      "Taper: Follow the prescribed plan. FUKKM regimen for >10 cigarettes/day: 21 mg daily for 6 weeks, 14 mg for 2 weeks, then 7 mg for 2 weeks. For ≤10/day: 14 mg for 6 weeks, then 7 mg for 2 weeks.",
+      "Application: Use intact, relatively hairless skin such as the upper arm, chest or hip. Change application sites to reduce irritation; avoid reusing the same site within the week.",
+      "Disposal: Fold the used patch onto itself and put it back in its pouch before disposal.",
+      "Effects: Discuss skin irritation, headache, dizziness, nausea or disturbed sleep/vivid dreams with the pharmacist.",
+      "Precautions: Tell the pharmacist about pregnancy/breastfeeding, a heart attack within two weeks, serious arrhythmia or worsening angina before NRT use."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/ms/apps/fukkm?page=36",
+    "sourceName": "KKM NDMaPS Protocol, 3rd edition (2026) + FUKKM",
+    "page": 0,
+    "status": "KKM-derived counselling draft",
+    "tags": [
+      "Smoking cessation",
+      "Nicotine dependence"
+    ],
+    "checklistSource": "https://pharmacy.moh.gov.my/ms/apps/fukkm?page=36",
+    "checklistPage": 0,
+    "checklistSources": [
+      "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf"
+    ],
+    "briefText": "Counselled on Nicotine patch — 24-hour:\n\n• Schedule: Apply to intact skin on waking; replace after 24 hours. This template is for 24-hour products, not the 16-hour patch.\n• Taper: Follow the prescribed plan. FUKKM regimen for >10 cigarettes/day: 21 mg daily for 6 weeks, 14 mg for 2 weeks, then 7 mg for 2 weeks. For ≤10/day: 14 mg for 6 weeks, then 7 mg for 2 weeks.\n• Application: Use intact, relatively hairless skin such as the upper arm, chest or hip. Change application sites to reduce irritation; avoid reusing the same site within the week.\n• Disposal: Fold the used patch onto itself and put it back in its pouch before disposal.\n• Effects: Discuss skin irritation, headache, dizziness, nausea or disturbed sleep/vivid dreams with the pharmacist.\n• Precautions: Tell the pharmacist about pregnancy/breastfeeding, a heart attack within two weeks, serious arrhythmia or worsening angina before NRT use.\n\nPatient understood and able to demonstrate the technique.",
+    "visibility": "shared",
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "publisher-url",
+      "reason": "Official KKM NDMaPS 2026 pharmacotherapy counselling guide; FUKKM where specified."
+    }
+  },
+  {
+    "id": "kkm-smoking-mouth-spray",
+    "title": "Nicotine mouth spray",
+    "category": "Smoking cessation",
+    "text": "Counselled on Nicotine mouth spray:\n\n• Dose: Follow the supplied product and prescription. NDMaPS 2026 specifies 1–2 sprays for cravings, at most 2 per episode, 3 per hour and 48 per day. Do not increase the dose yourself.\n• Preparation: Unlock the dispenser. Prime away from people and pets with three presses until a fine spray is seen; confirm device-specific instructions.\n• Technique: Aim into the open mouth close to the nozzle, avoiding the lips. Do not breathe in while spraying. Wait a few seconds before swallowing. Do not eat or drink during use; close and lock afterwards.\n• Effects: Hiccups, throat irritation, cough, nausea, headache, altered taste or dry mouth can occur.\n• Precautions: Tell the pharmacist about pregnancy/breastfeeding, a heart attack within two weeks, serious arrhythmia or worsening angina before NRT use.\n\nPatient understood and able to demonstrate the technique.",
+    "checklist": [
+      "Dose: Follow the supplied product and prescription. NDMaPS 2026 specifies 1–2 sprays for cravings, at most 2 per episode, 3 per hour and 48 per day. Do not increase the dose yourself.",
+      "Preparation: Unlock the dispenser. Prime away from people and pets with three presses until a fine spray is seen; confirm device-specific instructions.",
+      "Technique: Aim into the open mouth close to the nozzle, avoiding the lips. Do not breathe in while spraying. Wait a few seconds before swallowing. Do not eat or drink during use; close and lock afterwards.",
+      "Effects: Hiccups, throat irritation, cough, nausea, headache, altered taste or dry mouth can occur.",
+      "Precautions: Tell the pharmacist about pregnancy/breastfeeding, a heart attack within two weeks, serious arrhythmia or worsening angina before NRT use."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "sourceName": "KKM NDMaPS Protocol, 3rd edition (2026) + FUKKM",
+    "page": 35,
+    "status": "KKM-derived counselling draft",
+    "tags": [
+      "Smoking cessation",
+      "Nicotine dependence"
+    ],
+    "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "checklistPage": 35,
+    "checklistSources": [
+      "https://pharmacy.moh.gov.my/ms/apps/fukkm?page=36"
+    ],
+    "briefText": "Counselled on Nicotine mouth spray:\n\n• Dose: Follow the supplied product and prescription. NDMaPS 2026 specifies 1–2 sprays for cravings, at most 2 per episode, 3 per hour and 48 per day. Do not increase the dose yourself.\n• Preparation: Unlock the dispenser. Prime away from people and pets with three presses until a fine spray is seen; confirm device-specific instructions.\n• Technique: Aim into the open mouth close to the nozzle, avoiding the lips. Do not breathe in while spraying. Wait a few seconds before swallowing. Do not eat or drink during use; close and lock afterwards.\n• Effects: Hiccups, throat irritation, cough, nausea, headache, altered taste or dry mouth can occur.\n• Precautions: Tell the pharmacist about pregnancy/breastfeeding, a heart attack within two weeks, serious arrhythmia or worsening angina before NRT use.\n\nPatient understood and able to demonstrate the technique.",
+    "visibility": "shared",
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "publisher-url",
+      "reason": "Official KKM NDMaPS 2026 pharmacotherapy counselling guide; FUKKM where specified."
+    }
+  },
+  {
+    "id": "kkm-smoking-varenicline",
+    "title": "Varenicline",
+    "category": "Smoking cessation",
+    "text": "Counselled on Varenicline:\n\n• Regimen: Follow the prescribed titration. Usual adult schedule: 0.5 mg once daily on days 1–3; 0.5 mg twice daily on days 4–7; then 1 mg twice daily from day 8. Usual treatment is 12 weeks; kidney impairment may require a different dose.\n• Administration: Take at consistent times, after food, with a full glass of water to reduce nausea.\n• Effects: Nausea, headache, abdominal discomfort, insomnia or unusual dreams may occur. Discuss troublesome sleep effects; an evening dose after dinner may help.\n• Safety: Be cautious driving or using machinery until effects are known. Tell the clinician about kidney disease, pregnancy or psychiatric history, and report mood changes promptly.\n\nPatient understood.",
+    "checklist": [
+      "Regimen: Follow the prescribed titration. Usual adult schedule: 0.5 mg once daily on days 1–3; 0.5 mg twice daily on days 4–7; then 1 mg twice daily from day 8. Usual treatment is 12 weeks; kidney impairment may require a different dose.",
+      "Administration: Take at consistent times, after food, with a full glass of water to reduce nausea.",
+      "Effects: Nausea, headache, abdominal discomfort, insomnia or unusual dreams may occur. Discuss troublesome sleep effects; an evening dose after dinner may help.",
+      "Safety: Be cautious driving or using machinery until effects are known. Tell the clinician about kidney disease, pregnancy or psychiatric history, and report mood changes promptly."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "sourceName": "KKM NDMaPS Protocol, 3rd edition (2026) + FUKKM",
+    "page": 36,
+    "status": "KKM-derived counselling draft",
+    "tags": [
+      "Smoking cessation",
+      "Nicotine dependence"
+    ],
+    "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "checklistPage": 36,
+    "checklistSources": [
+      "https://pharmacy.moh.gov.my/en/apps/fukkm?page=55"
+    ],
+    "briefText": "Counselled on Varenicline:\n\n• Regimen: Follow the prescribed titration. Usual adult schedule: 0.5 mg once daily on days 1–3; 0.5 mg twice daily on days 4–7; then 1 mg twice daily from day 8. Usual treatment is 12 weeks; kidney impairment may require a different dose.\n• Administration: Take at consistent times, after food, with a full glass of water to reduce nausea.\n• Effects: Nausea, headache, abdominal discomfort, insomnia or unusual dreams may occur. Discuss troublesome sleep effects; an evening dose after dinner may help.\n• Safety: Be cautious driving or using machinery until effects are known. Tell the clinician about kidney disease, pregnancy or psychiatric history, and report mood changes promptly.\n\nPatient understood.",
+    "visibility": "shared",
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "publisher-url",
+      "reason": "Official KKM NDMaPS 2026 pharmacotherapy counselling guide; FUKKM where specified."
+    }
+  },
+  {
+    "id": "kkm-smoking-cytisine",
+    "title": "Cytisine",
+    "category": "Smoking cessation",
+    "text": "Counselled on Cytisine:\n\n• Regimen: Follow the prescribed 25-day taper using 1.5 mg tablets: days 1–3, one every 2 hours (max 6/day); days 4–12, every 2.5 hours (max 5); days 13–16, every 3 hours (max 4); days 17–20, every 5 hours (max 3); days 21–25, 1–2 daily (max 2).\n• Administration: Take after meals with water. Report persistent palpitations; nausea, dry mouth, bowel changes, headache or sleep disturbance can occur.\n• Before treatment: Discuss kidney/liver impairment and age under 18 or over 65. Do not use in pregnancy/breastfeeding, recent heart attack or stroke, unstable angina, significant arrhythmia or with anti-TB drugs.\n\nPatient understood.",
+    "checklist": [
+      "Regimen: Follow the prescribed 25-day taper using 1.5 mg tablets: days 1–3, one every 2 hours (max 6/day); days 4–12, every 2.5 hours (max 5); days 13–16, every 3 hours (max 4); days 17–20, every 5 hours (max 3); days 21–25, 1–2 daily (max 2).",
+      "Administration: Take after meals with water. Report persistent palpitations; nausea, dry mouth, bowel changes, headache or sleep disturbance can occur.",
+      "Before treatment: Discuss kidney/liver impairment and age under 18 or over 65. Do not use in pregnancy/breastfeeding, recent heart attack or stroke, unstable angina, significant arrhythmia or with anti-TB drugs."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "sourceName": "KKM NDMaPS Protocol, 3rd edition (2026)",
+    "page": 37,
+    "status": "KKM-derived counselling draft",
+    "tags": [
+      "Smoking cessation",
+      "Nicotine dependence"
+    ],
+    "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "checklistPage": 37,
+    "checklistSources": [],
+    "briefText": "Counselled on Cytisine:\n\n• Regimen: Follow the prescribed 25-day taper using 1.5 mg tablets: days 1–3, one every 2 hours (max 6/day); days 4–12, every 2.5 hours (max 5); days 13–16, every 3 hours (max 4); days 17–20, every 5 hours (max 3); days 21–25, 1–2 daily (max 2).\n• Administration: Take after meals with water. Report persistent palpitations; nausea, dry mouth, bowel changes, headache or sleep disturbance can occur.\n• Before treatment: Discuss kidney/liver impairment and age under 18 or over 65. Do not use in pregnancy/breastfeeding, recent heart attack or stroke, unstable angina, significant arrhythmia or with anti-TB drugs.\n\nPatient understood.",
+    "visibility": "shared",
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "publisher-url",
+      "reason": "Official KKM NDMaPS 2026 pharmacotherapy counselling guide; FUKKM where specified."
+    }
+  },
+  {
+    "id": "kkm-smoking-bupropion",
+    "title": "Bupropion SR",
+    "category": "Smoking cessation",
+    "text": "Counselled on Bupropion SR:\n\n• Regimen: Start as prescribed, usually 1–2 weeks before the quit date: 150 mg in the morning for 3 days, then 150 mg twice daily. Confirm course length with the prescriber.\n• Timing: Use consistent times with water. Separate twice-daily doses by at least 8 hours; avoid a late evening dose if sleep is affected.\n• Effects: Insomnia and dry mouth can occur; fluids may help dry mouth. Discuss blood-pressure concerns.\n• Before treatment: Report seizures, an eating disorder, other bupropion products or MAOI use within 14 days; these make treatment unsuitable. Pregnancy or breastfeeding requires clinician assessment.\n\nPatient understood.",
+    "checklist": [
+      "Regimen: Start as prescribed, usually 1–2 weeks before the quit date: 150 mg in the morning for 3 days, then 150 mg twice daily. Confirm course length with the prescriber.",
+      "Timing: Use consistent times with water. Separate twice-daily doses by at least 8 hours; avoid a late evening dose if sleep is affected.",
+      "Effects: Insomnia and dry mouth can occur; fluids may help dry mouth. Discuss blood-pressure concerns.",
+      "Before treatment: Report seizures, an eating disorder, other bupropion products or MAOI use within 14 days; these make treatment unsuitable. Pregnancy or breastfeeding requires clinician assessment."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "sourceName": "KKM NDMaPS Protocol, 3rd edition (2026)",
+    "page": 38,
+    "status": "KKM-derived counselling draft",
+    "tags": [
+      "Smoking cessation",
+      "Nicotine dependence"
+    ],
+    "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "checklistPage": 38,
+    "checklistSources": [],
+    "briefText": "Counselled on Bupropion SR:\n\n• Regimen: Start as prescribed, usually 1–2 weeks before the quit date: 150 mg in the morning for 3 days, then 150 mg twice daily. Confirm course length with the prescriber.\n• Timing: Use consistent times with water. Separate twice-daily doses by at least 8 hours; avoid a late evening dose if sleep is affected.\n• Effects: Insomnia and dry mouth can occur; fluids may help dry mouth. Discuss blood-pressure concerns.\n• Before treatment: Report seizures, an eating disorder, other bupropion products or MAOI use within 14 days; these make treatment unsuitable. Pregnancy or breastfeeding requires clinician assessment.\n\nPatient understood.",
+    "visibility": "shared",
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "publisher-url",
+      "reason": "Official KKM NDMaPS 2026 pharmacotherapy counselling guide; FUKKM where specified."
+    }
+  },
+  {
+    "id": "kkm-smoking-nortriptyline",
+    "title": "Nortriptyline — smoking cessation",
+    "category": "Smoking cessation",
+    "text": "Counselled on Nortriptyline — smoking cessation:\n\n• Regimen: Take the prescribed dose; the clinician increases it gradually. Do not increase it yourself. Treatment is commonly 12 weeks; continuation is reviewed individually.\n• Administration: Swallow whole with water, at consistent times, with or without food. An evening dose may help manage drowsiness.\n• Effects: Drowsiness, dizziness on standing, dry mouth, constipation, blurred vision or urinary difficulty may occur. Rise slowly and avoid driving or machinery if affected.\n• Safety: Report cardiac disease, seizures, pregnancy/breastfeeding or MAOI use within 14 days before starting. Do not stop suddenly; the prescriber should taper the dose.\n\nPatient understood.",
+    "checklist": [
+      "Regimen: Take the prescribed dose; the clinician increases it gradually. Do not increase it yourself. Treatment is commonly 12 weeks; continuation is reviewed individually.",
+      "Administration: Swallow whole with water, at consistent times, with or without food. An evening dose may help manage drowsiness.",
+      "Effects: Drowsiness, dizziness on standing, dry mouth, constipation, blurred vision or urinary difficulty may occur. Rise slowly and avoid driving or machinery if affected.",
+      "Safety: Report cardiac disease, seizures, pregnancy/breastfeeding or MAOI use within 14 days before starting. Do not stop suddenly; the prescriber should taper the dose."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "sourceName": "KKM NDMaPS Protocol, 3rd edition (2026)",
+    "page": 39,
+    "status": "KKM-derived counselling draft",
+    "tags": [
+      "Smoking cessation",
+      "Nicotine dependence"
+    ],
+    "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/ndmaps-protocol-3rd-ed-2026_0.pdf",
+    "checklistPage": 39,
+    "checklistSources": [],
+    "briefText": "Counselled on Nortriptyline — smoking cessation:\n\n• Regimen: Take the prescribed dose; the clinician increases it gradually. Do not increase it yourself. Treatment is commonly 12 weeks; continuation is reviewed individually.\n• Administration: Swallow whole with water, at consistent times, with or without food. An evening dose may help manage drowsiness.\n• Effects: Drowsiness, dizziness on standing, dry mouth, constipation, blurred vision or urinary difficulty may occur. Rise slowly and avoid driving or machinery if affected.\n• Safety: Report cardiac disease, seizures, pregnancy/breastfeeding or MAOI use within 14 days before starting. Do not stop suddenly; the prescriber should taper the dose.\n\nPatient understood.",
+    "visibility": "shared",
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "publisher-url",
+      "reason": "Official KKM NDMaPS 2026 pharmacotherapy counselling guide; FUKKM where specified."
+    }
   }
 ]
