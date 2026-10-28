@@ -2,13 +2,13 @@
 import {useEffect,useRef,useState} from 'react';
 import {BookOpen,HelpCircle,Info,X,Search,Copy,CheckSquare} from 'lucide-react';
 const faq=[
- ['How do I reuse an exported library?','Export library downloads a JSON backup. On another computer, sign in, open References → Restore JSON backup, choose the file, review the entries and save. Matching template title/text entries and matching video/reference URLs are skipped. Favourites are restored to your account; imported personal material remains private. This is a snapshot, not automatic synchronisation. Author labels are included for reference; restored entries use your currently selected note author.'],
+ ['How do I reuse an exported library?','Export library downloads a JSON backup. On another computer, sign in, open References → Restore JSON backup, choose the file, review the entries and save. Matching template title/text entries and matching video/reference URLs are skipped. Favourites are restored to your account; imported personal material remains private. This is a snapshot, not automatic synchronisation. Restored entries belong to your signed-in account.'],
  ['Where are my personalised templates?','Favourites combines starred templates and saved personalised copies. Sign in to save and retrieve favourites on another computer. Removing a star keeps the underlying template; deleting a personal template removes the note.'],
  ['Can I copy without editing?','Yes. Open a note or use its Copy button. Edit only when needed to reflect the counselling delivered.'],
  ['What is the Checklist tab for?','Use it during the session to review key points and assess understanding. Ticks are temporary reminders and do not change the PHIS note.'],
- ['Does the name dropdown switch accounts?','No. Note author, at the bottom of the sidebar, only selects the name credited on new notes. Guest is an author label too. It does not sign you out or let anyone access PF Zariff’s private collection.'],
- ['Who can see my personal material?','Personal notes, sources, topics, author labels and videos are filtered on the server using your signed-in Counselr account. The account status above Note author shows which account is active.'],
- ['Can I use the site as a guest?','Yes. Browse and copy the shared library immediately without signing in. Sign in only when you want to save favourites or personal notes, references, videos and topics. Guest in Note author is an attribution label, separate from your account.'],
+ ['Which account am I using?','The sidebar shows Guest or your signed-in email address. Use Log in or Sign out to change accounts.'],
+ ['Who can see my personal material?','Your favourites, personalised templates, references and videos are private to your signed-in account.'],
+ ['Can I use the site as a guest?','Yes. Browse KKM-derived notes and international guidelines, view sources and copy notes without logging in. Log in to save favourites and your own material.'],
  ['Can I create my own topics?','Yes. Choose any topic or type a new one while adding a note, reference or video. For manual notes and references, the topic is optional: leave it blank for automatic sorting or choose/type an override.'],
  ['How do Smart Tips work?','One referenced tip appears at a time. It changes every 45 seconds. Use Next tip or Pause whenever you like.'],
  ['Can I add a PDF, URL or playlist?','Use Add counselling for manual notes, URLs or PDFs. Use Videos for video links and playlists. Review extracted content and suggested topics before saving.'],
