@@ -1,3 +1,5 @@
+import {referenceTitle} from '../lib/reference-title.mjs';
+import {POST as importSource} from './import';
 import {identity,database,type RuntimeEnv} from './platform';
 import shared from '../lib/shared-seed.json';
 const legacy:any[]=[];
@@ -22,11 +24,12 @@ export async function GET(req:Request,bindings:RuntimeEnv){const env={...binding
 export async function POST(req:Request,bindings:RuntimeEnv){const env={...bindings,DB:database(bindings,req)};try{
  const {userId}=await identity(req,env);if(!userId)return json({error:'Sign in to Counselr to save personal content.'},401);
  const {kind,data}=await req.json() as any;
+ if(kind==='reference'&&data&&(!data.title||!String(data.title).trim())){let pageTitle='';if(data.url&&data.entryMethod!=='upload'){try{const r=await importSource(new Request('https://counselr.local/api/import',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({url:data.url})}));if(r.ok)pageTitle=(await r.json() as any).title||'';}catch{}}data.title=referenceTitle({...data,pageTitle});}
  if(!['template','profile','topic','video','reference'].includes(kind)||!data||typeof data.title!=='string'||!data.title.trim()||data.title.length>180)return json({error:'Enter a title of up to 180 characters.'},400);
  const id=crypto.randomUUID();let safe:any={id,title:data.title.trim(),ownerId:userId,visibility:'private'};
  if(kind==='template'){
   if(typeof data.text!=='string'||!data.text.trim()||data.text.length>25000)return json({error:'Template text is required (maximum 25,000 characters).'},400);
-  safe={...safe,text:data.text,category:topicFor(data.category,data.title,data.text),author:String(data.author||'Guest').slice(0,100),checklist:Array.isArray(data.checklist)?data.checklist.map(String).slice(0,40):[],source:String(data.source||''),sourceName:String(data.sourceName||'Personal source'),personalised:!!data.personalised,status:'Contributor draft',original:String(data.original||'').slice(0,25000),checklistSource:String(data.checklistSource||''),checklistSources:Array.isArray(data.checklistSources)?data.checklistSources.map(String):[],page:data.page,checklistPage:data.checklistPage};
+  safe={...safe,text:data.text,category:topicFor(data.category,data.title,data.text),author:String(data.author||'Guest').slice(0,100),checklist:Array.isArray(data.checklist)?data.checklist.map(String).slice(0,40):[],source:String(data.source||''),sourceName:String(data.sourceName||'Personal source'),personalised:!!data.personalised,referenceId:String(data.referenceId||'').slice(0,180),status:'Contributor draft',original:String(data.original||'').slice(0,25000),checklistSource:String(data.checklistSource||''),checklistSources:Array.isArray(data.checklistSources)?data.checklistSources.map(String):[],page:data.page,checklistPage:data.checklistPage};
   safe.sourceClassification=data.entryMethod==='upload'||!data.sourceChoice?classifySource('',safe.source):manualClassification(data.sourceChoice);
   if(data.visibility==='shared'&&officialSource(safe.source))safe.visibility='shared';
  }
@@ -35,8 +38,8 @@ export async function POST(req:Request,bindings:RuntimeEnv){const env={...bindin
   safe={...safe,url:parsed.url,category:String(data.category||'Other medicines').slice(0,80),author:String(data.author||'Guest'),videoId:parsed.videoId,playlistId:parsed.playlistId,description:String(data.description||'').slice(0,1000),sourceName:'Personal video source',type:data.playlistId?'playlist':'video'};
  }
  if(kind==='reference'){
-  const uploaded=data.entryMethod==='upload';const u=data.url?new URL(data.url):null;if(!u&&!uploaded)return json({error:'Add a source URL or upload a PDF.'},400);if(u&&u.protocol!=='https:')return json({error:'Use a valid HTTPS source URL.'},400);
-  safe={...safe,url:u?.href||'',publisher:'Personal',edition:'Personal working source',topics:[topicFor(data.category,data.title,u?.pathname||String(data.sourceText||''))],coverage:'Added to your account. Not independently verified clinical guidance.',points:[],status:'Only you',checked:'',fileName:uploaded?String(data.fileName||'Uploaded PDF').slice(0,180):undefined,documentText:uploaded?String(data.sourceText||'').slice(0,60000):undefined,sourceClassification:classifySource('',u?.href||'')};
+  const uploaded=data.entryMethod==='upload';if(uploaded&&(typeof data.sourceText!=='string'||!data.sourceText.trim()||data.sourceText.length>150000))return json({error:'Choose a readable PDF with up to 150,000 characters of text.'},400);const u=data.url?new URL(data.url):null;if(!u&&!uploaded)return json({error:'Add a source URL or upload a PDF.'},400);if(u&&u.protocol!=='https:')return json({error:'Use a valid HTTPS source URL.'},400);
+  safe={...safe,url:u?.href||'',publisher:'Personal',edition:'Personal working source',topics:[topicFor(data.category,data.title,u?.pathname||String(data.sourceText||''))],coverage:'Added to your account. Not independently verified clinical guidance.',points:[],status:'Only you',checked:'',fileName:uploaded?String(data.fileName||'Uploaded PDF').slice(0,180):undefined,documentText:uploaded?String(data.sourceText||'').slice(0,150000):undefined,sourceClassification:classifySource('',u?.href||'')};
  }
  if(kind==='topic'&&safe.title.length>80)return json({error:'Topic names can have up to 80 characters.'},400);
  await env.DB!.prepare('INSERT INTO records(id,kind,payload) VALUES(?,?,?)').bind(id,kind,JSON.stringify(safe)).run();

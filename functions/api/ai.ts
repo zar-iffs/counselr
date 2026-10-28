@@ -1,1 +1,1 @@
-export const onRequestPost=()=>Response.json({error:'AI drafting is not configured. PDF extraction and topic detection work independently.'},{status:503});
+export const onRequestPost=()=>Response.json({error:'AI drafting is not enabled. Extract source sections and write PHIS notes manually.'},{status:503});

@@ -47,3 +47,7 @@ Do not upload the old Sites ZIP to this repository. It contains a different runt
 - Deployment: the built version published by Cloudflare Pages.
 
 © 2026 Zar S. Third-party publications retain their respective rights.
+
+## Templates and references
+
+Add template creates a personal PHIS note from a title and user-written text. Topic and saved reference are optional. References → Add reference accepts either a URL or a PDF. Reference title and topic may be left blank: titles come from page metadata, filenames or URLs; topics use keyword matching. PDF extracted text is saved to the account; original PDF files remain on the user's device. No paid AI service is connected.
