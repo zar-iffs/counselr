@@ -71,3 +71,6 @@ body{font-size:16px}.sidebar{width:260px;padding:26px 17px 18px}main{margin-left
 .reference-expanded-content .reference-summary{margin:12px 0 0}
 .knowledge-card.compact-reference-card>.compact-source-link{margin:0;padding:8px 16px 12px;font-size:12px;min-height:36px}
 @media(max-width:650px){.compact-reference-grid{grid-template-columns:1fr}.reference-toggle{min-height:0}.compact-reference-card .reference-toggle h3{font-size:16px}}
+
+/* Account recovery and public policy links */
+.forgot-password{text-align:right;margin:-5px 0 16px}.forgot-password .text-button{font-size:13px}.login-legal{font-size:12px;line-height:1.6;color:var(--muted);margin:18px 0 8px}.login-legal a,.footer-legal a,.legal-links a{color:inherit;text-decoration:underline;text-underline-offset:3px}.login-recovery-help{font-size:13px;line-height:1.6}.footer-legal{display:flex;gap:18px;font-size:12px}.recovery-backdrop{z-index:1200}@media(max-width:620px){footer{flex-wrap:wrap;gap:14px}.footer-legal{order:3;width:100%}}

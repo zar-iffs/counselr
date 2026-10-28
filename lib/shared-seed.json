@@ -2,7 +2,7 @@
   {
     "id": "kkm-1",
     "title": "Abacavir",
-    "category": "TB & infections",
+    "category": "Antiretrovirals",
     "text": "Counselled on Abacavir:\n\n• Regimen: Take abacavir consistently at the prescribed time, with or without food; maintain the complete antiretroviral regimen.\n• Before starting: Confirm HLA-B*5701 screening and any previous abacavir hypersensitivity; a previous reaction must be reported.\n• Hypersensitivity warning: Fever or rash together with nausea, diarrhoea, marked tiredness, cough or breathlessness can signal a serious reaction, especially during the first six weeks.\n• Act immediately: If hypersensitivity is suspected, stop abacavir and obtain urgent medical assessment. Never restart after a suspected reaction without specialist assessment; re-exposure can be life-threatening.\n• Missed dose: Follow the once- or twice-daily regimen-specific missed-dose advice. Do not double the next dose.\n• Storage: Keep in the original container in a dry place below 30°C; arrange refills before supplies run out.\n\nPatient understood.",
     "checklist": [
       "**Regimen:** Take abacavir consistently at the prescribed time, with or without food; maintain the complete antiretroviral regimen.",
@@ -19,7 +19,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Antiretrovirals"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=8",
     "checklistPage": 8,
@@ -29,7 +29,7 @@
   {
     "id": "kkm-2",
     "title": "Abacavir/Lamivudine",
-    "category": "TB & infections",
+    "category": "Antiretrovirals",
     "text": "Counselled on Abacavir/Lamivudine:\n\n• Regimen: Take the fixed combination consistently at the prescribed time, with or without food; maintain the complete HIV regimen.\n• Before starting: Confirm HLA-B*5701 testing and previous abacavir allergy; previous hypersensitivity is a contraindication.\n• Recognise hypersensitivity: Fever/rash with gastrointestinal symptoms, severe tiredness, cough or breathlessness may occur, most often in the first six weeks.\n• Urgent action: Stop the combination and seek urgent medical assessment if an abacavir reaction is suspected. Do not restart after a suspected reaction; recurrence may be rapidly life-threatening.\n• Missed dose: Take a forgotten dose promptly unless the regimen-specific interval makes it too late; never double up.\n• Storage and continuity: Keep dry below 30°C in the original container. Obtain refills early and seek HIV-team advice for treatment interruptions.\n\nPatient understood.",
     "checklist": [
       "**Regimen:** Take the fixed combination consistently at the prescribed time, with or without food; maintain the complete HIV regimen.",
@@ -46,7 +46,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Antiretrovirals"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=11",
     "checklistPage": 11,
@@ -414,7 +414,7 @@
   {
     "id": "kkm-15",
     "title": "Atazanavir",
-    "category": "TB & infections",
+    "category": "Antiretrovirals",
     "text": "Counselled on Atazanavir:\n\n• Administration: Take atazanavir with food, at the same time daily; swallow capsules whole. Take ritonavir alongside it when prescribed as the booster.\n• Adherence: Continue the complete antiretroviral regimen and refill before supplies run out. Do not double a forgotten dose.\n• Rash: Mild rash may occur early; report it. Severe rash or a systemic reaction requires urgent assessment.\n• Other effects: Yellowing from raised bilirubin, changes in body-fat distribution and raised glucose/lipids may occur; report symptoms and attend monitoring.\n• Interactions: Discussed the need for interaction review of all medicines, supplements and acid-suppressing treatments; boosted atazanavir has many interactions.\n• Storage: Keep below 25°C and seek treatment review for pregnancy or other clinical changes.\n\nPatient understood.",
     "checklist": [
       "**Administration:** Take atazanavir with food, at the same time daily; swallow capsules whole. Take ritonavir alongside it when prescribed as the booster.",
@@ -431,7 +431,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Antiretrovirals"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=53",
     "checklistPage": 53,
@@ -770,7 +770,7 @@
   {
     "id": "kkm-extra-1",
     "title": "Clarithromycin",
-    "category": "TB & infections",
+    "category": "Anti-infectives",
     "text": "Counselled on Clarithromycin:\n\n• Administration and course: Take the prescribed clarithromycin formulation and complete the instructed course; food instructions may vary by formulation.\n• Common effects: Nausea, vomiting, diarrhoea, altered/metallic taste, headache or dizziness may occur.\n• Alertness: Avoid driving if dizzy; alcohol can worsen dizziness.\n• Important reactions: Report palpitations/fainting, hearing changes or tinnitus, particularly during prolonged treatment.\n• Interactions: Check simvastatin, colchicine and ticagrelor before use; potentially serious interactions require prescriber/pharmacist review.\n• Missed dose and storage: Take a missed dose promptly unless nearly due for the next. Store as labelled at room temperature and protect from light.\n\nPatient understood.",
     "checklist": [
       "**Administration and course:** Take the prescribed clarithromycin formulation and complete the instructed course; food instructions may vary by formulation.",
@@ -789,12 +789,13 @@
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=83",
     "checklistPage": 83,
     "briefText": "Counselled on Clarithromycin: indication, prescribed regimen, administration, adherence, relevant precautions, adverse effects and their management, and storage. Patient understood.",
-    "visibility": "shared"
+    "visibility": "shared",
+    "tags": []
   },
   {
     "id": "kkm-extra-2",
     "title": "Clofazimine",
-    "category": "TB & infections",
+    "category": "Anti-infectives",
     "text": "Counselled on Clofazimine:\n\n• Administration: Take with food to improve absorption and reduce stomach upset; maintain the prescribed treatment course.\n• Discolouration: Skin, eyes and body fluids may become orange-pink, red or brown-black. The colour may take months or longer to fade after treatment ends.\n• Common effects: Gastrointestinal intolerance and photosensitivity may occur; discuss troublesome symptoms and use strong sun protection.\n• Cardiac warning: Report palpitations or fainting; ECG monitoring may be needed when other QT-prolonging medicines are used.\n• Interactions: Review combinations with other QT-prolonging medicines, including some TB drugs, antibiotics, antidepressants and methadone.\n• Storage: Store at room temperature; attend follow-up and report adverse effects rather than stopping treatment independently.\n\nPatient understood.",
     "checklist": [
       "**Administration:** Take with food to improve absorption and reduce stomach upset; maintain the prescribed treatment course.",
@@ -813,7 +814,8 @@
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=85",
     "checklistPage": 85,
     "briefText": "Counselled on Clofazimine: indication, prescribed regimen, administration, adherence, relevant precautions, adverse effects and their management, and storage. Patient understood.",
-    "visibility": "shared"
+    "visibility": "shared",
+    "tags": []
   },
   {
     "id": "kkm-extra-3",
@@ -1008,7 +1010,7 @@
   {
     "id": "kkm-29",
     "title": "Dapsone",
-    "category": "TB & infections",
+    "category": "Anti-infectives",
     "text": "Counselled on Dapsone:\n\n• Administration: Take as prescribed; food may reduce nausea or stomach upset.\n• Common effects: Nausea, vomiting and headache may occur; report persistent or troublesome symptoms.\n• Blood toxicity: Haemolysis, anaemia and methaemoglobinaemia are important risks; G6PD deficiency must be disclosed before treatment.\n• Severe reaction: New severe rash, blistering or mucosal sores require urgent assessment because serious skin reactions are recognised.\n• Liver/blood review: Attend prescribed monitoring and promptly report marked weakness or suspected adverse effects.\n• Missed dose and storage: Do not double missed doses. Tablets are stored at room temperature; compounded suspension needs its own refrigeration/expiry label.\n\nPatient understood.",
     "checklist": [
       "**Administration:** Take as prescribed; food may reduce nausea or stomach upset.",
@@ -1025,7 +1027,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Anti-infectives"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=104",
     "checklistPage": 104,
@@ -1063,7 +1065,7 @@
   {
     "id": "kkm-31",
     "title": "Darunavir",
-    "category": "TB & infections",
+    "category": "Antiretrovirals",
     "text": "Counselled on Darunavir:\n\n• With food and booster: Take darunavir with food and the prescribed ritonavir booster; keep the daily timing consistent.\n• Complete regimen: Continue all prescribed antiretrovirals and obtain refills before supplies run out.\n• Common effects: Diarrhoea, nausea, vomiting, abdominal discomfort, headache, tiredness or dizziness may occur.\n• Alertness: Avoid driving or machinery if dizzy or drowsy; discuss persistent tingling/numbness or sleep disturbance.\n• Interactions: Check every new prescription, OTC product and herb. Important incompatible combinations include rifampicin, simvastatin/lovastatin, St John’s wort and some sedatives.\n• Storage and review: Keep below 30°C and report adverse effects to the HIV team rather than interrupting therapy independently.\n\nPatient understood.",
     "checklist": [
       "**With food and booster:** Take darunavir with food and the prescribed ritonavir booster; keep the daily timing consistent.",
@@ -1080,7 +1082,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Antiretrovirals"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=109",
     "checklistPage": 109,
@@ -1200,7 +1202,7 @@
   {
     "id": "kkm-36",
     "title": "Direct-Acting Antiviral (DAA)",
-    "category": "TB & infections",
+    "category": "Anti-infectives",
     "text": "Counselled on Direct-Acting Antiviral (DAA):\n\n• Identify the DAA regimen: Confirm the exact hepatitis C combination and duration; food, missed-dose and vomiting instructions depend on that product.\n• Daily administration: Take consistently at the prescribed time and complete the full course; arrange refills before supplies run out.\n• Tablet handling: Swallow whole unless the pharmacist confirms an alternative method for the exact product.\n• Common effects: Fatigue, headache, nausea and diarrhoea may occur; discuss persistent symptoms.\n• Allergy warning: Rash with breathlessness or swelling needs immediate medical assessment.\n• Interactions: Review all prescribed/OTC medicines, traditional remedies, supplements and health drinks before starting or adding anything.\n• Storage: Keep below 30°C in the tightly closed original container, protected from moisture/light.\n\nPatient understood.",
     "checklist": [
       "**Identify the DAA regimen:** Confirm the exact hepatitis C combination and duration; food, missed-dose and vomiting instructions depend on that product.",
@@ -1218,7 +1220,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Anti-infectives"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=127",
     "checklistPage": 127,
@@ -1228,7 +1230,7 @@
   {
     "id": "kkm-37",
     "title": "Dolutegravir",
-    "category": "TB & infections",
+    "category": "Antiretrovirals",
     "text": "Counselled on Dolutegravir:\n\n• Daily treatment: Take dolutegravir consistently with or without food and continue the complete HIV regimen.\n• Tablet handling: Swallow whole where possible; pharmacist-confirmed splitting/crushing methods can be used for the appropriate tablet.\n• Common effects: Nausea, headache and insomnia may occur; morning administration may help troublesome insomnia when compatible with the regimen.\n• Cation separation: Antacids and mineral supplements can reduce absorption; follow the specific timing plan, commonly dolutegravir at least two hours before or six hours after.\n• Interactions: Rifampicin and some anticonvulsants may require regimen changes; never add an extra dose without the HIV team’s plan.\n• Storage and continuity: Keep below 30°C, attend follow-up and arrange refills early.\n\nPatient understood.",
     "checklist": [
       "**Daily treatment:** Take dolutegravir consistently with or without food and continue the complete HIV regimen.",
@@ -1245,7 +1247,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Antiretrovirals"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=130",
     "checklistPage": 130,
@@ -1255,7 +1257,7 @@
   {
     "id": "kkm-38",
     "title": "Dolutegravir /Lamivudine/Tenofovir Disoproxil Fumarate",
-    "category": "TB & infections",
+    "category": "Antiretrovirals",
     "text": "Counselled on Dolutegravir /Lamivudine/Tenofovir Disoproxil Fumarate:\n\n• Daily regimen: Take the fixed dolutegravir/lamivudine/tenofovir disoproxil combination consistently, with or without food; maintain uninterrupted supplies.\n• Common effects: Insomnia, dizziness and reduced alertness may occur; discuss timing changes and avoid driving if impaired.\n• Serious effects: Hypersensitivity, liver injury, kidney toxicity and bone effects are recognised; report a severe reaction or new concerning symptoms promptly.\n• Monitoring: Attend kidney/liver and relevant bone-health monitoring; report new muscle/bone symptoms.\n• Interactions: Separate from antacids/mineral supplements using the advised timing plan. Metformin, rifampicin and anticonvulsants require specific review.\n• Avoid self-medication: Check high-dose NSAIDs and other potentially nephrotoxic medicines before use.\n• Storage: Keep below 30°C, protected from light and moisture; do not change doses or stop without advice.\n\nPatient understood.",
     "checklist": [
       "**Daily regimen:** Take the fixed dolutegravir/lamivudine/tenofovir disoproxil combination consistently, with or without food; maintain uninterrupted supplies.",
@@ -1273,7 +1275,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Antiretrovirals"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=132",
     "checklistPage": 132,
@@ -1338,7 +1340,7 @@
   {
     "id": "kkm-40",
     "title": "Efavirenz",
-    "category": "TB & infections",
+    "category": "Antiretrovirals",
     "text": "Counselled on Efavirenz:\n\n• Administration: Take efavirenz consistently; an empty stomach and bedtime dosing can improve tolerability. Swallow the prescribed tablet whole.\n• Early CNS effects: Dizziness, sleepiness, poor concentration, insomnia and vivid dreams commonly begin early and may improve over two to four weeks.\n• Safety: Avoid driving or machinery if affected; seek treatment review for persistent or severe CNS symptoms.\n• Mood and other effects: Report anxiety/depression, significant rash or persistent gastrointestinal symptoms; attend liver and lipid monitoring as arranged.\n• Interactions: Check all medicines/herbs because efavirenz can alter drug levels.\n• Missed dose and storage: Use the regimen-specific missed-dose plan and never double. Keep below 30°C; do not interrupt the complete antiretroviral regimen.\n\nPatient understood.",
     "checklist": [
       "**Administration:** Take efavirenz consistently; an empty stomach and bedtime dosing can improve tolerability. Swallow the prescribed tablet whole.",
@@ -1355,7 +1357,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Antiretrovirals"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=138",
     "checklistPage": 138,
@@ -1479,7 +1481,7 @@
   {
     "id": "kkm-42",
     "title": "Entecavir",
-    "category": "TB & infections",
+    "category": "Anti-infectives",
     "text": "Counselled on Entecavir:\n\n• Empty stomach: Take entecavir at least two hours before or after food, at the same time daily.\n• Continuity: Treatment suppresses hepatitis B rather than eliminating it; do not run out or stop suddenly because hepatitis may worsen.\n• Common effects: Nausea, headache, dizziness or fatigue may occur.\n• Urgent symptoms: Persistent nausea/vomiting with abdominal pain or rapid breathing, jaundice, dark urine or pale stools needs prompt medical assessment.\n• Transmission: Continue recommended precautions to prevent hepatitis B transmission; treatment does not remove the transmission risk.\n• Missed dose and storage: Take a missed dose on an empty stomach unless nearly time for the next; never double. Keep below 30°C in the original tightly sealed container.\n\nPatient understood.",
     "checklist": [
       "**Empty stomach:** Take entecavir at least two hours before or after food, at the same time daily.",
@@ -1496,7 +1498,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Anti-infectives"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=145",
     "checklistPage": 145,
@@ -2226,7 +2228,7 @@
   {
     "id": "kkm-67",
     "title": "Lamivudine",
-    "category": "TB & infections",
+    "category": "Antiretrovirals",
     "text": "Counselled on Lamivudine:\n\n• Purpose and regimen: Confirm whether treatment is for HIV, hepatitis B or coinfection; use the exact prescribed dose and combination regimen.\n• Administration: Take consistently at the same time each day, with or without food; obtain product-specific advice before altering the tablet for swallowing difficulties.\n• Adherence: Do not run out or stop treatment independently; interruption can reduce treatment effectiveness.\n• Hepatitis B warning: Stopping lamivudine in HBV coinfection can cause a serious hepatitis flare; obtain clinician advice before any interruption.\n• Missed dose: Use the rule for the prescribed once- or twice-daily regimen; do not double the next dose. Keep planned liver and treatment monitoring.\n\nPatient understood.",
     "checklist": [
       "**Purpose and regimen:** Confirm whether treatment is for HIV, hepatitis B or coinfection; use the exact prescribed dose and combination regimen.",
@@ -2242,7 +2244,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Antiretrovirals"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=223",
     "checklistPage": 223,
@@ -2304,7 +2306,7 @@
   {
     "id": "kkm-70",
     "title": "Levofloxacin",
-    "category": "TB & infections",
+    "category": "Anti-infectives",
     "text": "Counselled on Levofloxacin:\n\n• Course: Take at the prescribed times and complete the prescribed course; may be taken with or without food.\n• Separate interacting products: Do not take within 2 hours of antacids or iron, calcium, magnesium, zinc-containing medicines/supplements; check dairy and feeding instructions for the supplied formulation.\n• Tendon and nerve warning: Stop and obtain prompt advice for tendon pain/swelling or new tingling, numbness or weakness.\n• Other serious effects: Seek review for severe/persistent diarrhoea, marked CNS symptoms, fainting/palpitations, jaundice or an allergic reaction.\n• Glucose and sunlight: Discuss glucose monitoring in diabetes and protection from excessive sun exposure.\n• Missed dose: Apply the product-specific timing rule; never double doses. Feeding-tube administration requires pharmacist review.\n\nPatient understood.",
     "checklist": [
       "**Course:** Take at the prescribed times and complete the prescribed course; may be taken with or without food.",
@@ -2321,7 +2323,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Anti-infectives"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=229",
     "checklistPage": 229,
@@ -2409,7 +2411,7 @@
   {
     "id": "kkm-73",
     "title": "Lopinavir/Ritonavir",
-    "category": "TB & infections",
+    "category": "Antiretrovirals",
     "text": "Counselled on Lopinavir/Ritonavir:\n\n• Formulation and food: Tablets may be taken with or without food; oral solution is taken with food.\n• Swallow tablets whole: Do not crush, chew or break; feeding-tube use requires an appropriate formulation and pharmacist guidance.\n• Adherence: Take every scheduled dose as part of the full HIV regimen; arrange refills before running out and do not stop independently.\n• GI effects: Diarrhoea, nausea and vomiting may occur, especially early in treatment; report persistent symptoms or difficulty keeping doses down.\n• Monitoring: Lipid levels may increase; attend scheduled tests and medication reviews.\n• Interactions and missed doses: Explained the need for interaction review of all medicines/supplements; skip a missed dose if the next is near and never double up.\n\nPatient understood.",
     "checklist": [
       "**Formulation and food:** Tablets may be taken with or without food; oral solution is taken with food.",
@@ -2426,7 +2428,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Antiretrovirals"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=240",
     "checklistPage": 240,
@@ -2650,7 +2652,7 @@
   {
     "id": "kkm-79",
     "title": "Moxifloxacin",
-    "category": "TB & infections",
+    "category": "Anti-infectives",
     "text": "Counselled on Moxifloxacin:\n\n• Course: Take the prescribed course consistently, with or without food; do not double missed doses.\n• Administration review: Explained the need for product-specific antacid/supplement spacing and enteral-feeding advice; do not mix the dose directly into a feed.\n• Common effects: Nausea, vomiting, diarrhoea, abdominal discomfort, headache, dizziness or insomnia may occur.\n• Tendon/nerve warning: Stop and obtain prompt advice for tendon pain/swelling or new numbness, tingling or weakness.\n• Rhythm warning: Palpitations, faintness or collapse need urgent assessment because QT prolongation can occur; disclose other rhythm-affecting medicines.\n\nPatient understood.",
     "checklist": [
       "**Course:** Take the prescribed course consistently, with or without food; do not double missed doses.",
@@ -2666,7 +2668,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Anti-infectives"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=270",
     "checklistPage": 270,
@@ -2846,7 +2848,7 @@
   {
     "id": "kkm-83",
     "title": "Nevirapine",
-    "category": "TB & infections",
+    "category": "Antiretrovirals",
     "text": "Counselled on Nevirapine:\n\n• Regimen: Follow the prescribed HIV combination schedule, including any lead-in dosing; take consistently with or without food.\n• Suspension: Shake gently and measure with an oral dosing syringe rather than a household spoon.\n• Rash warning: A new rash requires prompt review; rash with fever, blisters, mouth/eye involvement, facial swelling or breathing difficulty needs urgent care.\n• Liver warning: Report jaundice, dark urine, marked nausea or abdominal pain urgently; keep liver-function monitoring, especially during the first 18 weeks.\n• Other effects: Abdominal discomfort and diarrhoea may occur; report persistent symptoms.\n• Adherence: Do not double doses or restart after an interruption without advice. Never restart after serious nevirapine-related hepatitis or hypersensitivity unless the specialist directs management.\n\nPatient understood.",
     "checklist": [
       "**Regimen:** Follow the prescribed HIV combination schedule, including any lead-in dosing; take consistently with or without food.",
@@ -2863,7 +2865,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Antiretrovirals"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=279",
     "checklistPage": 279,
@@ -2979,7 +2981,7 @@
   {
     "id": "kkm-88",
     "title": "Ofloxacin",
-    "category": "TB & infections",
+    "category": "Anti-infectives",
     "text": "Counselled on Ofloxacin:\n\n• Course: Take consistently as prescribed, with or without food, and complete the course.\n• Feeding and interactions: Do not mix directly with enteral feed; obtain pharmacist advice about feed, antacid and mineral-supplement spacing.\n• Common effects: Nausea, vomiting, diarrhoea, abdominal discomfort, headache, dizziness or insomnia may occur.\n• Tendon/nerve warning: Stop and obtain prompt advice for tendon pain/swelling or new tingling, numbness or weakness.\n• Other warnings: Severe/persistent diarrhoea, palpitations, fainting or an allergic reaction needs prompt assessment; do not double missed doses.\n\nPatient understood.",
     "checklist": [
       "**Course:** Take consistently as prescribed, with or without food, and complete the course.",
@@ -2995,7 +2997,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Anti-infectives"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=291",
     "checklistPage": 291,
@@ -3340,7 +3342,7 @@
   {
     "id": "kkm-97",
     "title": "Ribavirin",
-    "category": "TB & infections",
+    "category": "Anti-infectives",
     "text": "Counselled on Ribavirin:\n\n• Regimen: Use only within the prescribed combination treatment, with food at consistent times; swallow capsules whole and arrange refills before running out.\n• Pregnancy prevention: Ribavirin can cause birth defects; confirm the specialist contraception/pregnancy-testing plan for the patient and partner, including the required post-treatment period.\n• Anaemia: Blood counts are required before and during treatment; report marked fatigue, breathlessness, palpitations or chest discomfort.\n• Other effects: Nausea, insomnia, rash, dry/itchy skin and fatigue may occur; discuss persistent symptoms.\n• Allergy: Stop and seek urgent help for swelling or breathing difficulty.\n• Interactions and missed doses: Disclose all medicines, herbs and supplements; follow the prescribed missed-dose rule without doubling, and do not stop independently.\n\nPatient understood.",
     "checklist": [
       "**Regimen:** Use only within the prescribed combination treatment, with food at consistent times; swallow capsules whole and arrange refills before running out.",
@@ -3357,7 +3359,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Anti-infectives"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=314",
     "checklistPage": 314,
@@ -3366,35 +3368,54 @@
   },
   {
     "id": "kkm-98",
-    "title": "Rifampicin",
-    "category": "TB & infections",
-    "text": "Counselled on Rifampicin:\n\n• Administration: Take at the prescribed time, preferably before food unless the treatment team gives a different DOT instruction.\n• Adherence: Complete the full TB/other prescribed regimen and attend DOT and follow-up appointments; do not stop when symptoms improve.\n• Orange fluids: Orange-red urine, sweat, saliva or tears can be expected; warn about staining, including contact lenses.\n• Main effects: Nausea, vomiting, rash/itch and flu-like symptoms may occur; report troublesome effects.\n• Liver warning: Jaundice, dark urine with feeling unwell, persistent vomiting or significant abdominal pain needs prompt assessment.\n• Interactions: Check all medicines, particularly hormonal contraception and other interaction-prone therapy; follow the missed-dose plan without doubling.\n\nPatient understood.",
+    "title": "Rifampicin (R) — Tuberculosis medication counselling",
+    "category": "Tuberculosis",
+    "text": "Counselled on Rifampicin (R) — Tuberculosis medication counselling:\n\n• Purpose and administration: Explained rifampicin’s role in the prescribed TB combination. Take the labelled dose consistently, preferably before food; follow the team’s specific DOT instructions.\n• Orange fluids: Orange-red urine, saliva, sweat or tears can be expected and may stain soft contact lenses. This differs from dark urine with jaundice or feeling unwell.\n• Liver warning: Avoid alcohol. Stop further doses and seek urgent assessment for jaundice, persistent vomiting, significant abdominal pain or dark urine with illness. Do not restart independently.\n• Interactions: Reviewed all medicines, especially hormonal contraception, anticoagulants, HIV treatment, antiepileptics and methadone. Follow the agreed alternative contraception plan; interaction review is needed when rifampicin starts or stops.\n• Other effects: Report troublesome nausea, rash or flu-like symptoms. Facial swelling, breathing difficulty, blistering rash or unusual bleeding require urgent/emergency assessment.\n• Continuity: Complete the prescribed regimen, attend DOT/follow-up and contact the clinic for missed/vomited doses without doubling. Follow the specific product’s storage instructions.\n\nPatient understood.",
     "checklist": [
-      "**Administration:** Take at the prescribed time, preferably before food unless the treatment team gives a different DOT instruction.",
-      "**Adherence:** Complete the full TB/other prescribed regimen and attend DOT and follow-up appointments; do not stop when symptoms improve.",
-      "**Orange fluids:** Orange-red urine, sweat, saliva or tears can be expected; warn about staining, including contact lenses.",
-      "**Main effects:** Nausea, vomiting, rash/itch and flu-like symptoms may occur; report troublesome effects.",
-      "**Liver warning:** Jaundice, dark urine with feeling unwell, persistent vomiting or significant abdominal pain needs prompt assessment.",
-      "**Interactions:** Check all medicines, particularly hormonal contraception and other interaction-prone therapy; follow the missed-dose plan without doubling."
+      "**Purpose and administration:** Explained rifampicin’s role in the prescribed TB combination. Take the labelled dose consistently, preferably before food; follow the team’s specific DOT instructions.",
+      "**Orange fluids:** Orange-red urine, saliva, sweat or tears can be expected and may stain soft contact lenses. This differs from dark urine with jaundice or feeling unwell.",
+      "**Liver warning:** Avoid alcohol. Stop further doses and seek urgent assessment for jaundice, persistent vomiting, significant abdominal pain or dark urine with illness. Do not restart independently.",
+      "**Interactions:** Reviewed all medicines, especially hormonal contraception, anticoagulants, HIV treatment, antiepileptics and methadone. Follow the agreed alternative contraception plan; interaction review is needed when rifampicin starts or stops.",
+      "**Other effects:** Report troublesome nausea, rash or flu-like symptoms. Facial swelling, breathing difficulty, blistering rash or unusual bleeding require urgent/emergency assessment.",
+      "**Continuity:** Complete the prescribed regimen, attend DOT/follow-up and contact the clinic for missed/vomited doses without doubling. Follow the specific product’s storage instructions."
     ],
     "author": "KKM-derived library",
-    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=317",
-    "sourceName": "KKM counselling checklist • Version 1/2026",
-    "page": 317,
+    "source": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=100",
+    "sourceName": "KKM TB counselling guidance",
+    "page": 100,
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Tuberculosis",
+      "Tuberculosis",
+      "R",
+      "RIF",
+      "rifampicin",
+      "interactions",
+      "contraception"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=317",
     "checklistPage": 317,
-    "briefText": "Counselled on Rifampicin: indication and prescribed dose, frequency and duration, correct administration and adherence, missed-dose action, relevant adverse effects and their management, storage and safe handling. Patient understood.",
-    "visibility": "shared"
+    "briefText": "Counselled on rifampicin: prescribed TB combination and administration, expected orange body fluids, liver/allergy warning signs, interaction and contraception review, adherence and follow-up. Patient understood.",
+    "visibility": "shared",
+    "sourceNotes": "Counselr adaptation for documentation. Confirm the prescription and counselling delivered. Clinical details are checked against the linked KKM / NPRA guidance; the 2017 handbook, where cited, supports counselling and adherence. Older handbook regimens are not adopted. This is not a prescribing protocol.",
+    "sourceReferences": [
+      {
+        "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=100",
+        "title": "KKM / MaHTAS · Management of Tuberculosis, fourth edition (2021)",
+        "pages": "Printed pp58–66 and 83 · PDF pp75–83 and 100"
+      },
+      {
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=317",
+        "title": "KKM Counselling Skills Checklists · version 1/2026",
+        "pages": "Rifampicin: printed pp314–315 / PDF pp317–318"
+      }
+    ]
   },
   {
     "id": "kkm-99",
     "title": "Rilpivirine",
-    "category": "TB & infections",
+    "category": "Antiretrovirals",
     "text": "Counselled on Rilpivirine:\n\n• With a meal: Take consistently with a proper meal; a protein drink alone is insufficient. Follow the prescribed HIV combination regimen.\n• Swallowing: Swallow the supplied tablet whole unless an appropriate dispersible formulation has specifically been prescribed; do not crush routinely.\n• Acid-suppressing medicines: Review antacids and acid-reducing medicines before use; antacids require separation and some combinations are unsuitable.\n• Rash/hypersensitivity: Rash with fever, blisters, mouth/eye symptoms, facial swelling or breathing/swallowing difficulty needs urgent assessment.\n• Liver/mood warning: Report jaundice, dark urine, right-sided abdominal pain or worsening depressive symptoms promptly.\n• Adherence: Do not double missed doses or stop independently; check the meal-based missed-dose rule and obtain refills before running out.\n\nPatient understood.",
     "checklist": [
       "**With a meal:** Take consistently with a proper meal; a protein drink alone is insufficient. Follow the prescribed HIV combination regimen.",
@@ -3411,7 +3432,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Antiretrovirals"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=319",
     "checklistPage": 319,
@@ -3788,7 +3809,7 @@
   {
     "id": "kkm-112",
     "title": "Tenofovir Alafenamide",
-    "category": "TB & infections",
+    "category": "Anti-infectives",
     "text": "Counselled on Tenofovir Alafenamide:\n\n• Purpose and adherence: tenofovir alafenamide suppresses hepatitis B; take regularly and refill before supplies run out.\n• Administration: take with food as prescribed; check the actual product instructions if used in a combination regimen.\n• Missed dose: the single-agent checklist uses an 18-hour window; follow the product-specific advice and do not double.\n• Vomiting: for the single-agent product, a replacement dose may be needed if vomiting occurs within 1 hour; confirm the product instruction.\n• Common effects: headache, nausea and fatigue; discuss persistent symptoms.\n• Liver warning: do not stop independently because hepatitis can flare; report jaundice, dark urine or worsening illness.\n• Interactions and storage: check enzyme-inducing medicines and herbal products; keep dry in the original container below 30°C and attend monitoring.\n\nPatient understood.",
     "checklist": [
       "**Purpose and adherence:** tenofovir alafenamide suppresses hepatitis B; take regularly and refill before supplies run out.",
@@ -3806,7 +3827,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Anti-infectives"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=362",
     "checklistPage": 362,
@@ -3816,7 +3837,7 @@
   {
     "id": "kkm-113",
     "title": "Tenofovir Disoproxil Fumarate (TDF)",
-    "category": "TB & infections",
+    "category": "Anti-infectives",
     "text": "Counselled on Tenofovir Disoproxil Fumarate (TDF):\n\n• Purpose and adherence: take consistently and arrange refills before running out; treatment suppresses the virus and is not a cure for hepatitis B.\n• Administration: follow the prescribed formulation and meal instructions; obtain pharmacist advice before crushing a tablet.\n• Missed dose/vomiting: use the specific product instruction; do not double doses or apply another antiviral’s missed-dose rule.\n• Common effects: nausea, diarrhoea, headache, dizziness, rash and fatigue may occur.\n• Kidney/bone monitoring: attend renal tests; report bone pain or other new symptoms and use supplements only as instructed.\n• Urgent review: severe abdominal symptoms with rapid breathing, or jaundice/dark urine, need prompt assessment.\n• Do not stop suddenly: hepatitis B can flare after discontinuation. Continue safer-sex and transmission-prevention measures.\n• Storage: keep the original container tightly closed below 30°C, protected from moisture and light.\n\nPatient understood.",
     "checklist": [
       "**Purpose and adherence:** take consistently and arrange refills before running out; treatment suppresses the virus and is not a cure for hepatitis B.",
@@ -3835,7 +3856,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Anti-infectives"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=364",
     "checklistPage": 364,
@@ -3845,7 +3866,7 @@
   {
     "id": "kkm-114",
     "title": "Tenofovir Disoproxil Fumarate / Emtricitabine",
-    "category": "TB & infections",
+    "category": "Antiretrovirals",
     "text": "Counselled on Tenofovir Disoproxil Fumarate / Emtricitabine:\n\n• Clarify use: distinguish HIV treatment, daily PrEP and event-driven PrEP; each needs its own prescribed schedule.\n• Administration: take with or without food and maintain adherence; this combination alone is not a complete HIV treatment regimen.\n• Missed doses: follow the instruction for the actual regimen. After missed event-driven PrEP and a possible exposure, contact the prescriber promptly because PEP assessment may be needed.\n• Common effects: nausea, headache, diarrhoea and abdominal discomfort may occur.\n• Kidney/bone safety: attend renal and other monitoring; report bone pain or persistent symptoms. Hydration advice must respect any fluid restriction.\n• Hepatitis B: do not stop independently if co-infected, because hepatitis can flare; attend follow-up testing.\n• Prevention and storage: retain other STI-prevention measures and prescribed HIV testing; protect tablets from heat, light and moisture as labelled.\n\nPatient understood.",
     "checklist": [
       "**Clarify use:** distinguish HIV treatment, daily PrEP and event-driven PrEP; each needs its own prescribed schedule.",
@@ -3863,7 +3884,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Antiretrovirals"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=367",
     "checklistPage": 367,
@@ -4274,7 +4295,7 @@
   {
     "id": "kkm-123",
     "title": "Zidovudine / Lamivudine",
-    "category": "TB & infections",
+    "category": "Antiretrovirals",
     "text": "Counselled on Zidovudine / Lamivudine:\n\n• Purpose and adherence: take zidovudine/lamivudine as part of the full prescribed HIV regimen; do not miss doses or run out of supply.\n• Administration: take consistently with or without food; obtain product-specific administration advice if swallowing is difficult.\n• Missed dose: take when remembered unless close to the next scheduled dose; do not double.\n• Common effects: nausea, other stomach upset, headache and insomnia may occur.\n• Blood-count warning: unusual fatigue, pallor, shortness of breath, fever or recurrent infections need review because anaemia or other blood-cell problems can occur.\n• Urgent review: severe persistent abdominal pain or jaundice requires assessment; do not stop treatment independently, especially with hepatitis B co-infection.\n• Monitoring and storage: attend blood-count, liver and HIV follow-up; store in the original container below 30°C.\n\nPatient understood.",
     "checklist": [
       "**Purpose and adherence:** take zidovudine/lamivudine as part of the full prescribed HIV regimen; do not miss doses or run out of supply.",
@@ -4292,7 +4313,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "TB & infections"
+      "Antiretrovirals"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=389",
     "checklistPage": 389,
@@ -5005,5 +5026,363 @@
       }
     ],
     "original": ""
+  },
+  {
+    "id": "kkm-tb-initiation",
+    "title": "Tuberculosis — treatment initiation / Kaunseling permulaan",
+    "category": "Tuberculosis",
+    "text": "Counselled on Tuberculosis — treatment initiation / Kaunseling permulaan:\n\n• Treatment plan: Explained the purpose of combination treatment, prescribed medicines, tablet count, timing and expected duration. Standard drug-susceptible pulmonary TB commonly uses 2 months of EHRZ then 4 months of HR; the TB team confirms the individual plan.\n• Adherence: Complete treatment despite feeling better. Agreed on DOT/VOT or the clinic’s treatment-support plan; discussed barriers, refills and follow-up sputum/blood tests.\n• Missed or vomited doses: Contact the TB clinic for instructions; do not double doses or restart after an interruption independently.\n• Safety: Explained orange-red body fluids with rifampicin, numbness/tingling with isoniazid, visual changes with ethambutol and joint pain with pyrazinamide.\n• Urgent action: Jaundice, persistent vomiting or severe abdominal pain need urgent assessment before further doses. Blistering rash, facial swelling or breathing difficulty require emergency care.\n• Precautions: Reviewed other medicines, contraception, pregnancy/breastfeeding, liver/kidney problems and alcohol use. Avoid alcohol and unreviewed supplements; take prescribed pyridoxine.\n• Preventing spread: Reinforced cough etiquette, ventilation, mask and contact-screening advice from the TB team.\n\nPatient understood.",
+    "checklist": [
+      "**Treatment plan:** Explained the purpose of combination treatment, prescribed medicines, tablet count, timing and expected duration. Standard drug-susceptible pulmonary TB commonly uses 2 months of EHRZ then 4 months of HR; the TB team confirms the individual plan.",
+      "**Adherence:** Complete treatment despite feeling better. Agreed on DOT/VOT or the clinic’s treatment-support plan; discussed barriers, refills and follow-up sputum/blood tests.",
+      "**Missed or vomited doses:** Contact the TB clinic for instructions; do not double doses or restart after an interruption independently.",
+      "**Safety:** Explained orange-red body fluids with rifampicin, numbness/tingling with isoniazid, visual changes with ethambutol and joint pain with pyrazinamide.",
+      "**Urgent action:** Jaundice, persistent vomiting or severe abdominal pain need urgent assessment before further doses. Blistering rash, facial swelling or breathing difficulty require emergency care.",
+      "**Precautions:** Reviewed other medicines, contraception, pregnancy/breastfeeding, liver/kidney problems and alcohol use. Avoid alcohol and unreviewed supplements; take prescribed pyridoxine.",
+      "**Preventing spread:** Reinforced cough etiquette, ventilation, mask and contact-screening advice from the TB team."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=21",
+    "sourceName": "KKM TB counselling guidance",
+    "page": 21,
+    "status": "Source-derived draft",
+    "original": "",
+    "tags": [
+      "Tuberculosis",
+      "Tuberculosis",
+      "initiation",
+      "new case",
+      "EHRZ",
+      "HR",
+      "DOT",
+      "VOT"
+    ],
+    "visibility": "shared",
+    "sourceNotes": "Counselr adaptation for documentation. Confirm the prescription and counselling delivered. Clinical details are checked against the linked KKM / NPRA guidance; the 2017 handbook, where cited, supports counselling and adherence. Older handbook regimens are not adopted. This is not a prescribing protocol.",
+    "sourceReferences": [
+      {
+        "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=21",
+        "title": "KKM / MaHTAS · Management of Tuberculosis, fourth edition (2021)",
+        "pages": "Printed pp4–6, 35–36, 58–66, 83–84 · PDF pp21–23, 52–53, 75–83, 100–101"
+      },
+      {
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/panduan-pengurusan-pesakit-dirawat-dengan-anti-tb-pegawai-farmasi.pdf#page=13",
+        "title": "KKM · Panduan Pengurusan Pesakit Yang Dirawat Dengan Anti TB (2017)",
+        "pages": "Printed pp12–20 · PDF pp13–21"
+      }
+    ]
+  },
+  {
+    "id": "kkm-tb-isoniazid",
+    "title": "Isoniazid (H) — Tuberculosis medication counselling",
+    "category": "Tuberculosis",
+    "text": "Counselled on Isoniazid (H) — Tuberculosis medication counselling:\n\n• Purpose: Explained isoniazid’s role in the prescribed TB regimen. Active TB needs combination treatment; do not take isoniazid alone for active disease.\n• Administration: Take the prescribed dose consistently, usually on an empty stomach as directed on the product label. If stomach upset interferes, obtain the treatment team’s advice.\n• Vitamin B6: Take prescribed pyridoxine to reduce nerve toxicity. Report new burning, tingling or numbness in the hands or feet.\n• Liver warning: Avoid alcohol. Stop further doses and seek urgent assessment for jaundice, dark urine with illness, persistent vomiting or severe abdominal pain; do not restart independently.\n• Other precautions: Seek emergency care for breathing difficulty, facial swelling or blistering rash. Reviewed liver problems, pregnancy/breastfeeding and interactions, especially antiepileptics and other potentially liver-toxic medicines.\n• Continuity: Follow the clinic’s missed-dose plan without doubling. Keep in original packaging as labelled and attend monitoring/refills.\n\nPatient understood.",
+    "checklist": [
+      "**Purpose:** Explained isoniazid’s role in the prescribed TB regimen. Active TB needs combination treatment; do not take isoniazid alone for active disease.",
+      "**Administration:** Take the prescribed dose consistently, usually on an empty stomach as directed on the product label. If stomach upset interferes, obtain the treatment team’s advice.",
+      "**Vitamin B6:** Take prescribed pyridoxine to reduce nerve toxicity. Report new burning, tingling or numbness in the hands or feet.",
+      "**Liver warning:** Avoid alcohol. Stop further doses and seek urgent assessment for jaundice, dark urine with illness, persistent vomiting or severe abdominal pain; do not restart independently.",
+      "**Other precautions:** Seek emergency care for breathing difficulty, facial swelling or blistering rash. Reviewed liver problems, pregnancy/breastfeeding and interactions, especially antiepileptics and other potentially liver-toxic medicines.",
+      "**Continuity:** Follow the clinic’s missed-dose plan without doubling. Keep in original packaging as labelled and attend monitoring/refills."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://quest3plus.bpfk.gov.my/front-end/attachment/465/pharma/221972/V_95642_20240723_111436_D4.pdf#page=1",
+    "sourceName": "KKM TB counselling guidance",
+    "page": 1,
+    "status": "Source-derived draft",
+    "original": "",
+    "tags": [
+      "Tuberculosis",
+      "Tuberculosis",
+      "H",
+      "INH",
+      "isoniazid",
+      "pyridoxine",
+      "neuropathy"
+    ],
+    "visibility": "shared",
+    "sourceNotes": "Counselr adaptation for documentation. Confirm the prescription and counselling delivered. Clinical details are checked against the linked KKM / NPRA guidance; the 2017 handbook, where cited, supports counselling and adherence. Older handbook regimens are not adopted. This is not a prescribing protocol.",
+    "sourceReferences": [
+      {
+        "url": "https://quest3plus.bpfk.gov.my/front-end/attachment/465/pharma/221972/V_95642_20240723_111436_D4.pdf#page=1",
+        "title": "NPRA-hosted RiMUP · Pharmaniaga Isoniazid (updated 23 July 2024)",
+        "pages": "PDF pp1–3; product-specific supplementary instructions"
+      },
+      {
+        "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=22",
+        "title": "KKM / MaHTAS · Management of Tuberculosis, fourth edition (2021)",
+        "pages": "Printed pp5–6, 58–65, 83 · PDF pp22–23, 75–82, 100"
+      }
+    ]
+  },
+  {
+    "id": "kkm-tb-ethambutol",
+    "title": "Ethambutol (E) — Tuberculosis medication counselling",
+    "category": "Tuberculosis",
+    "text": "Counselled on Ethambutol (E) — Tuberculosis medication counselling:\n\n• Purpose and regimen: Explained ethambutol’s role as one medicine in the prescribed TB combination. Take the labelled dose and schedule; kidney impairment may require a different schedule.\n• Vision warning: Explained the risk of optic nerve injury. New blurred/reduced vision, difficulty distinguishing colours or other visual changes require withholding ethambutol and urgent same-day assessment. Do not wait for the next routine visit or restart independently.\n• Monitoring: Attend baseline and follow-up vision checks as arranged; report existing eye problems and renal impairment.\n• Interactions: Check antacids containing aluminium with the pharmacist so doses can be separated appropriately.\n• Other effects: Report troublesome nausea or rash. Breathing difficulty, facial swelling or a blistering rash require emergency care.\n• Adherence and storage: Follow the clinic’s missed-dose instructions without doubling; keep in original packaging as labelled and continue the full regimen unless the team changes it.\n\nPatient understood.",
+    "checklist": [
+      "**Purpose and regimen:** Explained ethambutol’s role as one medicine in the prescribed TB combination. Take the labelled dose and schedule; kidney impairment may require a different schedule.",
+      "**Vision warning:** Explained the risk of optic nerve injury. New blurred/reduced vision, difficulty distinguishing colours or other visual changes require withholding ethambutol and urgent same-day assessment. Do not wait for the next routine visit or restart independently.",
+      "**Monitoring:** Attend baseline and follow-up vision checks as arranged; report existing eye problems and renal impairment.",
+      "**Interactions:** Check antacids containing aluminium with the pharmacist so doses can be separated appropriately.",
+      "**Other effects:** Report troublesome nausea or rash. Breathing difficulty, facial swelling or a blistering rash require emergency care.",
+      "**Adherence and storage:** Follow the clinic’s missed-dose instructions without doubling; keep in original packaging as labelled and continue the full regimen unless the team changes it."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=100",
+    "sourceName": "KKM TB counselling guidance",
+    "page": 100,
+    "status": "Source-derived draft",
+    "original": "",
+    "tags": [
+      "Tuberculosis",
+      "Tuberculosis",
+      "E",
+      "EMB",
+      "ethambutol",
+      "vision",
+      "optic neuritis"
+    ],
+    "visibility": "shared",
+    "sourceNotes": "Counselr adaptation for documentation. Confirm the prescription and counselling delivered. Clinical details are checked against the linked KKM / NPRA guidance; the 2017 handbook, where cited, supports counselling and adherence. Older handbook regimens are not adopted. This is not a prescribing protocol.",
+    "sourceReferences": [
+      {
+        "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=100",
+        "title": "KKM / MaHTAS · Management of Tuberculosis, fourth edition (2021)",
+        "pages": "Printed pp58–63, 83 · PDF pp75–80, 100"
+      },
+      {
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/panduan-pengurusan-pesakit-dirawat-dengan-anti-tb-pegawai-farmasi.pdf#page=32",
+        "title": "KKM · Panduan Pengurusan Pesakit Yang Dirawat Dengan Anti TB (2017)",
+        "pages": "Appendix 2: ethambutol adverse effects and antacid interaction · PDF p32"
+      },
+      {
+        "title": "NPRA-hosted AKuriT-4 product information · medicine safety supplement",
+        "url": "https://quest3plus.bpfk.gov.my/front-end/attachment/627/pharma/226037/V_99475_20250411_161434_D3.pdf#page=2",
+        "pages": "PDF pp1–2: ethambutol visual toxicity and pyrazinamide joint/liver warnings; product-specific dosing is not substituted for the prescription."
+      }
+    ]
+  },
+  {
+    "id": "kkm-tb-pyrazinamide",
+    "title": "Pyrazinamide (Z) — Tuberculosis medication counselling",
+    "category": "Tuberculosis",
+    "text": "Counselled on Pyrazinamide (Z) — Tuberculosis medication counselling:\n\n• Purpose and administration: Explained pyrazinamide’s role in the prescribed TB combination, commonly during the initial phase. Take the labelled dose and schedule; do not extend it or change the frequency independently.\n• Joint symptoms: Joint aches can occur. Report severe pain, a hot/swollen joint or a history of gout so the team can assess; do not stop or add gout medicines independently.\n• Liver warning: Avoid alcohol. Jaundice, dark urine with illness, persistent vomiting or significant abdominal pain require stopping further doses and urgent assessment. Do not restart without instructions.\n• Other effects: Report persistent nausea, poor appetite or rash; blistering rash, facial swelling or breathing difficulty require emergency care.\n• Precautions: Reviewed liver/kidney problems, pregnancy/breastfeeding and other medicines. Attend the tests and clinical reviews arranged by the TB team.\n• Continuity: Follow the clinic’s missed-dose plan without doubling. Keep in original packaging as labelled and arrange refills before running out.\n\nPatient understood.",
+    "checklist": [
+      "**Purpose and administration:** Explained pyrazinamide’s role in the prescribed TB combination, commonly during the initial phase. Take the labelled dose and schedule; do not extend it or change the frequency independently.",
+      "**Joint symptoms:** Joint aches can occur. Report severe pain, a hot/swollen joint or a history of gout so the team can assess; do not stop or add gout medicines independently.",
+      "**Liver warning:** Avoid alcohol. Jaundice, dark urine with illness, persistent vomiting or significant abdominal pain require stopping further doses and urgent assessment. Do not restart without instructions.",
+      "**Other effects:** Report persistent nausea, poor appetite or rash; blistering rash, facial swelling or breathing difficulty require emergency care.",
+      "**Precautions:** Reviewed liver/kidney problems, pregnancy/breastfeeding and other medicines. Attend the tests and clinical reviews arranged by the TB team.",
+      "**Continuity:** Follow the clinic’s missed-dose plan without doubling. Keep in original packaging as labelled and arrange refills before running out."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=101",
+    "sourceName": "KKM TB counselling guidance",
+    "page": 101,
+    "status": "Source-derived draft",
+    "original": "",
+    "tags": [
+      "Tuberculosis",
+      "Tuberculosis",
+      "Z",
+      "PZA",
+      "pyrazinamide",
+      "joint pain",
+      "gout"
+    ],
+    "visibility": "shared",
+    "sourceNotes": "Counselr adaptation for documentation. Confirm the prescription and counselling delivered. Clinical details are checked against the linked KKM / NPRA guidance; the 2017 handbook, where cited, supports counselling and adherence. Older handbook regimens are not adopted. This is not a prescribing protocol.",
+    "sourceReferences": [
+      {
+        "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=101",
+        "title": "KKM / MaHTAS · Management of Tuberculosis, fourth edition (2021)",
+        "pages": "Printed pp58–63, 84 · PDF pp75–80, 101"
+      },
+      {
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/panduan-pengurusan-pesakit-dirawat-dengan-anti-tb-pegawai-farmasi.pdf#page=32",
+        "title": "KKM · Panduan Pengurusan Pesakit Yang Dirawat Dengan Anti TB (2017)",
+        "pages": "Appendix 2: pyrazinamide adverse effects · PDF p32"
+      },
+      {
+        "title": "NPRA-hosted AKuriT-4 product information · medicine safety supplement",
+        "url": "https://quest3plus.bpfk.gov.my/front-end/attachment/627/pharma/226037/V_99475_20250411_161434_D3.pdf#page=2",
+        "pages": "PDF pp1–2: ethambutol visual toxicity and pyrazinamide joint/liver warnings; product-specific dosing is not substituted for the prescription."
+      }
+    ]
+  },
+  {
+    "id": "kkm-tb-fdc-ehrz",
+    "title": "Tuberculosis — four-drug fixed-dose combination (EHRZ / RHZE)",
+    "category": "Tuberculosis",
+    "text": "Counselled on Tuberculosis — four-drug fixed-dose combination (EHRZ / RHZE):\n\n• Contents and phase: Identified rifampicin, isoniazid, pyrazinamide and ethambutol in the dispensed combination. Explained its use in the prescribed initial treatment phase.\n• Correct dose: Confirmed the exact product, strength and prescribed daily tablet count against the current weight and prescription. Do not add separate TB tablets unless specifically prescribed; they may duplicate ingredients.\n• Administration: Follow the product’s food instructions and the clinic’s DOT/VOT plan. Do not change the tablet count, split the regimen or switch formulations independently.\n• Recognise effects: Explained rifampicin-related orange-red body fluids, isoniazid-related tingling/numbness and pyrazinamide-related joint pain; take prescribed pyridoxine.\n• Urgent warnings: New visual changes require urgent assessment before another combination dose. Jaundice, persistent vomiting or severe abdominal pain also need urgent review before further doses. Severe allergy requires emergency care.\n• Follow-through: Reviewed interactions and contraception. Avoid alcohol; attend monitoring and the planned phase-change appointment. Contact the clinic for missed/vomited doses; do not double or self-restart.\n\nPatient understood.",
+    "checklist": [
+      "**Contents and phase:** Identified rifampicin, isoniazid, pyrazinamide and ethambutol in the dispensed combination. Explained its use in the prescribed initial treatment phase.",
+      "**Correct dose:** Confirmed the exact product, strength and prescribed daily tablet count against the current weight and prescription. Do not add separate TB tablets unless specifically prescribed; they may duplicate ingredients.",
+      "**Administration:** Follow the product’s food instructions and the clinic’s DOT/VOT plan. Do not change the tablet count, split the regimen or switch formulations independently.",
+      "**Recognise effects:** Explained rifampicin-related orange-red body fluids, isoniazid-related tingling/numbness and pyrazinamide-related joint pain; take prescribed pyridoxine.",
+      "**Urgent warnings:** New visual changes require urgent assessment before another combination dose. Jaundice, persistent vomiting or severe abdominal pain also need urgent review before further doses. Severe allergy requires emergency care.",
+      "**Follow-through:** Reviewed interactions and contraception. Avoid alcohol; attend monitoring and the planned phase-change appointment. Contact the clinic for missed/vomited doses; do not double or self-restart."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=22",
+    "sourceName": "KKM TB counselling guidance",
+    "page": 22,
+    "status": "Source-derived draft",
+    "original": "",
+    "tags": [
+      "Tuberculosis",
+      "Tuberculosis",
+      "FDC",
+      "EHRZ",
+      "RHZE",
+      "intensive phase",
+      "fixed-dose combination"
+    ],
+    "visibility": "shared",
+    "sourceNotes": "Counselr adaptation for documentation. Confirm the prescription and counselling delivered. Clinical details are checked against the linked KKM / NPRA guidance; the 2017 handbook, where cited, supports counselling and adherence. Older handbook regimens are not adopted. This is not a prescribing protocol.",
+    "sourceReferences": [
+      {
+        "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=22",
+        "title": "KKM / MaHTAS · Management of Tuberculosis, fourth edition (2021)",
+        "pages": "Printed pp4–6, 58–66, 83–84 · PDF pp21–23, 75–83, 100–101"
+      },
+      {
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/panduan-pengurusan-pesakit-dirawat-dengan-anti-tb-pegawai-farmasi.pdf#page=21",
+        "title": "KKM · Panduan Pengurusan Pesakit Yang Dirawat Dengan Anti TB (2017)",
+        "pages": "Adherence support · printed p20 / PDF p21"
+      },
+      {
+        "title": "NPRA-hosted AKuriT-4 product information · medicine safety supplement",
+        "url": "https://quest3plus.bpfk.gov.my/front-end/attachment/627/pharma/226037/V_99475_20250411_161434_D3.pdf#page=2",
+        "pages": "PDF pp1–2: ethambutol visual toxicity and pyrazinamide joint/liver warnings; product-specific dosing is not substituted for the prescription."
+      }
+    ]
+  },
+  {
+    "id": "kkm-tb-fdc-hr",
+    "title": "Tuberculosis — two-drug fixed-dose combination (HR / RH)",
+    "category": "Tuberculosis",
+    "text": "Counselled on Tuberculosis — two-drug fixed-dose combination (HR / RH):\n\n• Contents and purpose: Identified isoniazid and rifampicin in the dispensed combination. Explained the prescribed continuation phase; fewer medicines does not mean treatment is complete.\n• Dose and administration: Confirmed the product, strength, prescribed tablet count and timing. Follow the product’s food instructions and agreed DOT/VOT plan. Avoid duplication with separate isoniazid or rifampicin.\n• Adherence: Complete the full prescribed duration and attend follow-up/refills. Contact the clinic for missed/vomited doses or an interruption; do not double or self-restart.\n• Expected and reportable effects: Orange-red urine, sweat or tears may occur. Report new tingling/numbness; take prescribed pyridoxine.\n• Urgent action: Stop further doses and seek urgent assessment for jaundice, dark urine with illness, persistent vomiting or significant abdominal pain. Severe rash, facial swelling or breathing difficulty require emergency care.\n• Precautions: Avoid alcohol. Reviewed all medicines and supplements, rifampicin interactions and contraceptive effectiveness; follow the agreed alternative contraception and monitoring plan.\n\nPatient understood.",
+    "checklist": [
+      "**Contents and purpose:** Identified isoniazid and rifampicin in the dispensed combination. Explained the prescribed continuation phase; fewer medicines does not mean treatment is complete.",
+      "**Dose and administration:** Confirmed the product, strength, prescribed tablet count and timing. Follow the product’s food instructions and agreed DOT/VOT plan. Avoid duplication with separate isoniazid or rifampicin.",
+      "**Adherence:** Complete the full prescribed duration and attend follow-up/refills. Contact the clinic for missed/vomited doses or an interruption; do not double or self-restart.",
+      "**Expected and reportable effects:** Orange-red urine, sweat or tears may occur. Report new tingling/numbness; take prescribed pyridoxine.",
+      "**Urgent action:** Stop further doses and seek urgent assessment for jaundice, dark urine with illness, persistent vomiting or significant abdominal pain. Severe rash, facial swelling or breathing difficulty require emergency care.",
+      "**Precautions:** Avoid alcohol. Reviewed all medicines and supplements, rifampicin interactions and contraceptive effectiveness; follow the agreed alternative contraception and monitoring plan."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=22",
+    "sourceName": "KKM TB counselling guidance",
+    "page": 22,
+    "status": "Source-derived draft",
+    "original": "",
+    "tags": [
+      "Tuberculosis",
+      "Tuberculosis",
+      "HR",
+      "RH",
+      "FDC",
+      "continuation phase",
+      "fixed-dose combination"
+    ],
+    "visibility": "shared",
+    "sourceNotes": "Counselr adaptation for documentation. Confirm the prescription and counselling delivered. Clinical details are checked against the linked KKM / NPRA guidance; the 2017 handbook, where cited, supports counselling and adherence. Older handbook regimens are not adopted. This is not a prescribing protocol.",
+    "sourceReferences": [
+      {
+        "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=22",
+        "title": "KKM / MaHTAS · Management of Tuberculosis, fourth edition (2021)",
+        "pages": "Printed pp4–6, 58–66, 83 · PDF pp21–23, 75–83, 100"
+      },
+      {
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/panduan-pengurusan-pesakit-dirawat-dengan-anti-tb-pegawai-farmasi.pdf#page=21",
+        "title": "KKM · Panduan Pengurusan Pesakit Yang Dirawat Dengan Anti TB (2017)",
+        "pages": "Adherence support · printed p20 / PDF p21"
+      }
+    ]
+  },
+  {
+    "id": "kkm-tb-pyridoxine",
+    "title": "Pyridoxine (vitamin B6) — support during tuberculosis treatment",
+    "category": "Tuberculosis",
+    "text": "Counselled on Pyridoxine (vitamin B6) — support during tuberculosis treatment:\n\n• Purpose: Explained that pyridoxine reduces the risk of isoniazid-related peripheral neuropathy. It is supportive treatment and does not kill TB bacteria or replace the TB medicines.\n• Administration: Take the prescribed dose regularly while required by the TB team. The dose depends on age and risk factors; do not copy another patient’s dose.\n• Nerve symptoms: Report new or worsening burning, tingling, numbness or weakness in the hands/feet for assessment even when taking vitamin B6.\n• Avoid excess: Check multivitamins and supplements for duplicate vitamin B6. Do not increase the dose or add high-dose supplements independently.\n• Continuity: Follow the labelled missed-dose advice without doubling, keep as labelled and attend TB follow-up; seek advice if the supply runs out.\n\nPatient understood.",
+    "checklist": [
+      "**Purpose:** Explained that pyridoxine reduces the risk of isoniazid-related peripheral neuropathy. It is supportive treatment and does not kill TB bacteria or replace the TB medicines.",
+      "**Administration:** Take the prescribed dose regularly while required by the TB team. The dose depends on age and risk factors; do not copy another patient’s dose.",
+      "**Nerve symptoms:** Report new or worsening burning, tingling, numbness or weakness in the hands/feet for assessment even when taking vitamin B6.",
+      "**Avoid excess:** Check multivitamins and supplements for duplicate vitamin B6. Do not increase the dose or add high-dose supplements independently.",
+      "**Continuity:** Follow the labelled missed-dose advice without doubling, keep as labelled and attend TB follow-up; seek advice if the supply runs out."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=22",
+    "sourceName": "KKM TB counselling guidance",
+    "page": 22,
+    "status": "Source-derived draft",
+    "original": "",
+    "tags": [
+      "Tuberculosis",
+      "Tuberculosis",
+      "pyridoxine",
+      "vitamin B6",
+      "INH",
+      "neuropathy prevention"
+    ],
+    "visibility": "shared",
+    "sourceNotes": "Counselr adaptation for documentation. Confirm the prescription and counselling delivered. Clinical details are checked against the linked KKM / NPRA guidance; the 2017 handbook, where cited, supports counselling and adherence. Older handbook regimens are not adopted. This is not a prescribing protocol.",
+    "sourceReferences": [
+      {
+        "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=22",
+        "title": "KKM / MaHTAS · Management of Tuberculosis, fourth edition (2021)",
+        "pages": "Printed pp5–6 and 58 · PDF pp22–23 and 75"
+      },
+      {
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/panduan-pengurusan-pesakit-dirawat-dengan-anti-tb-pegawai-farmasi.pdf#page=16",
+        "title": "KKM · Panduan Pengurusan Pesakit Yang Dirawat Dengan Anti TB (2017)",
+        "pages": "Peripheral neuropathy counselling · printed pp15–16 / PDF pp16–17"
+      }
+    ]
+  },
+  {
+    "id": "kkm-tb-streptomycin",
+    "title": "Streptomycin — Tuberculosis injection counselling (when prescribed)",
+    "category": "Tuberculosis",
+    "text": "Counselled on Streptomycin — Tuberculosis injection counselling (when prescribed):\n\n• Individual plan: Explained that streptomycin is used only when specifically prescribed by the TB team, with other TB medicines. It is not part of the routine four-drug oral starting regimen.\n• Administration: Attend scheduled injections by trained healthcare staff and follow the full treatment plan. Contact the clinic for a missed appointment; do not arrange extra doses independently.\n• Hearing and balance: Ringing in the ears, reduced hearing, marked dizziness or loss of balance require urgent assessment before the next injection because injury may be permanent.\n• Kidney warning: Report reduced urine output, swelling or new significant illness promptly. Attend kidney-function and hearing/balance monitoring.\n• Precautions: Reviewed existing hearing/kidney problems, all medicines and pregnancy or pregnancy plans. Streptomycin can harm fetal hearing; obtain specialist review promptly if pregnancy is possible.\n• Other effects: Report rash or troublesome injection-site pain. Facial swelling, breathing difficulty or severe rash require emergency care.\n\nPatient understood.",
+    "checklist": [
+      "**Individual plan:** Explained that streptomycin is used only when specifically prescribed by the TB team, with other TB medicines. It is not part of the routine four-drug oral starting regimen.",
+      "**Administration:** Attend scheduled injections by trained healthcare staff and follow the full treatment plan. Contact the clinic for a missed appointment; do not arrange extra doses independently.",
+      "**Hearing and balance:** Ringing in the ears, reduced hearing, marked dizziness or loss of balance require urgent assessment before the next injection because injury may be permanent.",
+      "**Kidney warning:** Report reduced urine output, swelling or new significant illness promptly. Attend kidney-function and hearing/balance monitoring.",
+      "**Precautions:** Reviewed existing hearing/kidney problems, all medicines and pregnancy or pregnancy plans. Streptomycin can harm fetal hearing; obtain specialist review promptly if pregnancy is possible.",
+      "**Other effects:** Report rash or troublesome injection-site pain. Facial swelling, breathing difficulty or severe rash require emergency care."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/panduan-pengurusan-pesakit-dirawat-dengan-anti-tb-pegawai-farmasi.pdf#page=32",
+    "sourceName": "KKM TB counselling guidance",
+    "page": 32,
+    "status": "Source-derived draft",
+    "original": "",
+    "tags": [
+      "Tuberculosis",
+      "Tuberculosis",
+      "streptomycin",
+      "injection",
+      "hearing",
+      "ototoxicity"
+    ],
+    "visibility": "shared",
+    "sourceNotes": "Counselr adaptation for documentation. Confirm the prescription and counselling delivered. Clinical details are checked against the linked KKM / NPRA guidance; the 2017 handbook, where cited, supports counselling and adherence. Older handbook regimens are not adopted. This is not a prescribing protocol.",
+    "sourceReferences": [
+      {
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/panduan-pengurusan-pesakit-dirawat-dengan-anti-tb-pegawai-farmasi.pdf#page=32",
+        "title": "KKM · Panduan Pengurusan Pesakit Yang Dirawat Dengan Anti TB (2017)",
+        "pages": "Appendix 2: streptomycin adverse effects and interactions · PDF p32; pregnancy section printed p24 / PDF p25"
+      },
+      {
+        "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf#page=37",
+        "title": "KKM / MaHTAS · Management of Tuberculosis, fourth edition (2021)",
+        "pages": "Pregnancy: printed pp20–21 / PDF pp37–38"
+      }
+    ]
   }
 ]

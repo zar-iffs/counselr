@@ -55,3 +55,15 @@ Adding any template, reference or video requires login. A KKM-derived template r
 References and videos use source-first forms: URL/PDF, KKM or non-KKM selection, optional title and optional topic. Reference titles come from page metadata, filenames or readable URLs; video titles use YouTube metadata with a fallback. Topics use keyword matching. Video/playlist links are validated before preview and again when saved; supported formats are YouTube watch, Shorts, live, embed, youtu.be and playlist links. Metadata lookup failure does not prove a link is unavailable.
 
 References and videos explicitly submitted as KKM-derived are public community contributions, not independently verified publications. Non-KKM entries remain private. Existing private records are not republished by this change. PDF extracted text is saved; original files stay on the user's device. No paid AI service is connected.
+
+## Public policies and password recovery
+
+Privacy Policy: `/privacy.html`; Terms of Use: `/terms.html`. Both are public without login, with English and Bahasa Malaysia, and linked from the footer, About and login. Use the absolute production URLs in Google Auth Platform → Branding.
+
+Email login includes Forgot password. Supabase sends the link to the existing site-root redirect. The client listens for PASSWORD_RECOVERY and asks for a new password with confirmation, preserves the recovery view across a same-tab reload, and surfaces expired/invalid PKCE callbacks. Request and open the recovery email in the same browser. Google sign-in passwords remain managed by Google.
+
+Before making public email/password signup available widely, configure custom SMTP in Supabase Auth and confirm delivery using a fresh account. The built-in email sender is restricted to organisation team addresses and is not a production email service. Keep confirmation enabled. Allowed Site URL/redirect: `https://counselr.pages.dev/`. Application tests use mocked delivery; no real recovery email or password was changed by automated testing.
+
+## Tuberculosis library
+
+Tuberculosis, Anti-infectives and Antiretrovirals are separate topics. Retired `TB & infections` records are normalised at read time without altering private note text. The Tuberculosis set includes initiation, isoniazid, rifampicin (retaining `kkm-98`), ethambutol, pyrazinamide, EHRZ and HR combinations, pyridoxine and streptomycin when specifically prescribed. Clinical references are KKM CPG fourth edition (2021), the pharmacist handbook (2017) for counselling/adherence and linked NPRA product information. Older handbook regimens are not adopted. Each note includes a source and PDF/printed-page mapping.

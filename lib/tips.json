@@ -105,7 +105,7 @@
     "text": "Check NAG Online for the current infection-specific recommendation instead of relying on an old downloaded regimen.",
     "reference": "nag",
     "topics": [
-      "TB & infections"
+      "Anti-infectives"
     ],
     "kind": "Reference"
   },
@@ -161,21 +161,21 @@
   },
   {
     "id": "tb-adherence",
-    "title": "TB: agree on treatment support",
+    "title": "Tuberculosis: agree on treatment support",
     "text": "Confirm the prescribed regimen, expected duration and how adherence will be supported. Address barriers early.",
     "reference": "tb-cpg",
     "topics": [
-      "TB & infections"
+      "Tuberculosis"
     ],
     "kind": "Counselling"
   },
   {
     "id": "tb-warning",
-    "title": "TB: teach the warning signs",
+    "title": "Tuberculosis: teach the warning signs",
     "text": "Jaundice or new visual symptoms during TB therapy need prompt assessment. Link the advice to the medicines actually prescribed.",
     "reference": "tb-cpg",
     "topics": [
-      "TB & infections"
+      "Tuberculosis"
     ],
     "kind": "Counselling"
   },
@@ -185,7 +185,7 @@
     "text": "Review other medicines when rifamycin treatment is started or stopped, including contraceptives and anticoagulants.",
     "reference": "tb-cpg",
     "topics": [
-      "TB & infections"
+      "Tuberculosis"
     ],
     "kind": "Counselling"
   },

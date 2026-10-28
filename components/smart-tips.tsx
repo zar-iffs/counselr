@@ -10,7 +10,7 @@ const plain=(s:string)=>s.replace(/\*\*/g,'');
 const pool:Tip[]=[...curated.map(t=>{const r=knowledge.find(r=>r.id===t.reference)!;return {...t,url:r.url,ref:r.title+' · '+r.edition}}),...seed.filter(t=>t.author==='KKM-derived library').flatMap(t=>{
  const priority=(s:string)=>/urgent|warning|critical|overdose|hypoglycaemia/i.test(s)?3:/common effects|main.*effects|side effect|adverse/i.test(s)?2:/technique|administration|storage|monitor|needle|prime|inhal|bleed|rash/i.test(s)?1:0;
  const points=t.checklist.map((s,i)=>({s,i})).filter(p=>priority(p.s)>0).sort((a,b)=>priority(b.s)-priority(a.s)||a.i-b.i).slice(0,2).map(p=>p.s);
- return points.map((s,i)=>({id:`check-${t.id}-${i}`,title:t.title,text:plain(s),topics:[t.category,'template:'+t.id],kind:'Medicine & device',url:t.checklistSource||t.source,ref:`KKM checklist v1/2026 · PDF p${t.page}`,extraUrls:('checklistSources' in t?t.checklistSources:[])?.filter(u=>u!==(t.checklistSource||t.source))}));
+ return points.map((s,i)=>({id:`check-${t.id}-${i}`,title:t.title,text:plain(s),topics:[t.category,'template:'+t.id],kind:'Medicine & device',url:t.checklistSource||t.source,ref:t.sourceName+(t.page?` · PDF p${t.checklistPage||t.page}`:''),extraUrls:('checklistSources' in t?t.checklistSources:[])?.filter(u=>u!==(t.checklistSource||t.source))}));
 })];
 export const SMART_TIP_COUNT=pool.length;
 export default function SmartTips({context:category,templateId,onReferences}:{context:string;templateId?:string;onReferences:()=>void}){

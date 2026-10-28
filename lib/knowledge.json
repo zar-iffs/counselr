@@ -89,7 +89,7 @@
     "publisher": "KKM",
     "topics": [
       "Antimicrobials",
-      "TB & infections",
+      "Anti-infectives",
       "Stewardship"
     ],
     "url": "https://sites.google.com/moh.gov.my/nag/home",
@@ -147,17 +147,17 @@
     "edition": "Fourth edition · 2021",
     "publisher": "KKM",
     "topics": [
-      "TB & infections",
+      "Tuberculosis",
       "Adherence",
       "Adverse effects"
     ],
     "url": "https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/panduan-amalan-klinikal/CPG-_Management_of_Tuberculosis_4th_Edition.pdf",
-    "checked": "24 Oct 2026",
-    "coverage": "Patient-centred TB care, treatment support, adverse effects and drug interactions. Published by MaHTAS, MOH Malaysia.",
+    "checked": "29 Oct 2026",
+    "coverage": "KKM / MaHTAS guidance for TB treatment, patient-centred support, adverse reactions and interactions. Used for initiation, first-line medicine and fixed-dose combination counselling drafts.",
     "points": [
-      "Clarify the prescribed regimen, duration and treatment-support arrangement.",
-      "Explain medicine-specific warning symptoms and how to obtain assessment.",
-      "Review rifamycin interactions; Appendix 6 lists first-line medicine adverse effects."
+      "Check the actual treatment plan; routine drug-susceptible pulmonary TB uses an initial and continuation phase.",
+      "Use the patient-centred care section (printed pp35–36), adverse reactions/interactions (pp58–66) and Appendix 6 (pp83–84). PDF page numbers are printed page +17.",
+      "The 2021 CPG informs clinical details when older counselling material differs. These adaptations are not prescribing instructions."
     ],
     "status": "Counselling summary"
   },
@@ -398,5 +398,62 @@
       "Emergency care is required even after naloxone."
     ],
     "status": "Supplementary safety guidance"
+  },
+  {
+    "id": "kkm-tb-pharmacist-handbook",
+    "title": "Panduan Pengurusan Pesakit Yang Dirawat Dengan Anti TB untuk Pegawai Farmasi",
+    "edition": "2017 · pharmacist counselling handbook",
+    "publisher": "KKM",
+    "topics": [
+      "Tuberculosis",
+      "Adherence",
+      "Counselling"
+    ],
+    "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/panduan-pengurusan-pesakit-dirawat-dengan-anti-tb-pegawai-farmasi.pdf",
+    "checked": "29 Oct 2026",
+    "coverage": "Pharmacist-focused counselling and adherence support. Clinical details in the new Counselr TB notes are cross-checked with the KKM 2021 CPG; older dosing and second-line regimen tables are not adopted.",
+    "points": [
+      "Treatment support: printed pp12–13 (PDF pp13–14); managing adverse effects: printed pp14–17 (PDF pp15–18).",
+      "Adherence: printed p20 (PDF p21). Appendix 2 medicine tables are PDF pp31–34.",
+      "Use with current product information and the actual TB-team prescription."
+    ],
+    "status": "Counselling reference · older clinical material"
+  },
+  {
+    "id": "npra-isoniazid-rimup",
+    "title": "Pharmaniaga Isoniazid · RiMUP",
+    "edition": "Updated 23 July 2024 · 100 mg / 400 mg tablets",
+    "publisher": "KKM / NPRA",
+    "topics": [
+      "Tuberculosis",
+      "Isoniazid"
+    ],
+    "url": "https://quest3plus.bpfk.gov.my/front-end/attachment/465/pharma/221972/V_95642_20240723_111436_D4.pdf",
+    "checked": "29 Oct 2026",
+    "coverage": "NPRA-hosted consumer leaflet used as a product-specific supplement for isoniazid administration, precautions, adverse effects and storage.",
+    "points": [
+      "Match the dispensed product; tablet strengths do not determine an individual patient’s prescribed dose.",
+      "See PDF pp1–3; use the current prescription and TB-team regimen."
+    ],
+    "status": "Product-specific supplementary source"
+  },
+  {
+    "id": "npra-tb-fdc-safety",
+    "title": "AKuriT-4 · NPRA-hosted product information",
+    "edition": "Product information · November 2024",
+    "publisher": "KKM / NPRA",
+    "topics": [
+      "Tuberculosis",
+      "Medicine safety",
+      "Fixed-dose combinations"
+    ],
+    "url": "https://quest3plus.bpfk.gov.my/front-end/attachment/627/pharma/226037/V_99475_20250411_161434_D3.pdf",
+    "checked": "29 Oct 2026",
+    "coverage": "Supplementary safety information for ethambutol visual toxicity, pyrazinamide joint/liver warnings and four-drug combinations. Product dosing must be checked against the actual prescription.",
+    "points": [
+      "PDF pp1–2: warnings, precautions and adverse effects.",
+      "A product leaflet does not replace current national guidance or the individual TB-team plan."
+    ],
+    "status": "Product-specific supplementary source"
   }
 ]
