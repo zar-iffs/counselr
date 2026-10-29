@@ -1,0 +1,36 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import ts from 'typescript';
+import * as logic from '../lib/counselling-session.mjs';
+const templates=JSON.parse(fs.readFileSync('lib/shared-seed.json'));
+const storage=()=>{const data=new Map();return{getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,v),removeItem:k=>data.delete(k)}};
+test('all 181 shared templates map exact counselling text to selectable points, preserving codes and removing default outcomes',()=>{
+ for(const t of templates){const model=logic.counsellingPoints(t);assert(model.points.length>=2,t.title);assert(model.points.every(p=>t.text.includes(p)),t.title);assert(!model.points.some(p=>/Patient understood\.?$/.test(p)),t.title);const note=logic.buildNote(model,model.points,'Further reinforcement required.');assert.equal(note,[model.intro,...model.points.map(p=>'• '+p),'Further reinforcement required.'].join('\n'));if(t.id.startsWith('kkm-methadone-category-'))assert(note.startsWith('Counselling code:'));}
+});
+test('personal multiline and legacy prose templates remain usable without inventing clinical content',()=>{
+ for(const text of ['Take after food.\nReport rash.\nPatient understood.','Discussed administration and adherence. Patient understood.']){const m=logic.counsellingPoints({title:'Personal',text});assert(m.points.length);assert(m.points.every(p=>text.includes(p)));assert(!logic.buildNote(m,m.points,'Further reinforcement required.').includes('Patient understood.'));}
+});
+test('selections survive reopening, stay per template, invalidate changed content and clear on logout/account change',()=>{
+ const s=storage(),a=templates[0],b=templates[1],points=logic.counsellingPoints(a).points.slice(0,2);
+ logic.syncSelectionAccount(s,'');logic.writeSelections(s,a,points);assert.deepEqual(logic.readSelections(s,a),points);assert.deepEqual(logic.readSelections(s,b),[]);assert.deepEqual(logic.readSelections(s,{...a,text:a.text+' changed'}),[]);
+ logic.syncSelectionAccount(s,'');assert.deepEqual(logic.readSelections(s,a),points);logic.syncSelectionAccount(s,'account-a');assert.deepEqual(logic.readSelections(s,a),[]);logic.writeSelections(s,a,points);logic.syncSelectionAccount(s,'account-b');assert.deepEqual(logic.readSelections(s,a),[]);logic.writeSelections(s,a,points);logic.clearSelections(s);assert.deepEqual(logic.readSelections(s,a),[]);assert.deepEqual(logic.readSelections(storage(),a),[]);
+});
+function harness(template,s=storage()){
+ const slots=[];let index=0;const React={useState(init){const i=index++;if(!(i in slots))slots[i]=typeof init==='function'?init():init;return[slots[i],v=>slots[i]=typeof v==='function'?v(slots[i]):v]},createElement(type,props,...children){return{type,props:props||{},children:children.flat()}}};
+ const exports={},copies=[];const code=ts.transpileModule(fs.readFileSync('components/counselling-session.tsx','utf8'),{compilerOptions:{jsx:ts.JsxEmit.React,module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
+ vm.runInNewContext(code,{exports,React,require:n=>n==='react'?React:logic,sessionStorage:s});
+ function render(){index=0;return exports.default({template,onCopy:t=>copies.push(t),onPersonalise(){}})}
+ const nodes=(node)=>!node||typeof node!=='object'?[]:[node,...(node.children||[]).flatMap(nodes)];
+ const find=(predicate)=>nodes(render()).find(predicate);
+ return{copies,storage:s,find,button:name=>find(n=>n.type==='button'&&n.children.includes(name)),field:name=>find(n=>n.props['aria-label']===name),checks:()=>nodes(render()).filter(n=>n.type==='input'&&n.props.type==='checkbox')};
+}
+test('actual editor gates copying, excludes unchecked content, resets patient data on reopening and enforces PHIS limit',()=>{
+ const t=templates.find(t=>t.title==='Accuhaler'),h=harness(t);
+ assert(h.button('Copy reviewed note').props.disabled);h.checks()[0].props.onChange();assert(h.button('Copy reviewed note').props.disabled);
+ h.field('Counselling outcome').props.onChange({target:{value:logic.demonstrationOutcome}});h.field('Individualised details').props.onChange({target:{value:'Loading technique corrected.'}});assert.equal(h.button('Copy reviewed note').props.disabled,false);h.button('Copy reviewed note').props.onClick();assert.equal(h.copies.length,1);assert(h.copies[0].includes(logic.demonstrationOutcome));assert(h.copies[0].includes('Loading technique corrected.'));assert(!h.copies[0].includes(logic.counsellingPoints(t).points[1]));
+ const reopened=harness(t,h.storage);assert(reopened.checks()[0].props.checked);assert.equal(reopened.field('Counselling outcome').props.value,'');assert.equal(reopened.field('Individualised details').props.value,'');assert(reopened.button('Copy reviewed note').props.disabled);assert(!reopened.field('Editable PHIS counselling note').props.value.includes('Loading technique corrected.'));
+ reopened.field('Counselling outcome').props.onChange({target:{value:'Other'}});assert(reopened.button('Copy reviewed note').props.disabled);reopened.field('Other counselling outcome').props.onChange({target:{value:'Review needed.'}});reopened.field('Editable PHIS counselling note').props.onChange({target:{value:'x'.repeat(2001)}});assert(reopened.button('Copy reviewed note').props.disabled);reopened.button('Copy reviewed note').props.onClick();assert.equal(reopened.copies.length,0);
+ reopened.button('Reset selections').props.onClick();assert(reopened.checks().every(n=>!n.props.checked));assert.deepEqual(logic.readSelections(h.storage,t),[]);
+});

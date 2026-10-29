@@ -74,3 +74,15 @@ body{font-size:16px}.sidebar{width:260px;padding:26px 17px 18px}main{margin-left
 
 /* Account recovery and public policy links */
 .forgot-password{text-align:right;margin:-5px 0 16px}.forgot-password .text-button{font-size:13px}.login-legal{font-size:12px;line-height:1.6;color:var(--muted);margin:18px 0 8px}.login-legal a,.footer-legal a,.legal-links a{color:inherit;text-decoration:underline;text-underline-offset:3px}.login-recovery-help{font-size:13px;line-height:1.6}.footer-legal{display:flex;gap:18px;font-size:12px}.recovery-backdrop{z-index:1200}@media(max-width:620px){footer{flex-wrap:wrap;gap:14px}.footer-legal{order:3;width:100%}}
+
+/* Deliberate counselling and note review */
+.session-progress{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:18px 0;color:var(--muted);font-size:13px}
+.counselling-point{align-items:flex-start;padding:16px 12px;border:1px solid var(--line);border-radius:12px;margin:10px 0;line-height:1.65;cursor:pointer}
+.counselling-point input{flex-shrink:0;margin-top:6px;width:19px;height:19px;accent-color:#a990e6}
+.safety-point{display:block;color:#d5a24c;font-size:11px;font-weight:700;margin-bottom:4px}
+.session-field{display:flex;flex-direction:column;gap:9px;margin:22px 0;font-size:14px;font-weight:600}
+.session-field select,.session-field input,.session-field textarea{width:100%;min-width:0;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:inherit;font:inherit}
+.counselling-session .full{margin-top:14px}.counselling-session .note{min-height:260px}.counselling-session button:disabled{opacity:.45;cursor:not-allowed}
+@media(max-width:600px){.session-progress{align-items:flex-start}.counselling-point{padding:12px 8px}.copy-button{font-size:11px}}
+
+.template-quality{border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}.template-quality summary{cursor:pointer;font-size:13px;font-weight:600}.template-quality p{font-size:13px;line-height:1.6}.template-quality>.text-button{margin-top:12px}.template-report{padding-top:6px}

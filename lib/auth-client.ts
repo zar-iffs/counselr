@@ -9,7 +9,7 @@ export function getAuth(){return authPromise??=globalThis.fetch('/api/config').t
  const callback=new URLSearchParams(location.hash.slice(1));if(callback.has('error')||new URLSearchParams(location.search).has('error')){recoveryError='Invalid or expired authentication link';history.replaceState(null,'',location.pathname);recoveryEvent()}
  const hasCode=new URLSearchParams(location.search).has('code');
  const auth=createClient(c.url,c.key,{auth:{flowType:'pkce',persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
- auth.auth.onAuthStateChange(event=>{if(event==='PASSWORD_RECOVERY'){recovery=true;recoveryError='';try{sessionStorage.setItem('counselr-recovery','1')}catch{}recoveryEvent()}if(event==='SIGNED_OUT')finishRecovery();setTimeout(()=>window.dispatchEvent(new Event('counselr-auth')),0)});
+ auth.auth.onAuthStateChange((event,session)=>{if(event==='PASSWORD_RECOVERY'){recovery=true;recoveryError='';try{sessionStorage.setItem('counselr-recovery','1')}catch{}recoveryEvent()}if(event==='SIGNED_OUT')finishRecovery();setTimeout(()=>window.dispatchEvent(Object.assign(new Event('counselr-auth'),{authEvent:event,accountId:session?.user?.email||''})),0)});
  // Observe PKCE failures so an expired link or a different browser never silently opens the library.
  if(hasCode)auth.auth.initialize().then(({error})=>{if(error){recoveryError='Authentication link could not be verified';recoveryEvent()}}).catch(()=>{recoveryError='Authentication link could not be verified';recoveryEvent()});
  return auth}).catch(e=>{authPromise=undefined;throw e})}

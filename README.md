@@ -67,3 +67,11 @@ Before making public email/password signup available widely, configure custom SM
 ## Tuberculosis library
 
 Tuberculosis, Anti-infectives and Antiretrovirals are separate topics. Retired `TB & infections` records are normalised at read time without altering private note text. The Tuberculosis set includes initiation, isoniazid, rifampicin (retaining `kkm-98`), ethambutol, pyrazinamide, EHRZ and HR combinations, pyridoxine and streptomycin when specifically prescribed. Clinical references are KKM CPG fourth edition (2021), the pharmacist handbook (2017) for counselling/adherence and linked NPRA product information. Older handbook regimens are not adopted. Each note includes a source and PDF/printed-page mapping.
+
+
+## Counselling workflow
+Open a template, select the actual counselling points covered, choose the assessed outcome, then review and copy the generated note. No select-all or direct card copy. Points map to exact bullet text; legacy personal notes use one point per nonempty line (or a single point for a prose paragraph). Methadone codes remain in the note introduction.
+
+Only reusable point selections are kept in tab sessionStorage, scoped to the account. Logout/account changes clear them. Outcomes, individualised details and final preview edits live only in the mounted editor and reset when the template is reopened. Source-tab navigation preserves the current editor. Personalised favourites start from the reusable template, excluding the session outcome/details. Token refresh does not close the editor.
+
+Template reports open a user-reviewed mailto draft; no email is sent automatically. Source review metadata may be maintained as `sourceReview: { reviewedAt, status }` in shared templates; `status: "needs-review"` displays an update warning. An absent date is displayed as Not recorded. Guideline updates require curator review; there is no automatic guideline monitoring or claim of clinical approval.
