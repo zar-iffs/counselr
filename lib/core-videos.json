@@ -1,7 +1,7 @@
 [
   {
     "id": "starting-inhaler-playlist",
-    "title": "BPF KKM · Inhaler counselling playlist",
+    "title": "BPF KKM \u00b7 Inhaler counselling playlist",
     "url": "https://www.youtube.com/playlist?list=PLy7a0s6nid_W_Adqb_L_bDVJEulB7FGDr",
     "playlistId": "PLy7a0s6nid_W_Adqb_L_bDVJEulB7FGDr",
     "videoId": "",
@@ -9,6 +9,11 @@
     "type": "playlist",
     "visibility": "shared",
     "author": "BPF KKM",
-    "description": "KKM-derived · BPF KKM YouTube demonstrations. Open the full playlist to choose a device. Individual video titles are not indexed."
+    "description": "KKM-derived \u00b7 BPF KKM YouTube demonstrations. Open the full playlist to choose a device. Individual video titles are not indexed.",
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "official-source",
+      "reason": "Published by BPF KKM."
+    }
   }
 ]
