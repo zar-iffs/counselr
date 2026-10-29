@@ -86,3 +86,6 @@ body{font-size:16px}.sidebar{width:260px;padding:26px 17px 18px}main{margin-left
 @media(max-width:600px){.session-progress{align-items:flex-start}.counselling-point{padding:12px 8px}.copy-button{font-size:11px}}
 
 .template-quality{border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}.template-quality summary{cursor:pointer;font-size:13px;font-weight:600}.template-quality p{font-size:13px;line-height:1.6}.template-quality>.text-button{margin-top:12px}.template-report{padding-top:6px}
+
+.card-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}.card-top .card-title{min-width:0}.template-quality{border:0;border-top:1px solid var(--line);border-radius:0;padding:16px 0 0;margin:24px 0 0}.template-quality>.text-button{margin-top:0;font-size:12px}
+@media(max-width:600px){.card-actions{gap:4px}.card-actions .copy-button{white-space:normal;text-align:center}}
