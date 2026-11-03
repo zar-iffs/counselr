@@ -92,3 +92,19 @@ body{font-size:16px}.sidebar{width:260px;padding:26px 17px 18px}main{margin-left
 
 .tip-controls{gap:8px}.tip-controls>button:disabled{opacity:.35;cursor:not-allowed}.template-card .card-bottom{margin-top:14px}
 
+
+/* Keep narrow screens inside their viewport, including long medicine names. */
+main,.content,.workarea,.library,.template-list,.editor{min-width:0}
+.tips-mobile-toggle{display:none}.tips-content[hidden]{display:none}
+@media(max-width:650px){
+ main{width:100%;max-width:100%;min-width:0}.content{padding:20px 16px}.workarea{width:100%;grid-template-columns:minmax(0,1fr);gap:16px}
+ .topbar{width:100%;min-width:0}.top-actions{gap:6px}.heading{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:14px}
+ .heading>div{min-width:0;max-width:100%}.heading h1{font-size:25px;line-height:1.25}.workspace-tagline{font-size:14px;line-height:1.5}.heading .primary{min-height:44px;font-size:14px;padding:10px 14px}
+ .workspace-summary{margin-bottom:14px;padding:8px 0}.searchbox{min-width:0;padding:11px}.searchbox input{min-width:0;width:100%}.filters{margin-top:12px}.filters select{width:0;max-width:calc(50% - 5px);min-height:44px}.quick-topics{max-width:100%;flex-wrap:wrap}
+ .template-card{min-width:0;width:100%;padding:16px 14px 13px}.card-top{display:flex;flex-wrap:wrap;gap:10px;min-width:0}.card-top .card-title{width:100%;flex:1 1 100%;font-size:18px;overflow-wrap:anywhere;text-align:left}.card-actions{width:100%;justify-content:flex-end;gap:8px}.card-actions .icon{width:44px;height:44px}.card-actions .copy-button{font-size:13px;min-height:44px;padding:10px 12px;white-space:normal}
+ .card-bottom{min-width:0;align-items:flex-start;gap:8px}.card-bottom .byline{flex:1 1 140px;min-width:0;font-size:11px;overflow-wrap:anywhere;line-height:1.5}.card-bottom .badge{max-width:100%;white-space:normal;overflow-wrap:anywhere}.row-title h2{overflow-wrap:anywhere}.editor .meta{flex-wrap:wrap}.session-field select{max-width:100%}
+ .right-panel{grid-row:1;min-width:0;width:100%;padding:0 14px;position:static}.tips-mobile-toggle{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;text-align:left;color:var(--gold);font-weight:650;font-size:15px;padding:10px 0}.tips-chevron{margin-left:auto;transition:transform .15s}.tips-chevron.expanded{transform:rotate(180deg)}.tips-content>.tips-head{display:none}.tips-content{padding-bottom:14px}.tip-controls{margin-top:4px}.tip a{overflow-wrap:anywhere}.tip-library-link{width:100%}
+ .knowledge-base,.knowledge-grid,.knowledge-card,.video-library,.video-toolbar{min-width:0;max-width:100%}.source-link{overflow-wrap:anywhere}footer{flex-wrap:wrap}
+}
+
+.editor{scroll-margin-top:80px}
