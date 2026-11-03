@@ -91,3 +91,5 @@ body{font-size:16px}.sidebar{width:260px;padding:26px 17px 18px}main{margin-left
 @media(max-width:600px){.card-actions{gap:4px}.card-actions .copy-button{white-space:normal;text-align:center}}
 
 .tip-controls{gap:8px}.tip-controls>button:disabled{opacity:.35;cursor:not-allowed}.template-card .card-bottom{margin-top:14px}
+
+.favourites-export{margin-bottom:18px}
