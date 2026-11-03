@@ -9,7 +9,7 @@ const faq=[
  ['Who can see my personal material?','Your personal counselling templates and favourites belong to your signed-in account. The sidebar shows the email you are using.'],
  ['What do the topic shortcuts show?','All topics comes first. Other shortcuts follow the topics of templates you most recently copied in this browser. The topic dropdown always contains the full list.'],
  ['What should I check before copying?','Review the note against the counselling delivered and the source. Edit when needed, then copy into PHIS. Select the points covered, choose the assessed outcome and review the generated note before copying. Selections last for the session; logout clears them. Outcome and individualised details reset when you reopen a template.'],
- ['How do I reuse an exported library?','References → Export full library downloads a complete JSON backup. Favourites → Export favourites downloads only your favourite templates and their linked references. Sign in, open References → Restore JSON backup, review the entries and save. Restored personal material belongs to the account you are using.']
+ ['How do I reuse an exported library?','References → Export full library downloads a complete JSON backup. Sign in, open References → Restore JSON backup, review the entries and save. Restored personal material belongs to the account you are using.']
 ];
 export default function WorkspaceHelp(){
  const [section,setSection]=useState('');const panel=useRef<HTMLDivElement>(null);const trigger=useRef<HTMLButtonElement|null>(null);
