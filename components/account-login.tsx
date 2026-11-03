@@ -6,7 +6,7 @@ export default function AccountLogin({close}:{close:()=>void}){
  function change(next:typeof mode){setMode(next);setMessage('');setError(false);setSent(false);setPassword('')}
  async function submit(google=false){setBusy(true);setMessage('');setError(false);try{
   const c=await getAuth();if(!c)throw Error('Account setup is unavailable. Please try again later.');
-  if(google){const{error}=await c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+'/'}});if(error)throw error;return}
+  if(google){const{error}=await c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+'/',queryParams:{prompt:'select_account'}}});if(error)throw error;return}
   if(mode==='Reset password'){
    const{error}=await c.auth.resetPasswordForEmail(email.trim(),{redirectTo:location.origin+'/'});if(error)throw error;
    setSent(true);setMessage('If an eligible account exists, a reset link will arrive by email. Check your spam folder too. Open it in this browser to choose a new password.');
