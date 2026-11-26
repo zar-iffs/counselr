@@ -191,3 +191,8 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 .session-actions .note-meter{display:block}
 .counselling-session .session-actions .copy-note{width:100%;min-width:0;flex:none}
 .save-personalised{align-self:flex-end;justify-self:end;display:block;margin:10px 0 0 auto;font-size:13px}
+/* Review side: a faint lavender panel so the checklist (left) and the note workflow (right) read as two sections. */
+.session-review{background:color-mix(in srgb,var(--lav) 40%,var(--surface));border:1px solid color-mix(in srgb,var(--lav) 65%,var(--line));border-radius:12px;padding:16px 16px 18px;margin-top:18px}
+.session-review .note,.session-review textarea,.session-review input{background:var(--field)}
+.session-review>.session-outcome{margin-top:0}
+@container (min-width:880px){.session-review{margin-top:0}}
