@@ -84,9 +84,9 @@
   },
   {
     "id": "kkm-3",
-    "title": "Acetylsalicyclic Acid (Aspirin)",
+    "title": "Acetylsalicylic Acid (Aspirin)",
     "category": "Other medicines",
-    "text": "Counselled on Acetylsalicyclic Acid (Aspirin):\n\n• Purpose and formulation: Explain the prescribed antiplatelet indication and identify the exact tablet type; do not substitute formulation-specific instructions.\n• Administration: Taking aspirin after food may reduce stomach discomfort. Disperse a dispersible tablet in water immediately before use, or use as directed for that product.\n• Common effects: Indigestion, heartburn, stomach pain, nausea or vomiting may occur; report persistent or troublesome symptoms.\n• Bleeding warning: Seek prompt medical assessment for unexplained bruising, prolonged bleeding, black stools or vomiting blood.\n• Allergy warning: Wheeze, chest tightness, hives or facial swelling require urgent assessment, especially with previous aspirin/NSAID sensitivity or asthma.\n• Interactions and procedures: Explained the need to disclose aspirin before medical or dental procedures. Check other anticoagulants, antiplatelets and NSAIDs; do not stop prescribed aspirin independently.\n• Missed dose and storage: Skip if nearly time for the next dose; never double. Keep below 30°C in the original moisture-protective packaging, away from children.\n\nPatient understood.",
+    "text": "Counselled on Acetylsalicylic Acid (Aspirin):\n\n• Purpose and formulation: Explain the prescribed antiplatelet indication and identify the exact tablet type; do not substitute formulation-specific instructions.\n• Administration: Taking aspirin after food may reduce stomach discomfort. Disperse a dispersible tablet in water immediately before use, or use as directed for that product.\n• Common effects: Indigestion, heartburn, stomach pain, nausea or vomiting may occur; report persistent or troublesome symptoms.\n• Bleeding warning: Seek prompt medical assessment for unexplained bruising, prolonged bleeding, black stools or vomiting blood.\n• Allergy warning: Wheeze, chest tightness, hives or facial swelling require urgent assessment, especially with previous aspirin/NSAID sensitivity or asthma.\n• Interactions and procedures: Explained the need to disclose aspirin before medical or dental procedures. Check other anticoagulants, antiplatelets and NSAIDs; do not stop prescribed aspirin independently.\n• Missed dose and storage: Skip if nearly time for the next dose; never double. Keep below 30°C in the original moisture-protective packaging, away from children.\n\nPatient understood.",
     "checklist": [
       "**Purpose and formulation:** Explain the prescribed antiplatelet indication and identify the exact tablet type; do not substitute formulation-specific instructions.",
       "**Administration:** Taking aspirin after food may reduce stomach discomfort. Disperse a dispersible tablet in water immediately before use, or use as directed for that product.",
@@ -107,7 +107,7 @@
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=13",
     "checklistPage": 13,
-    "briefText": "Counselled on Acetylsalicyclic Acid (Aspirin): indication and prescribed dose, frequency and duration, correct administration and adherence, missed-dose action, relevant adverse effects and their management, storage and safe handling. Patient understood.",
+    "briefText": "Counselled on Acetylsalicylic Acid (Aspirin): indication and prescribed dose, frequency and duration, correct administration and adherence, missed-dose action, relevant adverse effects and their management, storage and safe handling. Patient understood.",
     "visibility": "shared"
   },
   {
