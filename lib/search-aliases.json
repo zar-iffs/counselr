@@ -1,0 +1,829 @@
+{
+  "_note": "DRAFT for pharmacist review. Each group lists words pharmacists type (brands, generics, abbreviations, Malay terms) and the shared template ids they should find. Search hints only: nothing here is shown in a PHIS note.",
+  "groups": [
+    {
+      "terms": [
+        "ventolin",
+        "salbutamol",
+        "puffer",
+        "mdi",
+        "metered dose",
+        "ubat sedut"
+      ],
+      "ids": [
+        "kkm-139"
+      ]
+    },
+    {
+      "terms": [
+        "seretide",
+        "salmeterol fluticasone"
+      ],
+      "ids": [
+        "kkm-139",
+        "kkm-124"
+      ]
+    },
+    {
+      "terms": [
+        "symbicort",
+        "budesonide formoterol",
+        "pulmicort",
+        "bricanyl"
+      ],
+      "ids": [
+        "kkm-144"
+      ]
+    },
+    {
+      "terms": [
+        "relvar",
+        "trelegy",
+        "anoro",
+        "incruse"
+      ],
+      "ids": [
+        "kkm-129"
+      ]
+    },
+    {
+      "terms": [
+        "spiriva respimat",
+        "spiolto",
+        "tiotropium"
+      ],
+      "ids": [
+        "kkm-141"
+      ]
+    },
+    {
+      "terms": [
+        "onbrez",
+        "ultibro",
+        "seebri",
+        "indacaterol"
+      ],
+      "ids": [
+        "kkm-125"
+      ]
+    },
+    {
+      "terms": [
+        "spacer",
+        "aerochamber",
+        "vhc",
+        "holding chamber"
+      ],
+      "ids": [
+        "kkm-146",
+        "kkm-147",
+        "kkm-148",
+        "kkm-139"
+      ]
+    },
+    {
+      "terms": [
+        "pcm",
+        "panadol",
+        "acetaminophen"
+      ],
+      "ids": [
+        "kkm-92"
+      ]
+    },
+    {
+      "terms": [
+        "ibuprofen",
+        "diclofenac",
+        "voltaren",
+        "naproxen",
+        "mefenamic",
+        "ponstan",
+        "celecoxib",
+        "celebrex",
+        "etoricoxib",
+        "arcoxia",
+        "nsaid"
+      ],
+      "ids": [
+        "kkm-85"
+      ]
+    },
+    {
+      "terms": [
+        "tramadol",
+        "codeine",
+        "dihydrocodeine"
+      ],
+      "ids": [
+        "kkm-91"
+      ]
+    },
+    {
+      "terms": [
+        "morphine syrup",
+        "oxynorm",
+        "oxycodone"
+      ],
+      "ids": [
+        "kkm-89"
+      ]
+    },
+    {
+      "terms": [
+        "mst",
+        "oxycontin"
+      ],
+      "ids": [
+        "kkm-90"
+      ]
+    },
+    {
+      "terms": [
+        "durogesic"
+      ],
+      "ids": [
+        "kkm-47"
+      ]
+    },
+    {
+      "terms": [
+        "norspan"
+      ],
+      "ids": [
+        "kkm-22"
+      ]
+    },
+    {
+      "terms": [
+        "versatis",
+        "lidocaine plaster"
+      ],
+      "ids": [
+        "kkm-71"
+      ]
+    },
+    {
+      "terms": [
+        "cardiprin",
+        "asa"
+      ],
+      "ids": [
+        "kkm-3"
+      ]
+    },
+    {
+      "terms": [
+        "plavix"
+      ],
+      "ids": [
+        "kkm-extra-3"
+      ]
+    },
+    {
+      "terms": [
+        "brilinta"
+      ],
+      "ids": [
+        "kkm-115"
+      ]
+    },
+    {
+      "terms": [
+        "clexane",
+        "lmwh",
+        "low molecular weight heparin"
+      ],
+      "ids": [
+        "kkm-41"
+      ]
+    },
+    {
+      "terms": [
+        "xarelto"
+      ],
+      "ids": [
+        "kkm-100"
+      ]
+    },
+    {
+      "terms": [
+        "eliquis"
+      ],
+      "ids": [
+        "kkm-14"
+      ]
+    },
+    {
+      "terms": [
+        "pradaxa"
+      ],
+      "ids": [
+        "kkm-28"
+      ]
+    },
+    {
+      "terms": [
+        "lixiana"
+      ],
+      "ids": [
+        "kkm-39"
+      ]
+    },
+    {
+      "terms": [
+        "doac",
+        "noac",
+        "anticoagulant"
+      ],
+      "ids": [
+        "kkm-100",
+        "kkm-14",
+        "kkm-28",
+        "kkm-39",
+        "kkm-122"
+      ]
+    },
+    {
+      "terms": [
+        "atorvastatin",
+        "simvastatin",
+        "rosuvastatin",
+        "lovastatin",
+        "lipitor",
+        "crestor"
+      ],
+      "ids": [
+        "kkm-108"
+      ]
+    },
+    {
+      "terms": [
+        "acei",
+        "arb",
+        "perindopril",
+        "enalapril",
+        "captopril",
+        "lisinopril",
+        "losartan",
+        "valsartan",
+        "telmisartan",
+        "irbesartan",
+        "candesartan"
+      ],
+      "ids": [
+        "kkm-96"
+      ]
+    },
+    {
+      "terms": [
+        "bisoprolol",
+        "metoprolol",
+        "atenolol",
+        "propranolol",
+        "carvedilol"
+      ],
+      "ids": [
+        "kkm-19"
+      ]
+    },
+    {
+      "terms": [
+        "furosemide",
+        "frusemide",
+        "lasix",
+        "bumetanide"
+      ],
+      "ids": [
+        "kkm-extra-5"
+      ]
+    },
+    {
+      "terms": [
+        "angised",
+        "nitroglycerin"
+      ],
+      "ids": [
+        "kkm-57",
+        "kkm-58"
+      ]
+    },
+    {
+      "terms": [
+        "ismo",
+        "isordil",
+        "imdur"
+      ],
+      "ids": [
+        "kkm-64"
+      ]
+    },
+    {
+      "terms": [
+        "lanoxin"
+      ],
+      "ids": [
+        "kkm-34"
+      ]
+    },
+    {
+      "terms": [
+        "cordarone"
+      ],
+      "ids": [
+        "kkm-6"
+      ]
+    },
+    {
+      "terms": [
+        "ozempic",
+        "victoza",
+        "trulicity",
+        "rybelsus",
+        "liraglutide",
+        "semaglutide",
+        "dulaglutide",
+        "soliqua"
+      ],
+      "ids": [
+        "kkm-56"
+      ]
+    },
+    {
+      "terms": [
+        "dapagliflozin",
+        "empagliflozin",
+        "canagliflozin",
+        "forxiga",
+        "jardiance"
+      ],
+      "ids": [
+        "kkm-105"
+      ]
+    },
+    {
+      "terms": [
+        "insulatard",
+        "actrapid",
+        "mixtard",
+        "lantus",
+        "glargine",
+        "novorapid",
+        "aspart",
+        "humulin",
+        "levemir",
+        "detemir",
+        "degludec",
+        "tresiba",
+        "insulin pen"
+      ],
+      "ids": [
+        "kkm-62"
+      ]
+    },
+    {
+      "terms": [
+        "fluoxetine",
+        "sertraline",
+        "escitalopram",
+        "citalopram",
+        "paroxetine",
+        "fluvoxamine",
+        "vortioxetine",
+        "ssri"
+      ],
+      "ids": [
+        "kkm-103"
+      ]
+    },
+    {
+      "terms": [
+        "venlafaxine",
+        "duloxetine",
+        "desvenlafaxine"
+      ],
+      "ids": [
+        "kkm-102"
+      ]
+    },
+    {
+      "terms": [
+        "risperidone",
+        "olanzapine",
+        "quetiapine",
+        "aripiprazole"
+      ],
+      "ids": [
+        "kkm-13"
+      ]
+    },
+    {
+      "terms": [
+        "haloperidol",
+        "chlorpromazine"
+      ],
+      "ids": [
+        "kkm-11"
+      ]
+    },
+    {
+      "terms": [
+        "depot",
+        "fluphenazine decanoate",
+        "flupentixol",
+        "paliperidone palmitate"
+      ],
+      "ids": [
+        "kkm-12"
+      ]
+    },
+    {
+      "terms": [
+        "diazepam",
+        "lorazepam",
+        "alprazolam",
+        "clonazepam",
+        "midazolam"
+      ],
+      "ids": [
+        "kkm-17"
+      ]
+    },
+    {
+      "terms": [
+        "donepezil",
+        "rivastigmine",
+        "galantamine",
+        "memantine",
+        "aricept"
+      ],
+      "ids": [
+        "kkm-10"
+      ]
+    },
+    {
+      "terms": [
+        "epilim",
+        "valproic acid"
+      ],
+      "ids": [
+        "kkm-106"
+      ]
+    },
+    {
+      "terms": [
+        "tegretol"
+      ],
+      "ids": [
+        "kkm-24"
+      ]
+    },
+    {
+      "terms": [
+        "lamictal"
+      ],
+      "ids": [
+        "kkm-68"
+      ]
+    },
+    {
+      "terms": [
+        "ritalin",
+        "concerta"
+      ],
+      "ids": [
+        "kkm-extra-6"
+      ]
+    },
+    {
+      "terms": [
+        "artane"
+      ],
+      "ids": [
+        "kkm-118"
+      ]
+    },
+    {
+      "terms": [
+        "ferrous fumarate",
+        "ferrous sulphate",
+        "iron tablet",
+        "ubat besi"
+      ],
+      "ids": [
+        "kkm-63"
+      ]
+    },
+    {
+      "terms": [
+        "phosphate binder"
+      ],
+      "ids": [
+        "kkm-23",
+        "kkm-104",
+        "kkm-69"
+      ]
+    },
+    {
+      "terms": [
+        "alendronate",
+        "fosamax",
+        "risedronate",
+        "ibandronate"
+      ],
+      "ids": [
+        "kkm-21"
+      ]
+    },
+    {
+      "terms": [
+        "calcitriol",
+        "alfacalcidol",
+        "rocaltrol",
+        "one-alpha"
+      ],
+      "ids": [
+        "kkm-121"
+      ]
+    },
+    {
+      "terms": [
+        "epo",
+        "eprex",
+        "recormon"
+      ],
+      "ids": [
+        "kkm-43",
+        "kkm-30",
+        "kkm-76"
+      ]
+    },
+    {
+      "terms": [
+        "aranesp"
+      ],
+      "ids": [
+        "kkm-30"
+      ]
+    },
+    {
+      "terms": [
+        "mircera"
+      ],
+      "ids": [
+        "kkm-76"
+      ]
+    },
+    {
+      "terms": [
+        "prograf",
+        "advagraf"
+      ],
+      "ids": [
+        "kkm-110"
+      ]
+    },
+    {
+      "terms": [
+        "cellcept",
+        "myfortic"
+      ],
+      "ids": [
+        "kkm-81"
+      ]
+    },
+    {
+      "terms": [
+        "mtx"
+      ],
+      "ids": [
+        "kkm-75"
+      ]
+    },
+    {
+      "terms": [
+        "truvada",
+        "prep"
+      ],
+      "ids": [
+        "kkm-114"
+      ]
+    },
+    {
+      "terms": [
+        "tld"
+      ],
+      "ids": [
+        "kkm-38"
+      ]
+    },
+    {
+      "terms": [
+        "sofosbuvir",
+        "daclatasvir",
+        "ravidasvir",
+        "hepatitis c",
+        "hep c"
+      ],
+      "ids": [
+        "kkm-36"
+      ]
+    },
+    {
+      "terms": [
+        "baraclude",
+        "hepatitis b",
+        "hep b"
+      ],
+      "ids": [
+        "kkm-42",
+        "kkm-112",
+        "kkm-113"
+      ]
+    },
+    {
+      "terms": [
+        "tb",
+        "batuk kering",
+        "anti tb"
+      ],
+      "ids": [
+        "kkm-tb-initiation",
+        "kkm-tb-isoniazid",
+        "kkm-98",
+        "kkm-tb-ethambutol",
+        "kkm-tb-pyrazinamide",
+        "kkm-tb-fdc-ehrz",
+        "kkm-tb-fdc-hr",
+        "kkm-tb-pyridoxine",
+        "kkm-tb-streptomycin"
+      ]
+    },
+    {
+      "terms": [
+        "akurit"
+      ],
+      "ids": [
+        "kkm-tb-fdc-ehrz",
+        "kkm-tb-fdc-hr"
+      ]
+    },
+    {
+      "terms": [
+        "rhze",
+        "4fdc"
+      ],
+      "ids": [
+        "kkm-tb-fdc-ehrz"
+      ]
+    },
+    {
+      "terms": [
+        "mmt"
+      ],
+      "ids": [
+        "kkm-74"
+      ]
+    },
+    {
+      "terms": [
+        "nrt",
+        "berhenti merokok",
+        "quit smoking"
+      ],
+      "ids": [
+        "kkm-smoking-gum",
+        "kkm-smoking-patch-16h",
+        "kkm-smoking-patch-24h",
+        "kkm-smoking-mouth-spray",
+        "kkm-smoking-varenicline",
+        "kkm-smoking-cytisine",
+        "kkm-smoking-bupropion",
+        "kkm-smoking-nortriptyline"
+      ]
+    },
+    {
+      "terms": [
+        "champix"
+      ],
+      "ids": [
+        "kkm-smoking-varenicline"
+      ]
+    },
+    {
+      "terms": [
+        "betamethasone",
+        "hydrocortisone cream",
+        "mometasone",
+        "steroid cream"
+      ],
+      "ids": [
+        "kkm-26"
+      ]
+    },
+    {
+      "terms": [
+        "canesten"
+      ],
+      "ids": [
+        "kkm-extra-4"
+      ]
+    },
+    {
+      "terms": [
+        "daktarin"
+      ],
+      "ids": [
+        "kkm-extra-7"
+      ]
+    },
+    {
+      "terms": [
+        "moisturiser",
+        "moisturizer",
+        "aqueous cream"
+      ],
+      "ids": [
+        "kkm-131"
+      ]
+    },
+    {
+      "terms": [
+        "ubat titis mata"
+      ],
+      "ids": [
+        "kkm-132"
+      ]
+    },
+    {
+      "terms": [
+        "ubat titis telinga"
+      ],
+      "ids": [
+        "kkm-128"
+      ]
+    },
+    {
+      "terms": [
+        "pil perancang",
+        "ocp"
+      ],
+      "ids": [
+        "kkm-127",
+        "kkm-140"
+      ]
+    },
+    {
+      "terms": [
+        "minipill"
+      ],
+      "ids": [
+        "kkm-140"
+      ]
+    },
+    {
+      "terms": [
+        "morning after",
+        "postinor",
+        "plan b"
+      ],
+      "ids": [
+        "kkm-130"
+      ]
+    },
+    {
+      "terms": [
+        "hrt"
+      ],
+      "ids": [
+        "kkm-134"
+      ]
+    },
+    {
+      "terms": [
+        "clomiphene",
+        "letrozole"
+      ],
+      "ids": [
+        "kkm-138"
+      ]
+    },
+    {
+      "terms": [
+        "pessary"
+      ],
+      "ids": [
+        "kkm-145"
+      ]
+    },
+    {
+      "terms": [
+        "enema",
+        "suppository"
+      ],
+      "ids": [
+        "kkm-142"
+      ]
+    }
+  ]
+}
