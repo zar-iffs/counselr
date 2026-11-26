@@ -78,3 +78,13 @@ test('after copying, "Start next patient" clears ticks and hands back to search'
  find(n=>n.props.className==='text-button next-patient').props.onClick();
  assert.equal(next,1);assert.deepEqual(logic.readSelections(s,t),[]);assert(nodes(render()).filter(n=>n.props.role==='radio').every(n=>n.props['aria-checked']===false));
 });
+
+test('individualised details join the note as plain sentences, without a field label',()=>{
+ const model={intro:'Counselled on Amlodipine:',points:['Daily use: Take at a consistent time.','Missed dose: Never double.']};
+ const note=logic.buildNote(model,model.points,'Patient verbalised understanding.','does not understand malay\n  family member will help with doses ');
+ assert(!/Individualised details/i.test(note));
+ assert.equal(note,'Counselled on Amlodipine:\n• Daily use: Take at a consistent time.\n• Missed dose: Never double.\nDoes not understand Malay.\nFamily member will help with doses.\nPatient verbalised understanding.'.replace('Malay','malay'));
+ assert.equal(logic.noteDetails('Loading technique corrected.'),'Loading technique corrected.');
+ assert.equal(logic.noteDetails('   \n '),'');
+ assert.equal(logic.buildNote(model,model.points,'Patient verbalised understanding.',''),'Counselled on Amlodipine:\n• Daily use: Take at a consistent time.\n• Missed dose: Never double.\nPatient verbalised understanding.');
+});
