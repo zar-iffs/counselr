@@ -192,7 +192,10 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 .counselling-session .session-actions .copy-note{width:100%;min-width:0;flex:none}
 .save-personalised{align-self:flex-end;justify-self:end;display:block;margin:10px 0 0 auto;font-size:13px}
 /* Review side: a faint lavender panel so the checklist (left) and the note workflow (right) read as two sections. */
-.session-review{background:color-mix(in srgb,var(--lav) 40%,var(--surface));border:1px solid color-mix(in srgb,var(--lav) 65%,var(--line));border-radius:12px;padding:16px 16px 18px;margin-top:18px}
+.session-review{background:var(--review-bg);border:1px solid var(--review-line);box-shadow:var(--review-shadow);border-radius:12px;padding:16px 16px 18px;margin-top:18px}
+:root{--review-bg:color-mix(in srgb,#ffffff 5%,var(--raised));--review-line:color-mix(in srgb,#ffffff 8%,var(--line));--review-shadow:none}
+[data-theme=light]{--review-bg:#ffffff;--review-line:var(--line);--review-shadow:0 6px 22px #35233f12}
+[data-theme=light] .session-points{background:color-mix(in srgb,var(--paper) 75%,#ffffff);border-radius:12px;padding:14px}
 .session-review .note,.session-review textarea,.session-review input{background:var(--field)}
 .session-review>.session-outcome{margin-top:0}
 @container (min-width:880px){.session-review{margin-top:0}}
