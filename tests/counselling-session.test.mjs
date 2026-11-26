@@ -24,22 +24,44 @@ function harness(template,s=storage()){
  function render(){index=0;return exports.default({template,onCopy:t=>copies.push(t),onPersonalise(){}})}
  const nodes=(node)=>!node||typeof node!=='object'?[]:[node,...(node.children||[]).flatMap(nodes)];
  const find=(predicate)=>nodes(render()).find(predicate);
- return{copies,storage:s,find,button:name=>find(n=>n.type==='button'&&n.children.includes(name)),field:name=>find(n=>n.props['aria-label']===name),checks:()=>nodes(render()).filter(n=>n.type==='input'&&n.props.type==='checkbox')};
+ return{copies,storage:s,find,button:name=>find(n=>n.type==='button'&&n.children.includes(name)),field:name=>find(n=>n.props['aria-label']===name),checks:()=>nodes(render()).filter(n=>n.type==='input'&&n.props.type==='checkbox'),outcomes:()=>nodes(render()).filter(n=>n.props.role==='radio'),choose:value=>nodes(render()).find(n=>n.props.role==='radio'&&n.props.key===value).props.onClick()};
 }
 test('actual editor gates copying, excludes unchecked content, resets patient data on reopening and enforces PHIS limit',()=>{
  const t=templates.find(t=>t.title==='Accuhaler'),h=harness(t);
  assert(h.button('Copy reviewed note').props.disabled);h.checks()[0].props.onChange();assert(h.button('Copy reviewed note').props.disabled);
- h.field('Counselling outcome (required)').props.onChange({target:{value:logic.demonstrationOutcome}});h.field('Individualised details').props.onChange({target:{value:'Loading technique corrected.'}});assert.equal(h.button('Copy reviewed note').props.disabled,false);h.button('Copy reviewed note').props.onClick();assert.equal(h.copies.length,1);assert(h.copies[0].includes(logic.demonstrationOutcome));assert(h.copies[0].includes('Loading technique corrected.'));assert(!h.copies[0].includes(logic.counsellingPoints(t).points[1]));
- const reopened=harness(t,h.storage);assert(reopened.checks()[0].props.checked);assert.equal(reopened.field('Counselling outcome (required)').props.value,'');assert.equal(reopened.field('Individualised details').props.value,'');assert(reopened.button('Copy reviewed note').props.disabled);assert(!reopened.field('Editable PHIS counselling note').props.value.includes('Loading technique corrected.'));
- reopened.field('Counselling outcome (required)').props.onChange({target:{value:'Other'}});assert(reopened.button('Copy reviewed note').props.disabled);reopened.field('Other counselling outcome').props.onChange({target:{value:'Review needed.'}});reopened.field('Editable PHIS counselling note').props.onChange({target:{value:'x'.repeat(2001)}});assert(reopened.button('Copy reviewed note').props.disabled);reopened.button('Copy reviewed note').props.onClick();assert.equal(reopened.copies.length,0);
+ h.choose(logic.demonstrationOutcome);h.field('Individualised details').props.onChange({target:{value:'Loading technique corrected.'}});assert.equal(h.button('Copy reviewed note').props.disabled,false);h.button('Copy reviewed note').props.onClick();assert.equal(h.copies.length,1);assert(h.copies[0].includes(logic.demonstrationOutcome));assert(h.copies[0].includes('Loading technique corrected.'));assert(!h.copies[0].includes(logic.counsellingPoints(t).points[1]));
+ const reopened=harness(t,h.storage);assert(reopened.checks()[0].props.checked);assert(reopened.outcomes().every(n=>n.props['aria-checked']===false));assert.equal(reopened.field('Individualised details').props.value,'');assert(reopened.button('Copy reviewed note').props.disabled);assert(!reopened.field('Editable PHIS counselling note').props.value.includes('Loading technique corrected.'));
+ reopened.choose('Other');assert(reopened.button('Copy reviewed note').props.disabled);reopened.field('Other counselling outcome').props.onChange({target:{value:'Review needed.'}});reopened.field('Editable PHIS counselling note').props.onChange({target:{value:'x'.repeat(2001)}});assert(reopened.button('Copy reviewed note').props.disabled);reopened.button('Copy reviewed note').props.onClick();assert.equal(reopened.copies.length,0);
  reopened.button('Reset selections').props.onClick();assert(reopened.checks().every(n=>!n.props.checked));assert.deepEqual(logic.readSelections(h.storage,t),[]);
 });
 test('notes above the 1,800-character recommendation warn but stay copyable up to the 2,000-character maximum',()=>{
  assert.equal(logic.noteLengthStatus(1800),'ok');assert.equal(logic.noteLengthStatus(1801),'long');assert.equal(logic.noteLengthStatus(2000),'long');assert.equal(logic.noteLengthStatus(2001),'over');
  const t=templates.find(t=>t.title==='Accuhaler'),h=harness(t);
- h.checks()[0].props.onChange();h.field('Counselling outcome (required)').props.onChange({target:{value:'Patient understood.'}});
+ h.checks()[0].props.onChange();h.choose('Patient understood.');
  h.field('Editable PHIS counselling note').props.onChange({target:{value:'x'.repeat(1900)}});
  const count=h.find(n=>n.props.role==='status');assert.match(count.props.className,/near-limit/);assert.equal(h.button('Copy reviewed note').props.disabled,false);
  h.button('Copy reviewed note').props.onClick();assert.equal(h.copies.length,1);assert.equal(h.copies[0].length,1900);
  h.field('Editable PHIS counselling note').props.onChange({target:{value:'x'.repeat(2001)}});assert.match(h.find(n=>n.props.role==='status').props.className,/over-limit/);assert(h.button('Copy reviewed note').props.disabled);
+});
+test('one-tap outcomes record the full outcome sentence, and device-only outcomes stay on device templates',()=>{
+ const device=templates.find(t=>t.title==='Accuhaler'),plain=templates.find(t=>!logic.isDevice(t));
+ assert(logic.outcomeChoices(device).includes(logic.demonstrationOutcome));assert(!logic.outcomeChoices(plain).includes(logic.demonstrationOutcome));
+ assert.equal(logic.outcomeLabel('Further reinforcement required.'),'Needs reinforcement');
+ const h=harness(plain);h.checks()[0].props.onChange();h.choose('Further reinforcement required.');
+ assert(h.outcomes().find(n=>n.props.key==='Further reinforcement required.').props['aria-checked']);
+ h.button('Copy reviewed note').props.onClick();assert(h.copies[0].endsWith('Further reinforcement required.'));
+});
+test('ticks carried over from earlier in the session are flagged and can be cleared in one tap',()=>{
+ const t=templates.find(t=>t.title==='Accuhaler'),first=harness(t);
+ assert.equal(first.find(n=>n.props.className==='carried-banner'),undefined);
+ first.checks()[0].props.onChange();first.checks()[1].props.onChange();
+ const next=harness(t,first.storage),banner=next.find(n=>n.props.className==='carried-banner');
+ assert(banner);const text=n=>typeof n==='object'&&n?(n.children||[]).map(text).join(''):String(n);assert(text(banner).includes('2 points are still ticked'));
+ next.button('Clear all').props.onClick();assert(next.checks().every(n=>!n.props.checked));assert.deepEqual(logic.readSelections(first.storage,t),[]);assert.equal(next.find(n=>n.props.className==='carried-banner'),undefined);
+ next.checks()[0].props.onChange();const kept=harness(t,first.storage);kept.button('Keep').props.onClick();assert.equal(kept.find(n=>n.props.className==='carried-banner'),undefined);assert(kept.checks()[0].props.checked);
+});
+test('point labels split only on a short leading label and keep the exact point text',()=>{
+ assert.deepEqual(logic.pointLabel('Injection sites: Rotate abdomen.'),{label:'Injection sites',rest:'Rotate abdomen.'});
+ assert.equal(logic.pointLabel('Take with food; avoid alcohol.').label,'');
+ for(const t of templates)for(const p of logic.counsellingPoints(t).points){const l=logic.pointLabel(p);assert.equal(l.label?l.label+': '+l.rest:l.rest,p.replace(/^([^:]{2,40}):\s+/,'$1: '),t.title)}
 });
