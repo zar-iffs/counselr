@@ -125,8 +125,8 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 .outcome-choice:hover{border-color:var(--accent)}
 .outcome-choice:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .outcome-choice.selected{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
-.session-actions.required-missing .outcome-choice{border-color:#d75d6470}
-.session-actions .other-outcome{margin:0}
+.session-outcome.required-missing .outcome-choice{border-color:#d75d6470}
+.session-outcome .other-outcome{margin:0}
 .session-actions-foot{display:flex;align-items:center;gap:14px}
 .note-meter{flex:1;height:6px;border-radius:9px;background:var(--line);overflow:hidden}
 .note-meter i{display:block;height:100%;border-radius:9px;background:var(--green);transition:width .2s}
@@ -169,13 +169,14 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 .workarea.editing{grid-template-columns:minmax(0,1fr)}
 .workarea.editing>.right-panel{grid-row:auto}
 .editor{container-type:inline-size}
+.session-side{display:contents}
 @container (min-width:880px){
 .counselling-session{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 28px;align-items:start}
-.session-review{position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;display:flex;flex-direction:column;padding-bottom:2px}
+.session-side{display:flex;flex-direction:column;position:sticky;top:14px;max-height:var(--side-max,calc(100vh - 28px))}
+.session-review{flex:1 1 auto;min-height:0;overflow:auto;display:flex;flex-direction:column;padding-bottom:2px}
+.session-side>.session-actions{position:static;flex:none;margin:12px 0 0;box-shadow:none}
 .session-review>.session-field:first-child{margin-top:0}
-.session-review .note{min-height:200px;max-height:38vh}
-.session-review .session-actions{position:static;order:-1;margin:0 0 18px;box-shadow:none}
-.session-review .full{order:5}
+.session-review .note{min-height:140px;max-height:38vh}
 }
 .workarea.no-tips{grid-template-columns:minmax(0,1fr)}
 .tips-head{align-items:center}
@@ -183,3 +184,20 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 .tips-toggle{color:var(--muted)}
 .tips-toggle.on{color:var(--gold)}
 .tiny-dot+.tips-hide{margin-left:10px}
+
+.session-outcome{display:grid;gap:10px;margin:0 0 6px}
+.session-step-head{font-size:13px;font-weight:600;color:var(--ink)}
+.session-actions .editor-foot{margin:0;align-items:center}
+.session-actions .note-meter{display:block}
+.counselling-session .session-actions .copy-note{width:100%;min-width:0;flex:none}
+.save-personalised{align-self:flex-end;justify-self:end;display:block;margin:10px 0 0 auto;font-size:13px}
+/* Review side: a faint lavender panel so the checklist (left) and the note workflow (right) read as two sections. */
+.session-review{background:var(--review-bg);border:1px solid var(--review-line);box-shadow:var(--review-shadow);border-radius:12px;padding:16px 16px 18px;margin-top:18px}
+/* Dark review panel: lighter neutral surface with a lavender edge. Alternatives Zar can pick:
+   D (lighter, no edge): --review-bg:#42404a;--review-line:#5c5867;--review-shadow:0 12px 32px #00000059
+   F (lightest, no edge): --review-bg:#4a4753;--review-line:#6a6676;--review-shadow:0 14px 36px #00000066 */
+:root{--review-bg:#3b3944;--review-line:#57536a;--review-shadow:inset 3px 0 0 var(--accent),0 12px 32px #00000059}
+[data-theme=light]{--review-bg:#ffffff;--review-line:#e6e1ea;--review-shadow:0 8px 26px #2a1f3214}
+.session-review .note,.session-review textarea,.session-review input{background:var(--field)}
+.session-review>.session-outcome{margin-top:0}
+@container (min-width:880px){.session-review{margin-top:0}}
