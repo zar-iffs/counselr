@@ -201,3 +201,23 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 .session-review .note,.session-review textarea,.session-review input{background:var(--field)}
 .session-review>.session-outcome{margin-top:0}
 @container (min-width:880px){.session-review{margin-top:0}}
+/* Note focus: the review side (outcome, details, note, Copy) is the main pane; the checklist is the secondary pane. */
+.session-review .note-label{font-size:14px;letter-spacing:1.1px}
+.session-review .note{font-size:16.5px;line-height:1.75;color:var(--ink)}
+.session-review{padding:18px 18px 20px}
+@container (min-width:880px){
+.counselling-session{grid-template-columns:minmax(0,.8fr) minmax(0,1.25fr);gap:0 24px}
+.session-points .counselling-point{padding:11px 10px;margin:8px 0;font-size:14.5px;line-height:1.55}
+.session-points .counselling-point input{margin-top:3px}
+.session-points .point-key{margin-top:1px}
+.session-points .checklist-purpose{font-size:13.5px}
+.session-points .session-progress{font-size:13.5px}
+.session-review{padding:22px 22px 22px}
+.session-review .note{flex:1 0 260px;min-height:260px;max-height:none;resize:none}
+.session-review .note-reminder{font-size:13px;margin-bottom:10px;line-height:1.45}
+.session-review .outcome-choices{gap:6px}
+.session-review .outcome-choice{padding:7px 12px;font-size:14px;min-height:0}
+.session-review .session-outcome{gap:8px;margin-bottom:2px}
+.session-review .session-field textarea{min-height:64px;height:64px}
+.session-review .note-label{margin-top:12px}
+}
