@@ -29,3 +29,12 @@ test('tips hold still while a template is open and resume when it closes',()=>{
  h.render({hold:true});assert.equal(h.timers.size,0);
  h.render({hold:false});assert.equal(h.timers.size,1);
 });
+test('Smart Tips start hidden on phones and shown elsewhere until the pharmacist chooses',async()=>{
+ const {initialTipsOn}=await import('../lib/tips-setting.mjs');
+ assert.equal(initialTipsOn(null,true),false);assert.equal(initialTipsOn(null,false),true);
+ assert.equal(initialTipsOn('on',true),true);assert.equal(initialTipsOn('off',false),false);
+});
+test('the tips panel offers a Hide button only when the page provides one',()=>{
+ const h=harness();h.render();assert.equal(h.button('Hide'),undefined);
+ let hidden=0;h.render({onHide(){hidden++}});h.button('Hide').props.onClick();assert.equal(hidden,1);
+});

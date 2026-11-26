@@ -177,3 +177,9 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 .session-review .session-actions{position:static;order:-1;margin:0 0 18px;box-shadow:none}
 .session-review .full{order:5}
 }
+.workarea.no-tips{grid-template-columns:minmax(0,1fr)}
+.tips-head{align-items:center}
+.tips-hide{margin-left:auto;font-size:13px}
+.tips-toggle{color:var(--muted)}
+.tips-toggle.on{color:var(--gold)}
+.tiny-dot+.tips-hide{margin-left:10px}
