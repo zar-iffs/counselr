@@ -54,3 +54,26 @@ test('video link validation rejects unsupported providers, malformed IDs and fak
  assert.equal(videoTools.videoSource('https://www.youtube.com/shorts/abcdefghijk').videoId,'abcdefghijk');
  assert.equal(videoTools.videoSource('https://youtube.com/watch?v=abcdefghijk&list=PLabcdefghijk').playlistId,'PLabcdefghijk');
 });
+import {listedReference,loadReferenceText} from '../lib/reference-text.mjs';
+test('library list leaves out other people\'s shared document text and loads it on demand',async()=>{
+ const shared={id:'shared-reference-1',ownerId:'a',visibility:'shared',title:'KKM leaflet',documentText:'x'.repeat(5000)};
+ const listed=listedReference(shared,'');assert.equal(listed.documentText,undefined);assert.equal(listed.documentLength,5000);assert.equal(listed.ownerId,'a');
+ assert.equal(listedReference(shared,'b').documentText,undefined);
+ assert.equal(listedReference(shared,'a').documentText.length,5000,'owners keep their own text for backups');
+ assert.equal(listedReference({id:'u',title:'URL only',url:'https://www.moh.gov.my/'},'').documentLength,undefined);
+ const calls=[];const fetchFn=async url=>{calls.push(url);return{ok:true,json:async()=>({id:'shared-reference-1',documentText:'full text'})}};
+ assert.equal((await loadReferenceText(fetchFn,listed)).documentText,'full text');assert.deepEqual(calls,['/api/library?reference=shared-reference-1']);
+ assert.equal(await loadReferenceText(fetchFn,undefined),undefined);
+ const own=await loadReferenceText(fetchFn,shared);assert.equal(own,shared);assert.equal(calls.length,1,'text already present is not fetched again');
+ await assert.rejects(loadReferenceText(async()=>({ok:false,json:async()=>({error:'Reference not found.'})}),listed),/not found/);
+});
+test('guests receive shared references without their document text; owners keep their own',async()=>{
+ const rows=[{kind:'reference',payload:JSON.stringify({id:'shared-reference-1',ownerId:'owner-a',visibility:'shared',title:'KKM leaflet',url:'',documentText:'y'.repeat(9000),sourceClassification:{label:'kkm-derived',method:'user-declared'}})}];
+ const load=userId=>{const deps={'../lib/reference-title.mjs':{referenceTitle},'./import':{},'./platform':{identity:async()=>({userId,email:''}),database:()=>({prepare:()=>({all:async()=>({results:rows})})}),saveTemplateWithReference:async()=>{},requestClient:()=>null},'../lib/shared-seed.json':{default:[]},'../lib/core-videos.json':{default:[]},'../lib/video-source.mjs':videoTools,'../lib/content-policy.mjs':policy,'./source-classification.mjs':classification};
+  const code=ts.transpileModule(fs.readFileSync('server/library.ts','utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.CommonJS}}).outputText;const exports={};new Function('exports','require',code)(exports,n=>{if(!(n in deps))throw Error(n);return deps[n]});return exports};
+ const guest=await (await load('').GET(new Request('https://test/api/library'),{})).json();
+ assert.equal(guest.references[0].documentText,undefined);assert.equal(guest.references[0].documentLength,9000);assert(JSON.stringify(guest).length<2000);
+ const owner=await (await load('owner-a').GET(new Request('https://test/api/library'),{})).json();
+ assert.equal(owner.references[0].documentText.length,9000);
+ assert.equal((await load('').GET(new Request('https://test/api/library?reference=shared-reference-1'),{})).status,404,'no database configured means no text');
+});

@@ -1,17 +1,19 @@
 import {referenceTitle} from '../lib/reference-title.mjs';
 import {POST as importSource} from './import';
-import {identity,database,saveTemplateWithReference,type RuntimeEnv} from './platform';
+import {identity,database,saveTemplateWithReference,requestClient,type RuntimeEnv} from './platform';
 import shared from '../lib/shared-seed.json';
 const legacy:any[]=[];
 const legacyRefs:any[]=[];
 import coreVideos from '../lib/core-videos.json';
 import {videoSource} from '../lib/video-source.mjs';
-import {canRead,officialSource,publicRecord,canDeleteTemplate,topicFor,authorProfiles,normalizeCategory} from '../lib/content-policy.mjs';
+import {canRead,officialSource,publicRecord,canDeleteTemplate,topicFor,authorProfiles,normalizeCategory,listedReference} from '../lib/content-policy.mjs';
 import {classifySource,manualClassification} from './source-classification.mjs';
 export const dynamic='force-dynamic';
 function readRecord(data:any){const r=publicRecord(data);if(r.category)r.category=normalizeCategory(r.category,r.title,r.text||r.description||'');if(r.topics)r.topics=r.topics.map((t:string)=>normalizeCategory(t,r.title,r.coverage||''));return r.sourceClassification&&r.sourceClassification.method!=='user-declared'?{...r,sourceClassification:classifySource('',r.source||r.url||'')}:r}
 const json=(data:any,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'private, no-store','Vary':'Cookie'}});
 export async function GET(req:Request,bindings:RuntimeEnv){const env={...bindings,DB:database(bindings,req)};try{
+ const referenceId=new URL(req.url).searchParams.get('reference');
+ if(referenceId)return referenceText(req,bindings,referenceId);
  const {userId,legacyOwner,email}=await identity(req,env),rows=await env.DB!.prepare('SELECT kind,payload FROM records').all();
  const own=rows.results.map((r:any)=>({kind:r.kind,data:JSON.parse(r.payload)})).filter(r=>r.data.visibility==='shared'?['reference','video'].includes(r.kind)&&r.data.sourceClassification?.label==='kkm-derived':canRead(r.data,userId,legacyOwner));
  const rank:Record<string,number>={'Insulin New':0,'Inhaler Follow-Up':1,'Tuberculosis / Tb':2,'Insulin Follow-Up':3};
@@ -19,8 +21,10 @@ export async function GET(req:Request,bindings:RuntimeEnv){const env={...binding
  const bundled=[...shared.map(t=>({...t,canDelete:false})),...(legacyOwner?legacy.filter(t=>!deleted.has(t.id)).map(t=>({...t,canDelete:true})):[])].sort((a,b)=>(rank[a.title]??10)-(rank[b.title]??10)||a.title.localeCompare(b.title));
  const templates:any[]=[...bundled,...own.filter(r=>r.kind==='template').map(r=>({...readRecord(r.data),canDelete:canDeleteTemplate(r.data,userId)}))];
  const references=templates.filter(t=>t.source&&!t.referenceId&&t.visibility!=='shared'&&t.author!=='KKM-derived library').map(t=>({id:'source-'+t.id,title:t.sourceName==='Manual entry'?t.title:t.sourceName+' · '+t.title,url:t.source,publisher:'Personal',sourceClassification:t.sourceClassification,edition:'Personal working source',topics:[t.category],coverage:'Added to your account. This working source has not been independently verified.',points:[],status:'Only you',checked:''}));
- return json({templates,favourites:own.filter(r=>r.kind==='favourite'&&r.data.ownerId===userId).map(r=>r.data.templateId),defaultProfile:'Guest',profiles:authorProfiles([...(legacyOwner?[{id:'builtin-pf-zariff',title:'PF Zariff'}]:[]),...own.filter(r=>r.kind==='profile'&&(!legacyOwner||r.data.title!=='PF Zariff')).map(r=>readRecord(r.data))]),topics:own.filter(r=>r.kind==='topic').map(r=>normalizeCategory(r.data.title)),videos:[...coreVideos,...own.filter(r=>r.kind==='video').map(r=>readRecord(r.data))],references:[...(legacyOwner?legacyRefs.map(r=>({...r,publisher:'Personal',status:'Only you'})):[]),...references.filter(r=>!legacy.some(t=>'source-'+t.id===r.id)),...own.filter(r=>r.kind==='reference').map(r=>readRecord(r.data))],identityAvailable:!!userId,accountLabel:userId?(email||'Counselr account'):''});
+ return json({templates,favourites:own.filter(r=>r.kind==='favourite'&&r.data.ownerId===userId).map(r=>r.data.templateId),defaultProfile:'Guest',profiles:authorProfiles([...(legacyOwner?[{id:'builtin-pf-zariff',title:'PF Zariff'}]:[]),...own.filter(r=>r.kind==='profile'&&(!legacyOwner||r.data.title!=='PF Zariff')).map(r=>readRecord(r.data))]),topics:own.filter(r=>r.kind==='topic').map(r=>normalizeCategory(r.data.title)),videos:[...coreVideos,...own.filter(r=>r.kind==='video').map(r=>readRecord(r.data))],references:[...(legacyOwner?legacyRefs.map(r=>({...r,publisher:'Personal',status:'Only you'})):[]),...references.filter(r=>!legacy.some(t=>'source-'+t.id===r.id)),...own.filter(r=>r.kind==='reference').map(r=>readRecord(listedReference(r.data,userId)))],identityAvailable:!!userId,accountLabel:userId?(email||'Counselr account'):''});
  }catch{return json({error:'Library unavailable. Please retry.'},503)}}
+// One reference's extracted text, read with the caller's own session so RLS decides what is visible.
+async function referenceText(req:Request,bindings:RuntimeEnv,id:string){const client=requestClient(bindings,req);if(!client||id.length>200)return json({error:'Reference not found.'},404);const {data,error}=await client.from('records').select('payload').eq('id',id).eq('kind','reference').maybeSingle();if(error)return json({error:'Library unavailable. Please retry.'},503);const text=(data?.payload as any)?.documentText;return typeof text==='string'?json({id,documentText:text}):json({error:'Reference not found.'},404)}
 async function referenceRecord(data:any,userId:string){
  const uploaded=data.entryMethod==='upload';
  if(uploaded&&(typeof data.sourceText!=='string'||!data.sourceText.trim()||data.sourceText.length>150000))throw Error('Choose a readable PDF with up to 150,000 characters of text.');
