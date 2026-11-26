@@ -220,12 +220,21 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 .counselling-session .session-hint:not(.waiting){display:none}
 @container (min-width:760px){
 .counselling-session{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 24px;align-items:start}
-/* Right column is one panel: details and note on top, outcome and Copy at its foot. It stays in view while the checklist scrolls,
-   sized to the visible screen so the outcome and Copy are always showing; only the details/note area scrolls inside it if space is short. */
-.session-side{display:flex;flex-direction:column;position:sticky;top:14px;max-height:var(--side-max,calc(100vh - 28px));background:var(--review-bg);border:1px solid var(--review-line);box-shadow:var(--review-shadow);border-radius:12px;overflow:hidden}
-.session-review{flex:1 1 auto;min-height:0;overflow:auto;display:flex;flex-direction:column;margin:0;padding:16px 18px 12px}
-.session-review .note{flex:1 1 220px;min-height:120px;resize:none}
+/* Right column is one panel, top to bottom: details, counselling outcome, PHIS note, then counter and Copy.
+   It stays in view while the checklist scrolls and is sized to the visible screen; the note box gives up height first so Copy stays showing. */
+.session-side{display:flex;flex-direction:column;position:sticky;top:14px;max-height:var(--side-max,calc(100vh - 28px));overflow:auto;padding:16px 18px;background:var(--review-bg);border:1px solid var(--review-line);box-shadow:var(--review-shadow);border-radius:12px}
+.session-side>.session-review,.session-side>.session-actions{display:contents}
+.session-side>*>*{flex:none}
+.session-review>.session-field{order:1}
+.session-actions>.session-outcome{order:2;margin-top:14px}
+.session-review>.note-label{order:3}
+.session-review>.note-reminder{order:4}
+.session-review>.note{order:5;flex:1 1 220px;min-height:120px;resize:none}
+.session-review>.save-personalised{order:6;margin-top:8px}
+.session-actions>.editor-foot{order:7;margin:6px 0 6px}
+.session-actions>.note-meter{order:8;flex:none;margin-bottom:10px}
+.session-actions>.copy-note{order:9}
+.session-actions>.session-hint{order:10;margin-top:8px}
+.session-actions>.next-patient{order:11;margin-top:8px}
 .session-review .session-field textarea{min-height:72px;height:72px}
-.session-review .save-personalised{margin-top:8px}
-.session-side>.session-actions{position:static;flex:none;margin:0;padding:12px 18px 16px;border:0;border-top:1px solid var(--review-line);border-radius:0;background:none;box-shadow:none}
 }
