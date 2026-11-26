@@ -1,11 +1,12 @@
 'use client';
-import {useState} from 'react';
+import {useEffect,useState} from 'react';
 import {counsellingPoints,buildNote,readSelections,writeSelections,outcomeChoices,outcomeLabel,pointLabel,phisMaxLength,phisRecommendedLength,noteLengthStatus} from '../lib/counselling-session.mjs';
-export default function CounsellingSession({template,onCopy,onPersonalise}:{template:any;onCopy:(text:string)=>void;onPersonalise:()=>void}){
+export default function CounsellingSession({template,onCopy,onPersonalise,onNextPatient}:{template:any;onCopy:(text:string)=>void;onPersonalise:()=>void;onNextPatient?:()=>void}){
  const model=counsellingPoints(template);
  const [checked,setChecked]=useState<string[]>(()=>readSelections(sessionStorage,template));
  // Ticks restored from earlier in this browser session may belong to a previous patient, so say so until the pharmacist acts on it.
  const [carried,setCarried]=useState<number>(()=>readSelections(sessionStorage,template).length);
+ const [copied,setCopied]=useState(false);
  const [outcome,setOutcome]=useState(''),[custom,setCustom]=useState(''),[details,setDetails]=useState(''),[edited,setEdited]=useState<string|null>(null);
  const actualOutcome=outcome==='Other'?custom:outcome;
  const note=edited??buildNote(model,checked,actualOutcome,details);
@@ -16,12 +17,23 @@ export default function CounsellingSession({template,onCopy,onPersonalise}:{temp
  const lengthStatus=noteLengthStatus(note.length);
  const ready=checked.length>0&&!!actualOutcome.trim()&&!!note.trim()&&lengthStatus!=='over';
  const hint=!checked.length?'Tick the points you covered.':!actualOutcome.trim()?(outcome==='Other'?'Describe the outcome to copy.':'Choose an outcome to copy.'):lengthStatus==='over'?'Shorten the note before copying.':lengthStatus==='long'?`Longer than the recommended ${phisRecommendedLength.toLocaleString()} characters. Consider shortening; up to ${phisMaxLength.toLocaleString()} can still be copied.`:'Check the note matches what you covered, then copy.';
+ function copyNote(){if(ready){onCopy(note);setCopied(true)}}
+ function nextPatient(){clearCarried();setOutcome('');setCustom('');setDetails('');setCopied(false);onNextPatient?.()}
+ // Desktop keys while the editor is open: 1–9 tick points, Ctrl/Cmd+Enter copies. Typing in a field is never intercepted except Ctrl/Cmd+Enter.
+ useEffect(()=>{const onKey=(e:KeyboardEvent)=>{const el=e.target as HTMLElement,typing=/input|textarea|select/i.test(el?.tagName||'')||el?.isContentEditable;
+  if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();copyNote();return}
+  if(typing||e.ctrlKey||e.metaKey||e.altKey)return;const n=Number(e.key);if(n>=1&&n<=9&&model.points[n-1]){e.preventDefault();toggle(model.points[n-1])}};
+  window.addEventListener('keydown',onKey);return()=>window.removeEventListener('keydown',onKey)});
  const meter=Math.min(100,Math.round(note.length/phisRecommendedLength*100));
  return <div className="counselling-session">
+  <div className="session-points">
   {carried>0&&<div className="carried-banner" role="alert"><span><b>{carried} {carried===1?'point is':'points are'} still ticked from earlier this session.</b> Check they apply to this patient.</span><span className="carried-actions"><button className="text-button" onClick={clearCarried}>Clear all</button><button className="text-button" onClick={()=>setCarried(0)}>Keep</button></span></div>}
   <p className="checklist-purpose compact">Tick the points you covered with this patient. Outcome and details reset each time you open a template.</p>
   <div className="session-progress"><span>{checked.length} / {model.points.length} points selected</span><button className="text-button" onClick={reset}>Reset selections</button></div>
-  {model.points.map((point:string)=>{const p=pointLabel(point);return <label className="checklist counselling-point" key={point}><input type="checkbox" checked={checked.includes(point)} onChange={()=>toggle(point)}/><span>{/urgent|warning|emergency|contraindicat/i.test(point)&&<small className="safety-point">Key safety point</small>}{p.label&&<b className="point-label">{p.label}: </b>}{p.rest}</span></label>})}
+  {model.points.map((point:string,i:number)=>{const p=pointLabel(point);return <label className="checklist counselling-point" key={point}><input type="checkbox" checked={checked.includes(point)} onChange={()=>toggle(point)}/>{i<9&&<kbd className="point-key" aria-hidden="true">{i+1}</kbd>}<span>{/urgent|warning|emergency|contraindicat/i.test(point)&&<small className="safety-point">Key safety point</small>}{p.label&&<b className="point-label">{p.label}: </b>}{p.rest}</span></label>})}
+  <p className="key-hint">Keys: 1–{Math.min(9,model.points.length)} tick points · Ctrl+Enter copy · Esc back to list</p>
+  </div>
+  <div className="session-review">
   <label className="session-field">Individualised details (optional)<textarea aria-label="Individualised details" rows={3} value={details} onChange={e=>{setDetails(e.target.value);setEdited(null)}} placeholder="Relevant barriers, technique corrections, agreed actions or follow-up. Avoid patient identifiers."/></label>
   <div className="note-label">PHIS NOTE · REVIEW BEFORE COPYING</div>
   <p className="note-reminder">Only selected points are included. Editing the selections, outcome or details rebuilds this preview.</p>
@@ -32,8 +44,10 @@ export default function CounsellingSession({template,onCopy,onPersonalise}:{temp
    <div className="session-actions-head"><span id="outcome-heading">Counselling outcome <strong className="required-star">*</strong></span><span className={lengthStatus==='over'?'bar-count over-limit':lengthStatus==='long'?'bar-count near-limit':'bar-count'}>{note.length.toLocaleString()} / {phisRecommendedLength.toLocaleString()}</span></div>
    <div className="outcome-choices" role="radiogroup" aria-label="Counselling outcome (required)">{outcomeChoices(template).map((s:string)=><button key={s} type="button" role="radio" aria-checked={outcome===s} title={s==='Other'?'Describe another outcome':s} className={outcome===s?'outcome-choice selected':'outcome-choice'} onClick={()=>chooseOutcome(s)}>{outcomeLabel(s)}</button>)}</div>
    {outcome==='Other'&&<label className="session-field other-outcome">Other outcome<input aria-label="Other counselling outcome" placeholder="Describe the outcome" value={custom} onChange={e=>{setCustom(e.target.value);setEdited(null)}}/></label>}
-   <div className="session-actions-foot"><div className="note-meter" aria-hidden="true"><i className={lengthStatus} style={{width:meter+'%'}}/></div><button className="primary copy-note" disabled={!ready} onClick={()=>{if(ready)onCopy(note)}}>Copy reviewed note</button></div>
+   <div className="session-actions-foot"><div className="note-meter" aria-hidden="true"><i className={lengthStatus} style={{width:meter+'%'}}/></div><button className="primary copy-note" disabled={!ready} onClick={copyNote}>Copy reviewed note</button></div>
    <p className={ready?'session-hint':'session-hint waiting'}>{hint}</p>
+   {copied&&onNextPatient&&<button className="text-button next-patient" onClick={nextPatient}>Start next patient: clear ticks and search</button>}
+  </div>
   </div>
  </div>
 }
