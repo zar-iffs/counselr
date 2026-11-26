@@ -85,7 +85,7 @@
   {
     "id": "kkm-3",
     "title": "Acetylsalicylic Acid (Aspirin)",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Acetylsalicylic Acid (Aspirin):\n\n• Purpose and formulation: Explain the prescribed antiplatelet indication and identify the exact tablet type; do not substitute formulation-specific instructions.\n• Administration: Taking aspirin after food may reduce stomach discomfort. Disperse a dispersible tablet in water immediately before use, or use as directed for that product.\n• Common effects: Indigestion, heartburn, stomach pain, nausea or vomiting may occur; report persistent or troublesome symptoms.\n• Bleeding warning: Seek prompt medical assessment for unexplained bruising, prolonged bleeding, black stools or vomiting blood.\n• Allergy warning: Wheeze, chest tightness, hives or facial swelling require urgent assessment, especially with previous aspirin/NSAID sensitivity or asthma.\n• Interactions and procedures: Explained the need to disclose aspirin before medical or dental procedures. Check other anticoagulants, antiplatelets and NSAIDs; do not stop prescribed aspirin independently.\n• Missed dose and storage: Skip if nearly time for the next dose; never double. Keep below 30°C in the original moisture-protective packaging, away from children.\n\nPatient understood.",
     "checklist": [
       "**Purpose and formulation:** Explain the prescribed antiplatelet indication and identify the exact tablet type; do not substitute formulation-specific instructions.",
@@ -103,7 +103,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=13",
     "checklistPage": 13,
@@ -168,7 +168,7 @@
   {
     "id": "kkm-6",
     "title": "Amiodarone",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Amiodarone:\n\n• Administration: Take consistently as prescribed; food may reduce nausea, especially with larger doses. Swallow with water.\n• Common effects: Nausea, altered taste, tremor, sleep disturbance and photosensitivity can occur; protect skin from strong sunlight.\n• Important toxicity: New breathlessness or cough, pronounced slow pulse, visual problems or thyroid-related symptoms warrant prompt review.\n• Monitoring: Attend thyroid-function, liver-function and heart-rate checks; report a history of thyroid, liver or conduction problems.\n• Interactions: Avoid grapefruit and check all new medicines. Warfarin, digoxin/other rate-slowing medicines and QT-prolonging medicines require careful review.\n• Missed dose and storage: Do not take two doses together. Keep below 30°C and do not alter or stop treatment without the prescriber.\n\nPatient understood.",
     "checklist": [
       "**Administration:** Take consistently as prescribed; food may reduce nausea, especially with larger doses. Swallow with water.",
@@ -185,7 +185,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=20",
     "checklistPage": 20,
@@ -195,7 +195,7 @@
   {
     "id": "kkm-7",
     "title": "Amitriptyline",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Amitriptyline:\n\n• Expectations: Usually taken at night because it causes drowsiness, with or without food; benefit may take several weeks. Do not abruptly discontinue.\n• Sedation and falls: Drowsiness, dizziness and postural light-headedness may occur. Rise slowly, avoid alcohol, and do not drive if impaired.\n• Anticholinergic effects: Dry mouth, constipation, blurred vision and difficulty passing urine can occur; discuss fluids, fibre and constipation management.\n• Other effects: Nausea, weight gain and sexual difficulties should be discussed if troublesome; food may ease nausea.\n• Mental-health warning: Report worsening depression or suicidal thoughts promptly, especially after starting or changing treatment.\n• Interaction warning: Review serotonergic medicines such as tramadol and other antidepressants; agitation, fever, tremor or confusion require urgent assessment.\n• Storage: Keep below 30°C; discuss any wish to reduce or stop treatment so a supervised plan can be made.\n\nPatient understood.",
     "checklist": [
       "**Expectations:** Usually taken at night because it causes drowsiness, with or without food; benefit may take several weeks. Do not abruptly discontinue.",
@@ -213,7 +213,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=23",
     "checklistPage": 23,
@@ -223,7 +223,7 @@
   {
     "id": "kkm-8",
     "title": "Amlodipine",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Amlodipine:\n\n• Daily use: Take at a consistent time, with or without food; continue even when blood pressure improves.\n• Common effects: Ankle swelling, flushing, headache, dizziness, palpitations, fatigue or nausea may occur.\n• Ankle swelling: Elevate the feet and avoid prolonged sitting/standing; report persistent or worsening swelling for treatment review.\n• Monitoring: Keep blood-pressure follow-up and heart-rate checks as advised.\n• Missed dose: Take it when remembered on the same day; if the entire day was missed, resume the usual dose the next day. Never double.\n• Storage and adherence: Store below 30°C; do not stop or change the dose without advice.\n\nPatient understood.",
     "checklist": [
       "**Daily use:** Take at a consistent time, with or without food; continue even when blood pressure improves.",
@@ -240,7 +240,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=26",
     "checklistPage": 26,
@@ -277,7 +277,7 @@
   {
     "id": "kkm-10",
     "title": "Anticholinesterases / N-methyl-D-aspartate (NMDA) Receptor Antagonist",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Anticholinesterases / N-methyl-D-aspartate (NMDA) Receptor Antagonist:\n\n• Identify the medicine: Distinguish donepezil, rivastigmine and memantine; follow the prescribed formulation and schedule.\n• Oral preparations: Donepezil orodispersible tablets are placed on the tongue immediately after opening and allowed to dissolve; other oral instructions depend on the product.\n• Rivastigmine patch—one only: Remove the old patch before applying the next daily patch to clean, dry, intact skin on the back, upper arm or chest; never cut it.\n• Patch rotation: Change the site daily and avoid the same spot for at least 14 days. Avoid prolonged external heat; fold used patches with adhesive sides together.\n• Restart precaution: If more than three rivastigmine patch doses are missed, contact the prescriber before restarting. Never double missed oral doses.\n• Adverse effects: Donepezil/rivastigmine may cause nausea, vomiting, diarrhoea, appetite/weight loss, dizziness or sleep disturbance; patches may irritate skin. Memantine may cause headache, dizziness or constipation.\n• Caregiver and storage: Involve the caregiver in checking adherence and patch removal. Keep below 30°C; leave patches and orodispersible tablets sealed until use.\n\nPatient understood.",
     "checklist": [
       "**Identify the medicine:** Distinguish donepezil, rivastigmine and memantine; follow the prescribed formulation and schedule.",
@@ -295,7 +295,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=30",
     "checklistPage": 30,
@@ -305,7 +305,7 @@
   {
     "id": "kkm-11",
     "title": "Antipsychotics, First Generation",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Antipsychotics, First Generation:\n\n• Regular treatment: Explain the purpose and prescribed schedule; do not stop abruptly even when symptoms improve.\n• Administration: Food is generally optional. Separate trifluoperazine from antacids by two hours; avoid mixing chlorpromazine with caffeinated liquids.\n• Movement effects: Report tremor, stiffness, drooling or restlessness. Painful spasms, eye-rolling or severe uncontrolled movements need urgent assessment.\n• Sedation and blood pressure: Avoid alcohol and driving if sleepy; change position slowly to reduce dizziness and falls.\n• Constipation and dry mouth: Encourage appropriate fluid/fibre intake and activity; abdominal pain or inability to pass gas requires prompt review.\n• Longer-term effects: Discuss weight gain, sexual difficulties, menstrual changes or unexpected milk production; attend metabolic monitoring.\n• Sun and storage: Use sun protection for photosensitivity and keep tablets below 30°C.\n\nPatient understood.",
     "checklist": [
       "**Regular treatment:** Explain the purpose and prescribed schedule; do not stop abruptly even when symptoms improve.",
@@ -323,7 +323,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=34",
     "checklistPage": 34,
@@ -333,7 +333,7 @@
   {
     "id": "kkm-12",
     "title": "Antipsychotics, Injectables",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Antipsychotics, Injectables:\n\n• Know the injection: Confirm the exact long-acting antipsychotic, injection interval and appointment date; schedules differ across products.\n• Continuity: Explain that a long-acting injection releases medicine gradually and reduces the need to remember daily doses; follow any prescribed oral overlap.\n• Missed appointment: Contact the clinic promptly rather than waiting for the next routine appointment; restarting instructions are product-specific.\n• Injection-site effects: Mild pain, swelling, itching or a small lump may occur. Report persistent or severe reactions; clinical staff rotate injection sites.\n• Other adverse effects: Report stiffness, tremor, restlessness, constipation, sedation or postural dizziness, as with the corresponding oral medicine.\n• Treatment review: Attend follow-up for response and tolerability. These injections are administered by clinical staff rather than kept for unsupervised home use.\n\nPatient understood.",
     "checklist": [
       "**Know the injection:** Confirm the exact long-acting antipsychotic, injection interval and appointment date; schedules differ across products.",
@@ -350,7 +350,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=38",
     "checklistPage": 38,
@@ -360,7 +360,7 @@
   {
     "id": "kkm-13",
     "title": "Antipsychotics, Second Generation",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Antipsychotics, Second Generation:\n\n• Identify the drug: Explain the prescribed atypical antipsychotic and formulation; adverse effects differ substantially between agents.\n• Metabolic effects: Weight gain is particularly important with olanzapine/clozapine; discuss diet/activity and attend weight, glucose and lipid monitoring.\n• Sedation and falls: Quetiapine and some other agents cause sleepiness or postural dizziness; avoid alcohol/driving if impaired and rise slowly.\n• Movement effects: Report restlessness, tremor, stiffness or repeated mouth/tongue movements. Severe painful spasms require immediate review.\n• Prolactin effects: Risperidone, paliperidone and amisulpride can cause menstrual changes, milk discharge or sexual difficulties; report these.\n• Constipation: Maintain suitable fluids, fibre and activity; abdominal pain or inability to pass gas requires urgent review.\n• Cardiac and monitoring: Seek assessment for chest discomfort or marked palpitations; attend ECG and other prescribed monitoring. Keep below 30°C.\n\nPatient understood.",
     "checklist": [
       "**Identify the drug:** Explain the prescribed atypical antipsychotic and formulation; adverse effects differ substantially between agents.",
@@ -378,7 +378,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=42",
     "checklistPage": 42,
@@ -469,7 +469,7 @@
   {
     "id": "kkm-17",
     "title": "Benzodiazepines",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Benzodiazepines:\n\n• Use only as prescribed: Benzodiazepines are usually for short-term or selected as-needed use; do not increase doses or frequency independently.\n• Sedation and falls: Sleepiness, unsteadiness, poor memory, dizziness and next-day hangover may occur. Do not drive or use machinery if affected; rise slowly.\n• Avoid depressant combinations: Alcohol and other sedating medicines can intensify effects; check combinations before use.\n• Dependence and withdrawal: Prolonged use can cause tolerance/dependence. Discuss a gradual stopping plan; abrupt cessation may cause anxiety, insomnia and restlessness.\n• Unexpected reactions: Report unusual agitation, excitement, aggression or confusion; rash with breathing difficulty requires urgent care.\n• Sleep and storage: Reinforce sleep hygiene where relevant and keep medicines below 30°C.\n\nPatient understood.",
     "checklist": [
       "**Use only as prescribed:** Benzodiazepines are usually for short-term or selected as-needed use; do not increase doses or frequency independently.",
@@ -486,7 +486,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=58",
     "checklistPage": 58,
@@ -551,7 +551,7 @@
   {
     "id": "kkm-19",
     "title": "Beta-Blockers",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Beta-Blockers:\n\n• Identify the beta-blocker: Take the exact prescribed medicine consistently; do not abruptly stop treatment.\n• Food instructions differ: Atenolol/bisoprolol may be taken without regard to meals; carvedilol and metoprolol are taken with food; follow the dispensed propranolol instructions.\n• Pulse and pressure: Report a very slow pulse with dizziness, faintness or worsening fatigue; monitor pulse and blood pressure as instructed.\n• Worsening symptoms: Increasing breathlessness, oedema or rapid weight gain needs clinical review. Do not adjust the beta-blocker or diuretic independently.\n• Interactions: Other rate-slowing medicines such as digoxin, amiodarone, diltiazem or verapamil need review; keep glucose monitoring if diabetic.\n• Missed dose and storage: Use the regimen-specific missed-dose advice; do not double. Store at room temperature away from excess heat and moisture.\n\nPatient understood.",
     "checklist": [
       "**Identify the beta-blocker:** Take the exact prescribed medicine consistently; do not abruptly stop treatment.",
@@ -568,7 +568,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=64",
     "checklistPage": 64,
@@ -578,7 +578,7 @@
   {
     "id": "kkm-21",
     "title": "Bisphosphonates",
-    "category": "Other medicines",
+    "category": "Kidney & bone",
     "text": "Counselled on Bisphosphonates:\n\n• Identify the schedule: Confirm weekly alendronate versus monthly ibandronate; mark the chosen day/date clearly.\n• Empty stomach: Take on rising with a full glass of plain water before food, drinks or other medicines; swallow whole without chewing or sucking.\n• Stay upright: Remain sitting/standing and avoid food/other medicines for at least 30 minutes after alendronate or 60 minutes after ibandronate.\n• Missed dose: Use medicine-specific advice; weekly and monthly products have different rules. Never double to compensate.\n• Oesophageal warning: Stop and promptly seek assessment for painful/difficult swallowing, chest pain or new/worsening heartburn.\n• Other effects: Abdominal upset and bone/muscle/joint pain may occur. Explained the need to disclose treatment before dental care and report poor healing after dental work or jaw symptoms.\n• Storage: Keep in original moisture-protective packaging at/below 30°C; separate calcium, antacids and supplements from the fasting dose.\n\nPatient understood.",
     "checklist": [
       "**Identify the schedule:** Confirm weekly alendronate versus monthly ibandronate; mark the chosen day/date clearly.",
@@ -596,7 +596,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Kidney & bone"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=69",
     "checklistPage": 69,
@@ -694,7 +694,7 @@
   {
     "id": "kkm-23",
     "title": "Calcium Carbonate",
-    "category": "Other medicines",
+    "category": "Kidney & bone",
     "text": "Counselled on Calcium Carbonate:\n\n• Purpose changes timing: For phosphate binding, take with meals/snacks; calcium replacement and post-parathyroidectomy plans may require different instructions.\n• Formulation: Follow the exact product directions for chewing/crushing versus swallowing. Explain the supplied tablet/capsule method.\n• Common effects: Constipation, nausea, abdominal discomfort and gas may occur; report persistent symptoms.\n• Monitoring: Attend calcium/phosphate checks; excessive calcium can be harmful, so do not add extra supplements without review.\n• Interactions: Separate from interacting medicines such as iron, levothyroxine, bisphosphonates or fluoroquinolones using the interval advised for that specific medicine.\n• Missed meal-linked dose: Take with/immediately after the meal if remembered then; otherwise resume at the next instructed meal rather than doubling.\n• Storage: Keep dry at room temperature, protected from moisture and away from children.\n\nPatient understood.",
     "checklist": [
       "**Purpose changes timing:** For phosphate binding, take with meals/snacks; calcium replacement and post-parathyroidectomy plans may require different instructions.",
@@ -712,7 +712,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Kidney & bone"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=77",
     "checklistPage": 77,
@@ -722,7 +722,7 @@
   {
     "id": "kkm-24",
     "title": "Carbamazepine",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Carbamazepine:\n\n• Administration: Take carbamazepine with food at consistent times; avoid grapefruit juice.\n• Before starting: HLA-B*15:02 screening is done before starting in patients at risk of carrying this gene variant, because carriers have a higher risk of SJS/TEN.\n• Continuity: Do not stop or change antiepileptic treatment independently. Do not take two doses together after a missed dose.\n• Common effects: Drowsiness, nausea, dizziness, tremor or blurred vision may occur; avoid driving/machinery if impaired.\n• Severe skin reaction: A new rash, blistering/peeling skin or sores in the mouth needs urgent assessment because serious reactions including SJS/TEN are recognised.\n• Low sodium: Report confusion, unusual drowsiness or unsteadiness, especially in older adults; attend sodium checks as arranged.\n• Interactions: Check all new medicines, including antibiotics, other antiepileptics and St John’s wort; alcohol may worsen sedation.\n• Pregnancy prevention: Discussed effective contraception, pregnancy planning and the need for prescribing review because treatment affects contraceptive choices.\n• Storage: Protect from light/moisture at 15–30°C.\n\nPatient understood.",
     "checklist": [
       "**Administration:** Take carbamazepine with food at consistent times; avoid grapefruit juice.",
@@ -742,7 +742,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=79",
     "checklistPage": 79,
@@ -825,7 +825,7 @@
   {
     "id": "kkm-extra-3",
     "title": "Clopidogrel",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Clopidogrel:\n\n• Administration: Take consistently with or without food; do not stop prescribed antiplatelet treatment without advice.\n• Common effects: Bruising, nosebleeds, abdominal pain, indigestion or diarrhoea may occur.\n• Bleeding warning: Seek urgent assessment for heavy/persistent bleeding, black stools or vomiting blood.\n• Interactions: Check anticoagulants, other antiplatelets and NSAIDs. Omeprazole/esomeprazole should be reviewed for interaction.\n• Procedures: Explained the need to disclose clopidogrel use before surgery or dental work; only the treating clinician should decide whether/when to interrupt treatment.\n• Missed dose and storage: Skip if close to the next dose; never double. Store below 30°C, protected from light.\n\nPatient understood.",
     "checklist": [
       "**Administration:** Take consistently with or without food; do not stop prescribed antiplatelet treatment without advice.",
@@ -844,7 +844,10 @@
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=87",
     "checklistPage": 87,
     "briefText": "Counselled on Clopidogrel: indication, prescribed regimen, administration, adherence, relevant precautions, adverse effects and their management, and storage. Patient understood.",
-    "visibility": "shared"
+    "visibility": "shared",
+    "tags": [
+      "Cardiovascular"
+    ]
   },
   {
     "id": "kkm-extra-4",
@@ -873,7 +876,7 @@
   {
     "id": "kkm-25",
     "title": "Clozapine",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Clozapine:\n\n• Regular treatment: Take clozapine at the prescribed time, with or without food; keep medicine supply and monitoring appointments.\n• Restart warning: If two or more days are missed, contact the prescriber before restarting; restarting at the previous dose may be unsafe.\n• Infection warning: Fever, sore throat or flu-like illness needs urgent assessment because white-cell suppression can cause serious infection.\n• Bowel warning: Monitor bowel movements. Constipation needs active management; abdominal pain, distension or inability to pass gas requires urgent review.\n• Cardiac/seizure warning: Persistent resting palpitations with fever, chest pain or low blood pressure, or any seizure, require immediate assessment.\n• Common effects: Sedation, drooling, postural dizziness and weight gain can occur; avoid alcohol/driving if drowsy and discuss troublesome symptoms.\n• Monitoring and lifestyle: Attend blood-count and metabolic monitoring. Explained that starting/stopping smoking can change clozapine levels and requires treatment review.\n• Storage: Keep below 30°C.\n\nPatient understood.",
     "checklist": [
       "**Regular treatment:** Take clozapine at the prescribed time, with or without food; keep medicine supply and monitoring appointments.",
@@ -892,7 +895,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=91",
     "checklistPage": 91,
@@ -1043,7 +1046,7 @@
   {
     "id": "kkm-30",
     "title": "Darbepoetin Alfa",
-    "category": "Other medicines",
+    "category": "Blood & anaemia",
     "text": "Counselled on Darbepoetin Alfa:\n\n• Confirm the plan: Explain the prescribed darbepoetin dose, interval and route; home administration is subcutaneous only when trained.\n• Prepare: Let the syringe reach room temperature naturally; check for a clear, colourless, particle-free solution and wash hands.\n• Inject: Clean and rotate the abdomen, thigh or arm site; demonstrate the correct skin-fold/needle technique for the supplied syringe.\n• Aftercare: Apply gentle pressure after withdrawal and discard the single-use syringe safely in a puncture-proof sharps container; record the injection.\n• Blood pressure and adverse effects: Headache, increased BP and injection-site pain/irritation can occur. Follow the patient-specific BP threshold and contact plan.\n• Monitoring: Keep haemoglobin, iron-status and blood-pressure appointments; do not adjust doses independently.\n• Cold chain: Transport cool and refrigerate at 2–8°C, protected from light; do not freeze. Explained the need for product-specific stability advice after any temperature excursion before use.\n\nPatient understood and able to demonstrate the technique.",
     "checklist": [
       "**Confirm the plan:** Explain the prescribed darbepoetin dose, interval and route; home administration is subcutaneous only when trained.",
@@ -1061,7 +1064,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Blood & anaemia"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=106",
     "checklistPage": 106,
@@ -1098,7 +1101,7 @@
   {
     "id": "kkm-32",
     "title": "Deferasirox and Deferiprone",
-    "category": "Other medicines",
+    "category": "Blood & anaemia",
     "text": "Counselled on Deferasirox and Deferiprone:\n\n• Identify drug and formulation: Deferiprone liquid/immediate-release/delayed-release tablets have different schedules; deferasirox formulations also differ. Verify the supplied product.\n• Administration: Measure deferiprone liquid accurately. Follow the specific deferasirox film-coated-tablet food/crushing instructions rather than instructions for older dispersible tablets.\n• Deferiprone effects: Nausea, abdominal upset, joint pain and red urine may occur; a very low white-cell count is a serious risk.\n• Infection action: Fever, sore throat, mouth ulcers or flu-like illness needs urgent assessment. Follow the haematology team’s sick-day/temporary-hold plan and do not delay seeking care.\n• Deferasirox effects: Report rash, frothy urine, reduced renal function or hearing/vision changes; attend kidney, liver and other monitoring.\n• Interactions and adherence: Check antacids, calcium, thyroid medicines and multivitamins for required separation. Regular dosing is important for iron removal.\n• Storage: Keep dry below 30°C in original packaging; follow the exact opened-liquid expiry label and attend blood-count/iron-burden appointments.\n\nPatient understood.",
     "checklist": [
       "**Identify drug and formulation:** Deferiprone liquid/immediate-release/delayed-release tablets have different schedules; deferasirox formulations also differ. Verify the supplied product.",
@@ -1116,7 +1119,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Blood & anaemia"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=111",
     "checklistPage": 111,
@@ -1126,7 +1129,7 @@
   {
     "id": "kkm-33",
     "title": "Desferrioxamine B Methanesulphonate",
-    "category": "Other medicines",
+    "category": "Blood & anaemia",
     "text": "Counselled on Desferrioxamine B Methanesulphonate:\n\n• Prepare aseptically: Wash hands and gather the prescribed desferrioxamine vials, diluent, infusion set/pump and sharps container.\n• Reconstitute correctly: Use the exact prescribed sterile Water for Injection volume; the solution should be clear, colourless or slightly yellow. Do not use cloudy solution.\n• Set up the pump: Prime the extension set and follow the taught pump rate/duration; do not alter concentration or infusion rate independently.\n• Infusion site: Clean skin, use the taught subcutaneous technique, secure the needle and rotate sites to reduce irritation/scarring.\n• Adverse effects: Local reactions may occur; promptly report visual or hearing changes and attend monitoring, including growth review in children.\n• Infection warning: Fever with diarrhoea or abdominal pain can indicate serious infection; follow the temporary-stop plan and seek immediate medical assessment.\n• Disposal and storage: Dispose of needles safely. Protect vials/solution from light and follow the pharmacy’s reconstitution, temperature and beyond-use label.\n\nPatient understood and able to demonstrate the technique.",
     "checklist": [
       "**Prepare aseptically:** Wash hands and gather the prescribed desferrioxamine vials, diluent, infusion set/pump and sharps container.",
@@ -1144,7 +1147,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Blood & anaemia"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=116",
     "checklistPage": 116,
@@ -1154,7 +1157,7 @@
   {
     "id": "kkm-34",
     "title": "Digoxin",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Digoxin:\n\n• Dose accuracy: Take the exact prescribed digoxin dose consistently, with or without food; do not change the dose independently.\n• Toxicity warning: Nausea/vomiting, unusual tiredness, blurred or yellow vision/halos, or a new abnormal heartbeat need prompt medical assessment.\n• Monitoring: Attend kidney-function and electrolyte tests; digoxin has a narrow safety margin and toxicity can occur even without an obviously high level.\n• Blood sampling: Explained that the last-dose time must be provided when a digoxin level is taken; sampling is recommended at least six to eight hours after the dose.\n• Missed dose: Take when remembered unless nearly due for the next; do not double.\n• Storage: Keep below 30°C and bring the medicine list to follow-up so interacting treatment can be reviewed.\n\nPatient understood.",
     "checklist": [
       "**Dose accuracy:** Take the exact prescribed digoxin dose consistently, with or without food; do not change the dose independently.",
@@ -1171,7 +1174,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=121",
     "checklistPage": 121,
@@ -1181,7 +1184,7 @@
   {
     "id": "kkm-35",
     "title": "Diltiazem",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Diltiazem:\n\n• Administration: Take diltiazem as prescribed, with or without food; swallow rather than chew, and verify formulation instructions before crushing.\n• Common effects: Ankle/peripheral swelling and slow pulse can occur; report troublesome swelling or marked dizziness.\n• Conduction warning: Fainting or symptomatic slow heartbeat requires prompt assessment; keep pulse, BP and ECG follow-up.\n• Interactions: Check ivabradine, beta-blockers, amiodarone or digoxin because combined rate-slowing effects can be serious; some statins also interact.\n• Food interactions: Avoid grapefruit juice and obtain an interaction review before taking new medicines.\n• Missed dose and storage: Never take two doses together to compensate. Store at 15–30°C, protected from light and excess heat/humidity.\n\nPatient understood.",
     "checklist": [
       "**Administration:** Take diltiazem as prescribed, with or without food; swallow rather than chew, and verify formulation instructions before crushing.",
@@ -1198,7 +1201,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=124",
     "checklistPage": 124,
@@ -1515,7 +1518,7 @@
   {
     "id": "kkm-43",
     "title": "Erythropoietin Human Recombinant (Alfa/Beta)",
-    "category": "Other medicines",
+    "category": "Blood & anaemia",
     "text": "Counselled on Erythropoietin Human Recombinant (Alfa/Beta):\n\n• Confirm product and route: Erythropoietin brands may have different approved routes; home subcutaneous administration requires product-specific training.\n• Prepare: Check the clear, colourless, particle-free solution, allow it to reach room temperature naturally and wash hands.\n• Inject and record: Clean and rotate the instructed site, use the taught skin-fold/needle technique, then apply gentle pressure and record the injection.\n• Blood pressure: Follow the individual BP threshold and contact/hold plan; headache, increased BP and injection-site irritation can occur.\n• Monitoring: Attend haemoglobin, iron-status and BP checks; report persistent effects rather than changing doses independently.\n• Sharps: Never reuse syringes/needles; discard in a puncture-proof container and follow local return/disposal arrangements.\n• Cold chain: Transport cool; refrigerate at 2–8°C and protect from light. Do not freeze. Explained the need for brand-specific stability advice after a temperature excursion.\n\nPatient understood and able to demonstrate the technique.",
     "checklist": [
       "**Confirm product and route:** Erythropoietin brands may have different approved routes; home subcutaneous administration requires product-specific training.",
@@ -1533,7 +1536,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Blood & anaemia"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=147",
     "checklistPage": 147,
@@ -1543,7 +1546,7 @@
   {
     "id": "kkm-44",
     "title": "Everolimus",
-    "category": "Other medicines",
+    "category": "Immunosuppressants",
     "text": "Counselled on Everolimus:\n\n• Identify indication and regimen: Confirm the exact everolimus product and schedule; the KKM checklist’s twice-daily instructions are for a transplant regimen and must not be applied to every indication.\n• Administration: Swallow whole without crushing/chewing; keep food conditions and daily timing consistent with the prescribed plan.\n• Drug levels: When trough-level blood sampling is arranged, follow instructions to take the morning dose after the sample.\n• Common effects: Mouth ulcers, nausea/diarrhoea, raised glucose/lipids, high BP and delayed wound healing may occur.\n• Infection/renal risk: Fever, chills or flu-like illness needs prompt advice; attend kidney, metabolic and drug-level monitoring.\n• Interactions: Check all new medicines/vaccinations; avoid grapefruit, pomelo and pomegranate. Live vaccines require specialist review.\n• Storage: Keep in original light/moisture-protective packaging at room temperature; use the exact regimen’s missed-dose advice without doubling.\n\nPatient understood.",
     "checklist": [
       "**Identify indication and regimen:** Confirm the exact everolimus product and schedule; the KKM checklist’s twice-daily instructions are for a transplant regimen and must not be applied to every indication.",
@@ -1561,7 +1564,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Immunosuppressants"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=151",
     "checklistPage": 151,
@@ -1571,7 +1574,7 @@
   {
     "id": "kkm-45",
     "title": "Evolocumab",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Evolocumab:\n\n• Confirm schedule: Establish the prescribed evolocumab dose and fortnightly/monthly interval; missed-dose rules differ by schedule.\n• Prepare: Allow the pen to warm naturally for at least 30 minutes; do not shake, heat or expose to direct sunlight. Check the solution and pen integrity.\n• Site: Rotate thigh/abdomen sites, avoiding 5 cm around the navel and tender, bruised, scarred or hardened skin; upper-arm injections need assistance.\n• Inject: Clean/dry skin, remove the cap only when ready, hold the device at 90° and activate as taught. Keep in place until the window confirms completion.\n• Aftercare: Do not rub; dispose of the pen safely in a puncture-proof sharps container.\n• Allergy: Report rash or hives; serious hypersensitivity needs urgent assessment.\n• Storage: Refrigerate at 2–8°C without freezing and protect from light; follow the exact product’s room-temperature limit and expiry once removed.\n\nPatient understood and able to demonstrate the technique.",
     "checklist": [
       "**Confirm schedule:** Establish the prescribed evolocumab dose and fortnightly/monthly interval; missed-dose rules differ by schedule.",
@@ -1589,7 +1592,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=154",
     "checklistPage": 154,
@@ -1657,7 +1660,7 @@
   {
     "id": "kkm-46",
     "title": "Felodipine",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Felodipine:\n\n• Administration: Take felodipine preferably in the morning on an empty stomach or with a light low-fat/low-carbohydrate meal.\n• Do not crush: Swallow tablets with water without dividing, crushing or chewing.\n• Common effects: Flushing, headache, palpitations, dizziness, fatigue and ankle swelling can occur, particularly after starting or increasing the dose.\n• Swelling and gums: Elevate feet and avoid prolonged sitting/standing for ankle oedema; maintain dental hygiene and report gum enlargement.\n• Interactions: Avoid grapefruit juice; check macrolide antibiotics, antifungals, anticonvulsants and St John’s wort.\n• Missed dose and storage: Skip if nearly time for the next and never double. Store below 30°C; continue until reviewed by the prescriber.\n\nPatient understood.",
     "checklist": [
       "**Administration:** Take felodipine preferably in the morning on an empty stomach or with a light low-fat/low-carbohydrate meal.",
@@ -1674,7 +1677,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=157",
     "checklistPage": 157,
@@ -1712,7 +1715,7 @@
   {
     "id": "kkm-48",
     "title": "Flecainide Acetate",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Flecainide Acetate:\n\n• Regimen: Explain the prescribed rhythm-control purpose; take at consistent times, with or without food.\n• Missed dose: Take when remembered unless the next dose is near; never double up or stop treatment independently.\n• Main adverse effects: Dizziness, light-headedness, nausea, vomiting, and blurred or double vision may occur; avoid driving if affected.\n• Heart rhythm warning: Report a new pounding, unusually fast or slow heartbeat, faintness, or worsening symptoms promptly.\n• Other warnings: Report jaundice, new breathing symptoms, marked unsteadiness, or persistent tingling; attend scheduled clinical monitoring.\n• Storage: Store at 20–25°C.\n\nPatient understood.",
     "checklist": [
       "**Regimen:** Explain the prescribed rhythm-control purpose; take at consistent times, with or without food.",
@@ -1729,7 +1732,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=163",
     "checklistPage": 163,
@@ -1965,7 +1968,7 @@
   {
     "id": "kkm-57",
     "title": "Glyceryl Trinitrate (GTN) Sublingual Spray",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Glyceryl Trinitrate (GTN) Sublingual Spray:\n\n• Use: Explain angina symptom relief and confirm the prescribed rescue plan; rest and sit down before use to reduce fall risk.\n• Technique: Prime the spray as the product directs. Hold the can upright close to the mouth, hold the breath and spray under the tongue; do not inhale the spray.\n• Emergency plan: A spray may be repeated about every 5 minutes if needed. If chest pain persists after a total of 3 sprays, seek emergency care (call 999); do not delay.\n• Main adverse effects: Headache, flushing, dizziness, blurred vision and low blood pressure can occur; remain seated and avoid driving if affected.\n• Interactions: Check all medicines before use, especially erectile-dysfunction medicines and other vasodilators; incompatible combinations can cause severe hypotension.\n• Readiness and storage: Keep it readily accessible and learn the nozzle position for night use. Store below 30°C; do not refrigerate or freeze, and do not use near a naked flame such as a cigarette.\n\nPatient understood and able to demonstrate the technique.",
     "checklist": [
       "**Use:** Explain angina symptom relief and confirm the prescribed rescue plan; rest and sit down before use to reduce fall risk.",
@@ -1982,7 +1985,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=191",
     "checklistPage": 191,
@@ -1992,7 +1995,7 @@
   {
     "id": "kkm-58",
     "title": "Glyceryl Trinitrate (GTN) Sublingual Tablet",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Glyceryl Trinitrate (GTN) Sublingual Tablet:\n\n• Use: Explain angina symptom relief and confirm the prescribed rescue plan; rest and sit down before use to reduce fall risk.\n• Technique: Place the prescribed tablet under the tongue and allow it to dissolve; do not chew or swallow it.\n• Emergency plan: If pain remains after 5 minutes, remove the undissolved tablet and place a new one; repeat up to 3 tablets in 15 minutes. If pain persists or worsens after 3 tablets, call 999 or go to hospital.\n• Main adverse effects: Headache, flushing, dizziness, blurred vision and low blood pressure can occur; remain seated and avoid driving if affected.\n• Interactions: Check all medicines before use, especially erectile-dysfunction medicines and other vasodilators; incompatible combinations can cause severe hypotension.\n• Readiness and storage: Carry tablets at all times. Store below 25°C in the original bottle, away from sunlight and humidity; put nothing else in the bottle and discard 2 months after opening (mark the date).\n\nPatient understood.",
     "checklist": [
       "**Use:** Explain angina symptom relief and confirm the prescribed rescue plan; rest and sit down before use to reduce fall risk.",
@@ -2009,7 +2012,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=193",
     "checklistPage": 193,
@@ -2138,7 +2141,7 @@
   {
     "id": "kkm-63",
     "title": "Iron Supplements, Oral",
-    "category": "Other medicines",
+    "category": "Blood & anaemia",
     "text": "Counselled on Iron Supplements, Oral:\n\n• Formulation matters: Explain the prescribed product and dose. Ferrous fumarate absorbs best on an empty stomach but may be taken with food for GI upset; other products have different food instructions.\n• Do not crush every product: Controlled-release products such as Iberet must be swallowed whole; check the actual formulation before splitting, chewing or crushing.\n• Interactions: Do not take with tea, coffee, cola, milk or calcium-rich food. Take iron 1 h before or 2 h after calcium, 2 h before or 4 h after antacids, 4 h apart from levothyroxine and 2–3 h apart from tetracyclines/quinolones. Vitamin C may aid absorption.\n• Main adverse effects: Metallic taste, nausea, stomach cramps, constipation and dark stools are expected possibilities.\n• Constipation: Increase fibre and fluid within any prescribed restrictions; seek advice if persistent rather than abandoning treatment.\n• Adherence: Follow the prescribed duration and avoid double doses; keep iron securely away from children.\n• Storage: Store at room temperature in a dry place; keep Maltofer in its original packaging to protect from light.\n\nPatient understood.",
     "checklist": [
       "**Formulation matters:** Explain the prescribed product and dose. Ferrous fumarate absorbs best on an empty stomach but may be taken with food for GI upset; other products have different food instructions.",
@@ -2156,7 +2159,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Blood & anaemia"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=213",
     "checklistPage": 213,
@@ -2166,7 +2169,7 @@
   {
     "id": "kkm-64",
     "title": "Isosorbide Dinitrate/ Isosorbide Mononitrate",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Isosorbide Dinitrate/ Isosorbide Mononitrate:\n\n• Purpose: Explain regular angina prevention and the separately prescribed rescue treatment; confirm whether the product is immediate or controlled release.\n• Timing: Take at the agreed times; a planned nitrate-free interval helps prevent tolerance. Do not redistribute doses evenly without checking the prescription.\n• Controlled release: Swallow whole; do not crush or chew modified-release tablets.\n• Main adverse effects: Headache, flushing, dizziness and low blood pressure may occur; rise slowly and avoid driving if affected.\n• Interactions: Screen erectile-dysfunction medicines and other blood-pressure-lowering drugs before use.\n• Adherence: Skip a missed dose if the next is near; never double up or stop independently. Report severe headache, blurred vision or troublesome dizziness.\n• Storage: Store at room temperature, protected from moisture.\n\nPatient understood.",
     "checklist": [
       "**Purpose:** Explain regular angina prevention and the separately prescribed rescue treatment; confirm whether the product is immediate or controlled release.",
@@ -2184,7 +2187,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=216",
     "checklistPage": 216,
@@ -2194,7 +2197,7 @@
   {
     "id": "kkm-65",
     "title": "Ivabradine",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Ivabradine:\n\n• Administration: Take the prescribed morning and evening doses with food; do not change or stop the regimen independently.\n• Pulse and follow-up: Attend heart-rate and clinical reviews; report a very slow pulse, marked dizziness, faintness or new palpitations.\n• Visual effects: Blurred vision may occur; take care with driving or machinery if vision is affected.\n• Other effects: Headache and dizziness are possible, particularly early in treatment.\n• Medication check: Review all co-medications before starting new medicines because interacting drugs can increase bradycardia or rhythm problems.\n• Storage: Store below 30°C.\n\nPatient understood.",
     "checklist": [
       "**Administration:** Take the prescribed morning and evening doses with food; do not change or stop the regimen independently.",
@@ -2211,7 +2214,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=218",
     "checklistPage": 218,
@@ -2274,7 +2277,7 @@
   {
     "id": "kkm-68",
     "title": "Lamotrigine",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Lamotrigine:\n\n• Regimen: Take at consistent times with or without food; follow the prescribed gradual titration and do not increase it independently.\n• Rash: A new rash requires prompt medical assessment, especially with fever, mouth sores or blistering; do not simply treat it as a minor skin problem.\n• Interactions: Valproate raises lamotrigine levels; carbamazepine, phenytoin, phenobarbitone and oestrogen-containing contraceptives lower them. Tell the prescriber before starting or stopping these.\n• Sun and warning signs: Avoid excessive sun or UV light. Report fever, sore throat, unusual bleeding or facial swelling.\n• Main adverse effects: Sleepiness, dizziness, headache, nausea/vomiting, tremor and irritability may occur.\n• Alertness: Avoid alcohol and do not drive or use machinery when sleepy or dizzy.\n• Interrupted treatment: Do not double a missed dose or restart after a prolonged gap without checking with the prescriber; restarting may require titration.\n• Storage: No special storage conditions; store as the product label directs.\n\nPatient understood.",
     "checklist": [
       "**Regimen:** Take at consistent times with or without food; follow the prescribed gradual titration and do not increase it independently.",
@@ -2293,7 +2296,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=225",
     "checklistPage": 225,
@@ -2303,7 +2306,7 @@
   {
     "id": "kkm-69",
     "title": "Lanthanum Carbonate",
-    "category": "Other medicines",
+    "category": "Kidney & bone",
     "text": "Counselled on Lanthanum Carbonate:\n\n• With meals: Take during or immediately after meals/snacks so the phosphate binder acts on food.\n• Chew thoroughly: Completely chew or crush the tablet before swallowing; never swallow a whole intact tablet. Consider complete crushing if dentition is poor.\n• Missed meal dose: Omit a forgotten dose and take the next with the next meal; do not take an extra dose away from food.\n• GI effects: Nausea, vomiting, abdominal discomfort, constipation, indigestion and metallic taste may occur.\n• Review: Report severe or persistent abdominal symptoms and attend phosphate/renal-clinic follow-up; correct chewing reduces serious GI risk.\n• Storage: Store at room temperature in a dry place, protected from moisture, out of children’s reach.\n\nPatient understood.",
     "checklist": [
       "**With meals:** Take during or immediately after meals/snacks so the phosphate binder acts on food.",
@@ -2320,7 +2323,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Kidney & bone"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=227",
     "checklistPage": 227,
@@ -2386,7 +2389,7 @@
   {
     "id": "kkm-72",
     "title": "Lithium",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Lithium:\n\n• Consistent dosing: Take at the same times each day with water; keep blood-level, renal and thyroid monitoring appointments.\n• Fluid and salt: Maintain a consistent salt and caffeine intake and adequate hydration appropriate to the care plan; dehydration and sudden dietary changes can alter lithium levels.\n• Common effects: Thirst, increased urination, mild hand tremor, nausea, metallic taste, weight gain and tiredness may occur; discuss persistent symptoms.\n• Toxicity warning: Worsening coarse tremor, vomiting/diarrhoea, unsteadiness, confusion, slurred speech or unusual drowsiness need urgent assessment.\n• Illness: Contact the care team during fever, poor intake or prolonged diarrhoea; do not self-adjust or compensate with extra lithium.\n• Interactions: Tell every prescriber you take lithium. Avoid NSAIDs, diuretics, ACE inhibitors, SGLT2 inhibitors and sodium-containing antacids unless advised; never double missed doses and attend reviews.\n• Surgery: Tell the prescriber before any surgery; lithium is usually withheld 24 hours before minor and up to 72 hours before major surgery.\n• Storage: Store below 30°C.\n\nPatient understood.",
     "checklist": [
       "**Consistent dosing:** Take at the same times each day with water; keep blood-level, renal and thyroid monitoring appointments.",
@@ -2405,7 +2408,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=234",
     "checklistPage": 234,
@@ -2415,7 +2418,7 @@
   {
     "id": "kkm-extra-5",
     "title": "Loop Diuretics",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Loop Diuretics:\n\n• Timing: Take at the prescribed daytime times to reduce night-time urination; explain the expected increase in urine output.\n• Weight and fluid: Follow the agreed daily weight, salt and fluid plan and report increasing swelling or breathlessness.\n• Dose adjustment: Self-adjust only if a clinician has supplied a written individual plan; worsening symptoms or poor response require review.\n• Adverse effects: Dizziness/low blood pressure, dehydration, low sodium/potassium/magnesium and gout can occur.\n• Warning signs: Seek advice for faintness, marked thirst, weakness, cramps, palpitations or reduced urine; illness with vomiting/diarrhoea may need prompt review.\n• Monitoring and interactions: Keep kidney-function/electrolyte tests and check before taking NSAIDs or other non-prescription medicines.\n\nPatient understood.",
     "checklist": [
       "**Timing:** Take at the prescribed daytime times to reduce night-time urination; explain the expected increase in urine output.",
@@ -2434,7 +2437,10 @@
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=237",
     "checklistPage": 237,
     "briefText": "Counselled on Loop Diuretics: indication, prescribed regimen, administration, adherence, relevant precautions, adverse effects and their management, and storage. Patient understood.",
-    "visibility": "shared"
+    "visibility": "shared",
+    "tags": [
+      "Cardiovascular"
+    ]
   },
   {
     "id": "kkm-73",
@@ -2525,7 +2531,7 @@
   {
     "id": "kkm-75",
     "title": "Methotrexate",
-    "category": "Other medicines",
+    "category": "Immunosuppressants",
     "text": "Counselled on Methotrexate:\n\n• Confirm indication first: The source covers rheumatoid arthritis, ectopic pregnancy and gestational trophoblastic disease. Their doses, schedules, folate advice and follow-up differ; use the specific specialist plan.\n• Weekly regimens: For low-dose rheumatoid-arthritis treatment, confirm the single agreed day each week; never take the weekly dose daily. Follow the separately prescribed folic-acid schedule.\n• Ectopic/oncology regimens: Follow the specialist injection/course and follow-up plan. Do not apply routine weekly-arthritis or folate instructions to these protocols.\n• Common effects: Nausea, vomiting, diarrhoea, fatigue, dizziness and abdominal discomfort may occur.\n• Urgent toxicity signs: Fever/infection, mouth ulcers, jaundice, dark urine, unusual bleeding or severe abdominal pain require prompt assessment.\n• Ectopic pregnancy red flags: Heavy vaginal bleeding, severe abdominal or shoulder-tip pain, fainting or marked light-headedness require emergency assessment for possible rupture.\n• Precautions: Review pregnancy prevention, breastfeeding, alcohol, interactions and vaccination plans with the specialist; use the indication-specific contraception and folate instructions.\n• Interactions and handling: NSAIDs and aspirin can increase methotrexate toxicity; check before use, and avoid trimethoprim/co-trimoxazole. Avoid alcohol and excess caffeine; keep well hydrated. Do not split tablets; handle as an anticancer medicine.\n• Monitoring and storage: Keep the scheduled blood/clinical follow-up. Store tablets in the original pack away from moisture; injections require the product-specific storage and handling process.\n\nPatient understood.",
     "checklist": [
       "**Confirm indication first:** The source covers rheumatoid arthritis, ectopic pregnancy and gestational trophoblastic disease. Their doses, schedules, folate advice and follow-up differ; use the specific specialist plan.",
@@ -2545,7 +2551,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Immunosuppressants"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=252",
     "checklistPage": 252,
@@ -2555,7 +2561,7 @@
   {
     "id": "kkm-76",
     "title": "Methoxy Polyethylene-glycol Epoetin Beta",
-    "category": "Other medicines",
+    "category": "Blood & anaemia",
     "text": "Counselled on Methoxy Polyethylene-glycol Epoetin Beta:\n\n• Purpose and schedule: Explain treatment for anaemia and confirm the prescribed dose, route and interval; do not substitute another epoetin schedule.\n• Inspect and prepare: Check the syringe solution is clear and particle-free; allow it to reach room temperature naturally and wash hands.\n• Injection: Demonstrate assembly of the supplied needle/safety device, the trained subcutaneous site, cleaning and injection technique; avoid premature activation of the safety clip.\n• Complete dose: Push the plunger fully, withdraw as instructed and activate the needle guard; discard into a sharps container.\n• Main adverse effects: Headache, increased blood pressure and injection-site discomfort or irritation.\n• Monitoring: Keep haemoglobin and blood-pressure checks; adhere to antihypertensives and dietary advice. Report persistent headache, worsening symptoms or poor treatment response.\n• Cold chain: Transport in a cool box with ice packs and go straight home. Refrigerate at 2–8°C away from the door and vegetable tray, protect from light and do not freeze. If left out of the fridge, use within 30 days.\n\nPatient understood and able to demonstrate the technique.",
     "checklist": [
       "**Purpose and schedule:** Explain treatment for anaemia and confirm the prescribed dose, route and interval; do not substitute another epoetin schedule.",
@@ -2573,7 +2579,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Blood & anaemia"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=255",
     "checklistPage": 255,
@@ -2583,7 +2589,7 @@
   {
     "id": "kkm-extra-6",
     "title": "Methylphenidate",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Methylphenidate:\n\n• Formulation: Confirm immediate release, Ritalin LA or Concerta; release forms have different administration instructions and cannot be interchanged casually.\n• Timing: Use the prescribed morning/lunchtime schedule; avoid late doses that worsen insomnia. Take consistently with respect to food.\n• Ritalin LA: Swallow whole, or open only as instructed and sprinkle onto appropriate soft food; swallow immediately without chewing the beads.\n• Concerta: Swallow whole; do not split, crush or chew. An empty tablet shell in stool can be normal.\n• Common effects: Reduced appetite, abdominal upset, headache, dry mouth, irritability, nervousness and insomnia; support nutritious meals and report troublesome effects.\n• Monitoring: Attend blood-pressure, pulse, weight/growth and symptom reviews; report palpitations or marked mood changes and do not change doses independently.\n• Storage: Store below 30°C in the original, tightly closed package, out of children’s reach.\n\nPatient understood.",
     "checklist": [
       "**Formulation:** Confirm immediate release, Ritalin LA or Concerta; release forms have different administration instructions and cannot be interchanged casually.",
@@ -2603,7 +2609,10 @@
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=259",
     "checklistPage": 259,
     "briefText": "Counselled on Methylphenidate: indication, prescribed regimen, administration, adherence, relevant precautions, adverse effects and their management, and storage. Patient understood.",
-    "visibility": "shared"
+    "visibility": "shared",
+    "tags": [
+      "Mental health & neurology"
+    ]
   },
   {
     "id": "kkm-extra-7",
@@ -2658,7 +2667,7 @@
   {
     "id": "kkm-78",
     "title": "Mirtazapine",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Mirtazapine:\n\n• Administration: Take once daily, usually at bedtime, as prescribed; swallow ordinary tablets with fluid.\n• Orodispersible tablet: Handle with dry hands, peel the foil rather than pushing the tablet through, and place on the tongue to dissolve.\n• Time to benefit: Improvement may take several weeks; do not stop or change the dose without a supervised treatment review.\n• Main effects: Sleepiness, dizziness, increased appetite/weight gain, dry mouth and constipation are common counselling points.\n• Self-care: Avoid alcohol and driving if sedated; discuss activity, balanced diet, fibre and fluid measures for weight/constipation within the care plan.\n• Mood warning: Worsening depression, suicidal thoughts or unusual behavioural changes require prompt help, particularly early in treatment.\n• Storage: Store below 30°C, protected from light and moisture.\n\nPatient understood.",
     "checklist": [
       "**Administration:** Take once daily, usually at bedtime, as prescribed; swallow ordinary tablets with fluid.",
@@ -2676,7 +2685,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=267",
     "checklistPage": 267,
@@ -2739,7 +2748,7 @@
   {
     "id": "kkm-81",
     "title": "Mycophenolate Mofetil/Mycophenolate Sodium",
-    "category": "Other medicines",
+    "category": "Immunosuppressants",
     "text": "Counselled on Mycophenolate Mofetil/Mycophenolate Sodium:\n\n• Consistent regimen: Confirm the exact formulation and prescribed schedule, usually twice daily; take consistently in relation to food.\n• Swallow whole: Do not open, cut, crush or chew capsules/tablets; do not switch mofetil and sodium products independently.\n• GI effects: Heartburn, nausea, vomiting and diarrhoea may occur. Report persistent symptoms; dose splitting or formulation changes require the prescriber.\n• Infection/bleeding warning: Fever, sore throat, urinary symptoms, unusual bruising, black stools or blood in vomit/urine need prompt assessment.\n• Monitoring: Attend regular blood-count and transplant/specialist reviews; wash hands and avoid close contact with people with active infection.\n• Sun protection: Use high-protection sunscreen and protective clothing to reduce skin-cancer risk.\n• Pregnancy and medicines: Review pregnancy prevention and all new medicines with the specialist team; never double a missed dose or stop independently.\n• Storage: Store at room temperature in the original package. Keep tablets/capsules in the blister, even in a pillbox, and take immediately after removing.\n\nPatient understood.",
     "checklist": [
       "**Consistent regimen:** Confirm the exact formulation and prescribed schedule, usually twice daily; take consistently in relation to food.",
@@ -2758,7 +2767,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Immunosuppressants"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=274",
     "checklistPage": 274,
@@ -2913,7 +2922,7 @@
   {
     "id": "kkm-84",
     "title": "Nifedipine",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Nifedipine:\n\n• Formulation and schedule: Confirm immediate or modified release and follow the exact prescription; swallow with water and check before altering the tablet.\n• Interaction: Avoid grapefruit juice and obtain an interaction review before taking new medicines.\n• Main effects: Ankle swelling, flushing, headache, dizziness, palpitations and GI upset may occur.\n• Low blood pressure: Rise slowly and seek review for troublesome dizziness or fainting.\n• Cardiac warning: New/worsening chest pain, breathlessness or marked swelling requires prompt assessment; do not stop or adjust independently.\n• Storage: Store at room temperature, not above 30°C.\n\nPatient understood.",
     "checklist": [
       "**Formulation and schedule:** Confirm immediate or modified release and follow the exact prescription; swallow with water and check before altering the tablet.",
@@ -2930,7 +2939,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=282",
     "checklistPage": 282,
@@ -2940,7 +2949,7 @@
   {
     "id": "kkm-85",
     "title": "Non-steroidal Anti-inflammatory Drugs (NSAIDs) / COX-2 Inhibitors",
-    "category": "Other medicines",
+    "category": "Pain relief",
     "text": "Counselled on Non-steroidal Anti-inflammatory Drugs (NSAIDs) / COX-2 Inhibitors:\n\n• Regimen: Use the prescribed dose for the shortest advised duration; check other painkillers to avoid duplicate NSAIDs.\n• Food and formulation: Take with food if directed to reduce stomach upset. Swallow delayed/extended-release tablets whole; tube administration needs product-specific review.\n• GI warning: Stomach pain, indigestion and nausea may occur; black stools, vomiting blood or severe abdominal pain need urgent care.\n• Kidney and fluid: NSAIDs can impair kidney function and cause fluid retention; report reduced urine, swelling or dehydration and follow any renal monitoring plan.\n• Heart, asthma and pregnancy: Disclose heart disease, high blood pressure, kidney disease, previous ulcer/bleeding, asthma or NSAID-related wheeze. Avoid in pregnancy unless absolutely necessary and never in the third trimester.\n• Interactions: Explained the need for interaction review of anticoagulants, antiplatelets, diuretics and other medicines; do not assume a COX-2 inhibitor removes all GI or cardiovascular risk.\n• Storage: Store at room temperature away from sunlight and humidity, out of children’s reach.\n\nPatient understood.",
     "checklist": [
       "**Regimen:** Use the prescribed dose for the shortest advised duration; check other painkillers to avoid duplicate NSAIDs.",
@@ -2958,7 +2967,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Pain relief"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=284",
     "checklistPage": 284,
@@ -3052,7 +3061,7 @@
   {
     "id": "kkm-89",
     "title": "Opioids, Short Acting Strong",
-    "category": "Other medicines",
+    "category": "Pain relief",
     "text": "Counselled on Opioids, Short Acting Strong:\n\n• Regimen: Confirm the exact opioid, strength, formulation and prescribed schedule; do not exceed doses or share medicines.\n• Administration: Measure liquids with an oral syringe; swallow capsules as instructed. Confirm any prescribed breakthrough-pain plan and record additional doses.\n• Constipation: Common and often persistent; take the prescribed laxative plan regularly and use appropriate fluid, fibre and activity measures.\n• Other effects: Nausea, vomiting, drowsiness, dizziness and dry mouth may occur. Report persistent vomiting, confusion or troublesome sedation.\n• Overdose warning: Slow/difficult breathing, inability to wake or collapse is an emergency. Avoid alcohol and sedatives unless specifically managed by the prescriber.\n• Driving and storage: Do not drive when impaired; store securely away from children and other people, and arrange safe disposal.\n• Follow-up: Discuss uncontrolled pain or frequent rescue doses; do not independently escalate, abruptly stop or double missed doses.\n\nPatient understood.",
     "checklist": [
       "**Regimen:** Confirm the exact opioid, strength, formulation and prescribed schedule; do not exceed doses or share medicines.",
@@ -3070,7 +3079,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Pain relief"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=293",
     "checklistPage": 293,
@@ -3080,7 +3089,7 @@
   {
     "id": "kkm-90",
     "title": "Opioids, Sustained-Release Strong",
-    "category": "Other medicines",
+    "category": "Pain relief",
     "text": "Counselled on Opioids, Sustained-Release Strong:\n\n• Regimen: Confirm the exact opioid, strength, formulation and prescribed schedule; do not exceed doses or share medicines.\n• Administration: Swallow sustained-release tablets whole; do not crush, chew or dissolve because rapid dose release can cause overdose.\n• Constipation: Common and often persistent; take the prescribed laxative plan regularly and use appropriate fluid, fibre and activity measures.\n• Other effects: Nausea, vomiting, drowsiness, dizziness and dry mouth may occur. Report persistent vomiting, confusion or troublesome sedation.\n• Overdose warning: Slow/difficult breathing, inability to wake or collapse is an emergency. Avoid alcohol and sedatives unless specifically managed by the prescriber.\n• Driving and storage: Do not drive when impaired; store securely away from children and other people, and arrange safe disposal.\n• Follow-up: Discuss uncontrolled pain or frequent rescue doses; do not independently escalate, abruptly stop or double missed doses.\n\nPatient understood.",
     "checklist": [
       "**Regimen:** Confirm the exact opioid, strength, formulation and prescribed schedule; do not exceed doses or share medicines.",
@@ -3098,7 +3107,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Pain relief"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=297",
     "checklistPage": 297,
@@ -3108,7 +3117,7 @@
   {
     "id": "kkm-91",
     "title": "Opioids, Weak",
-    "category": "Other medicines",
+    "category": "Pain relief",
     "text": "Counselled on Opioids, Weak:\n\n• Regimen: Confirm the exact opioid, strength, formulation and prescribed schedule; do not exceed doses or share medicines.\n• Administration: Tramadol and dihydrocodeine have different food/formulation instructions; check the actual product before opening or crushing it.\n• Constipation: Common and often persistent; take the prescribed laxative plan regularly and use appropriate fluid, fibre and activity measures.\n• Other effects: Nausea, vomiting, drowsiness, dizziness and dry mouth may occur. Report persistent vomiting, confusion or troublesome sedation.\n• Overdose warning: Slow/difficult breathing, inability to wake or collapse is an emergency. Avoid alcohol and sedatives unless specifically managed by the prescriber.\n• Driving and storage: Do not drive when impaired; store securely away from children and other people, and arrange safe disposal.\n• Follow-up: Discuss uncontrolled pain or frequent rescue doses; do not independently escalate, abruptly stop or double missed doses.\n• Tramadol caution: Check antidepressants and seizure history; combinations can increase seizure and serotonin-toxicity risks.\n\nPatient understood.",
     "checklist": [
       "**Regimen:** Confirm the exact opioid, strength, formulation and prescribed schedule; do not exceed doses or share medicines.",
@@ -3127,7 +3136,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Pain relief"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=300",
     "checklistPage": 300,
@@ -3167,7 +3176,7 @@
   {
     "id": "kkm-92",
     "title": "Paracetamol",
-    "category": "Other medicines",
+    "category": "Pain relief",
     "text": "Counselled on Paracetamol:\n\n• Regimen: Confirm the prescribed dose, interval, age/weight and daily limit appropriate to this patient; may be taken with or without food.\n• Avoid duplication: Check cold/flu and combination pain medicines for additional paracetamol; total all products together.\n• Liver risk: Excess dosing can cause serious liver injury; suspected overdose needs urgent assessment even if the person initially feels well.\n• Allergy/skin warning: Rash with blistering, mucosal sores, swelling or breathing difficulty requires prompt medical help.\n• Missed dose: Do not double; resume only within the prescribed timing and daily limit. Keep the medicine securely away from children.\n• Storage: Store below 30°C in a dry place.\n\nPatient understood.",
     "checklist": [
       "**Regimen:** Confirm the prescribed dose, interval, age/weight and daily limit appropriate to this patient; may be taken with or without food.",
@@ -3184,7 +3193,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Pain relief"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=303",
     "checklistPage": 303,
@@ -3310,7 +3319,7 @@
   {
     "id": "kkm-95",
     "title": "Ranolazine",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Ranolazine:\n\n• Purpose and schedule: Explain regular angina treatment and the separately prescribed rescue plan; follow the exact dose schedule.\n• Swallow whole: Do not crush, break or chew; may be taken with or without food.\n• Main effects: Dizziness, headache, constipation, nausea/vomiting, fatigue or weakness may occur, especially in the first weeks.\n• Missed dose: Skip if the next dose is too near according to the prescribed plan; never double.\n• Review and interactions: Report troublesome symptoms, palpitations or faintness and obtain an interaction review before taking new medicines.\n• Storage: Store below 30°C.\n\nPatient understood.",
     "checklist": [
       "**Purpose and schedule:** Explain regular angina treatment and the separately prescribed rescue plan; follow the exact dose schedule.",
@@ -3327,7 +3336,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=309",
     "checklistPage": 309,
@@ -3337,7 +3346,7 @@
   {
     "id": "kkm-96",
     "title": "Renin-angiotensin aldosterone system inhibitor (RAASi)",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Renin-angiotensin aldosterone system inhibitor (RAASi):\n\n• Identify class: Confirm ACE inhibitor, ARB or ARNI and the exact prescribed schedule; food and feeding-tube instructions depend on the product.\n• Blood pressure: Dizziness or low blood pressure can occur; rise slowly and seek advice for faintness or persistent symptoms.\n• Potassium and kidneys: Keep kidney-function and potassium blood tests; check before using potassium supplements, salt substitutes or NSAIDs.\n• ACE-inhibitor cough: Report a persistent dry cough; the clinician may consider an alternative rather than the patient stopping treatment.\n• Angioedema emergency: Facial, lip or tongue swelling or breathing difficulty needs immediate care; do not take another dose pending assessment.\n• Adherence and special situations: Do not double missed doses; seek treatment review for pregnancy, dehydration/illness or medication changes.\n• Storage: Store at room temperature.\n\nPatient understood.",
     "checklist": [
       "**Identify class:** Confirm ACE inhibitor, ARB or ARNI and the exact prescribed schedule; food and feeding-tube instructions depend on the product.",
@@ -3355,7 +3364,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=311",
     "checklistPage": 311,
@@ -3551,7 +3560,7 @@
   {
     "id": "kkm-102",
     "title": "Selective Norepinephrine Reuptake Inhibitor (SNRI)",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Selective Norepinephrine Reuptake Inhibitor (SNRI):\n\n• Purpose and adherence: explain the prescribed SNRI and expected gradual benefit; take regularly and do not stop suddenly.\n• Administration: follow the specific formulation instructions; food can reduce nausea. Do not crush a modified-release product unless its leaflet explicitly permits it.\n• Common effects: nausea, dry mouth, constipation, sweating, headache, dizziness and sleep disturbance; sexual dysfunction may also occur.\n• Blood pressure: venlafaxine and desvenlafaxine can raise blood pressure; attend monitoring and report persistent headache or palpitations.\n• Alertness: avoid alcohol and driving if sleepy or dizzy; seek treatment review for troublesome insomnia, agitation or sedation.\n• Urgent review: new suicidal thoughts, severe agitation, or fever with confusion, tremor and muscle stiffness require prompt assessment.\n• Interactions and follow-up: check serotonergic medicines, MAOIs and other interacting drugs; attend response and tolerability reviews.\n• Storage: Store below 30°C, protected from light and moisture.\n\nPatient understood.",
     "checklist": [
       "**Purpose and adherence:** explain the prescribed SNRI and expected gradual benefit; take regularly and do not stop suddenly.",
@@ -3570,7 +3579,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=327",
     "checklistPage": 327,
@@ -3580,7 +3589,7 @@
   {
     "id": "kkm-103",
     "title": "Selective Serotonin Reuptake Inhibitors (SSRIs) / Multimodal Serotonin Modulator",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Selective Serotonin Reuptake Inhibitors (SSRIs) / Multimodal Serotonin Modulator:\n\n• Purpose and adherence: explain the specific SSRI or vortioxetine, its prescribed schedule and gradual onset; avoid sudden withdrawal.\n• Administration: take consistently; food may help nausea. Confirm medicine-specific timing if insomnia or sedation occurs.\n• Common effects: nausea, diarrhoea, headache, dizziness, sleep disturbance and sexual dysfunction; discuss persistent or troublesome effects.\n• Self-care: use appropriate fluid/fibre measures for constipation and a healthy diet/activity plan if weight gain occurs.\n• Alertness: avoid alcohol and driving or hazardous work if sedated or dizzy.\n• Urgent review: new suicidal thoughts, marked agitation, or fever with confusion, tremor and muscle rigidity need urgent assessment.\n• Interactions: review other serotonergic drugs and MAOIs; check NSAIDs, antiplatelets and anticoagulants because bleeding risk may increase.\n• Follow-up: reassess adherence, response and tolerability; agree a supervised taper if treatment is to be stopped.\n• Storage: Store below 30°C.\n\nPatient understood.",
     "checklist": [
       "**Purpose and adherence:** explain the specific SSRI or vortioxetine, its prescribed schedule and gradual onset; avoid sudden withdrawal.",
@@ -3600,7 +3609,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=332",
     "checklistPage": 332,
@@ -3610,7 +3619,7 @@
   {
     "id": "kkm-104",
     "title": "Sevelamer",
-    "category": "Other medicines",
+    "category": "Kidney & bone",
     "text": "Counselled on Sevelamer:\n\n• Purpose: sevelamer binds phosphate from food; match the prescribed tablets to meals.\n• Administration: swallow tablets whole with meals; do not crush, chew or break them.\n• Missed meal dose: skip it and resume with the next meal; do not double the dose.\n• Common effects: constipation, abdominal discomfort and flatulence. Report constipation early, especially if worsening.\n• Urgent review: difficulty swallowing, severe abdominal pain, persistent vomiting or inability to pass stool may indicate obstruction or another serious gastrointestinal problem.\n• Interactions: separate interacting oral medicines according to their instructions; ciprofloxacin is taken at least 2 hours before or 6 hours after sevelamer.\n• Monitoring and storage: attend phosphate and other blood-test reviews; keep tablets dry at room temperature and out of children’s reach.\n\nPatient understood.",
     "checklist": [
       "**Purpose:** sevelamer binds phosphate from food; match the prescribed tablets to meals.",
@@ -3628,7 +3637,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Kidney & bone"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=338",
     "checklistPage": 338,
@@ -3638,7 +3647,7 @@
   {
     "id": "kkm-106",
     "title": "Sodium Valproate",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Sodium Valproate:\n\n• Purpose and adherence: confirm the indication and prescribed schedule. Do not stop abruptly, particularly when used for epilepsy.\n• Formulation: swallow enteric-coated or controlled-release tablets whole; do not crush or chew. Keep moisture-sensitive tablets in their packaging until use.\n• Common effects: nausea, abdominal discomfort, weight gain, tremor, drowsiness and dizziness; food may reduce stomach upset.\n• Pregnancy risk: discuss major fetal risks and the need for specialist review and effective pregnancy prevention where applicable. Report planned or suspected pregnancy promptly; do not stop treatment independently.\n• Urgent review: jaundice, severe abdominal pain, persistent vomiting, unusual bruising/bleeding or profound lethargy may signal serious toxicity.\n• Monitoring: attend liver-function, blood-count and other prescribed monitoring; report changes in seizure control or mood.\n• Safety: avoid driving if drowsy or dizzy; keep tablets dry and out of children’s reach.\n\nPatient understood.",
     "checklist": [
       "**Purpose and adherence:** confirm the indication and prescribed schedule. Do not stop abruptly, particularly when used for epilepsy.",
@@ -3656,7 +3665,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=344",
     "checklistPage": 344,
@@ -3695,7 +3704,7 @@
   {
     "id": "kkm-107",
     "title": "Spironolactone",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Spironolactone:\n\n• Purpose and regimen: explain its potassium-sparing action and take consistently in relation to food.\n• Potassium warning: avoid potassium supplements and potassium-containing salt substitutes unless specifically prescribed.\n• Adverse effects: breast enlargement/tenderness, menstrual changes, dizziness and stomach upset may occur; report troublesome symptoms.\n• Urgent review: muscle weakness, palpitations or fainting can indicate high potassium or another serious problem.\n• Interactions: check ACE inhibitors/ARBs, other potassium-sparing drugs, NSAIDs and supplements before adding them.\n• Monitoring: attend potassium, kidney-function and blood-pressure checks, especially after starting or changing treatment.\n• Pregnancy and storage: seek prompt treatment review for planned/suspected pregnancy; store according to the product label, away from children.\n\nPatient understood.",
     "checklist": [
       "**Purpose and regimen:** explain its potassium-sparing action and take consistently in relation to food.",
@@ -3713,7 +3722,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=348",
     "checklistPage": 348,
@@ -3723,7 +3732,7 @@
   {
     "id": "kkm-108",
     "title": "Statin",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Statin:\n\n• Purpose and adherence: explain cholesterol lowering and cardiovascular protection; continue even when no symptoms are felt.\n• Timing: simvastatin is taken in the evening; atorvastatin and rosuvastatin can be taken at a consistent convenient time.\n• Common effects: stomach discomfort, constipation, diarrhoea or nausea may occur.\n• Muscle warning: report unexplained muscle pain, tenderness or weakness; severe symptoms or dark urine need urgent assessment.\n• Liver warning: report jaundice, unusual fatigue or dark urine; attend liver tests when requested.\n• Interactions: check new medicines, especially certain antibiotics/antifungals and fibrates. Grapefruit precautions depend on the statin; avoid with simvastatin.\n• Pregnancy: contact the prescriber about pregnancy planning or suspected pregnancy; review treatment promptly.\n• Storage: keep at room temperature and follow the pack instructions.\n\nPatient understood.",
     "checklist": [
       "**Purpose and adherence:** explain cholesterol lowering and cardiovascular protection; continue even when no symptoms are felt.",
@@ -3742,7 +3751,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=352",
     "checklistPage": 352,
@@ -3809,7 +3818,7 @@
   {
     "id": "kkm-110",
     "title": "Tacrolimus",
-    "category": "Other medicines",
+    "category": "Immunosuppressants",
     "text": "Counselled on Tacrolimus:\n\n• Identify formulation: immediate-release and prolonged-release tacrolimus have different schedules; do not interchange products without specialist instructions.\n• Administration: swallow capsules whole, at the same time in relation to meals; follow the prescribed empty-stomach instructions.\n• Blood sampling: on a trough-level monitoring day, take the scheduled dose after the blood sample, as instructed by the transplant team.\n• Common effects: tremor and raised blood pressure or glucose can occur; kidney injury and electrolyte changes need laboratory monitoring.\n• Infection warning: fever, chills or flu-like symptoms require prompt clinical advice; do not stop immunosuppression independently.\n• Interactions: check every new medicine, supplement and herbal product; avoid grapefruit and follow specialist advice on vaccines.\n• Skin protection: minimise UV exposure, use protective clothing and suitable broad-spectrum sunscreen.\n• Storage and missed doses: keep in original packaging and follow brand-specific in-use expiry and missed-dose instructions; contact the team if uncertain.\n\nPatient understood.",
     "checklist": [
       "**Identify formulation:** immediate-release and prolonged-release tacrolimus have different schedules; do not interchange products without specialist instructions.",
@@ -3828,7 +3837,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Immunosuppressants"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=357",
     "checklistPage": 357,
@@ -3980,7 +3989,7 @@
   {
     "id": "kkm-115",
     "title": "Ticagrelor",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Ticagrelor:\n\n• Purpose and adherence: explain prevention of arterial clots and follow the prescribed twice-daily schedule; do not stop independently.\n• Administration: take with or without food. If a dose is missed, skip it and take the next scheduled dose; do not double.\n• Main effects: bleeding and breathlessness are important; discuss easy bruising, gum/nose bleeding and when to report them.\n• Urgent review: persistent/heavy bleeding, black stools, vomiting blood, severe new breathlessness or fainting require assessment.\n• Interactions: check anticoagulants, NSAIDs and strong CYP3A4 inhibitors such as clarithromycin or certain azole antifungals.\n• Procedures: Explained the need to disclose ticagrelor before medical or dental procedures; any interruption must be planned by the treating team.\n• Monitoring and storage: report gout symptoms or troublesome dizziness; store below 30°C, away from children.\n\nPatient understood.",
     "checklist": [
       "**Purpose and adherence:** explain prevention of arterial clots and follow the prescribed twice-daily schedule; do not stop independently.",
@@ -3998,7 +4007,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=369",
     "checklistPage": 369,
@@ -4008,7 +4017,7 @@
   {
     "id": "kkm-116",
     "title": "Ticlopidine",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Ticlopidine:\n\n• Purpose and adherence: take ticlopidine with food as prescribed; do not stop or alter the dose independently.\n• Blood monitoring: attend scheduled blood-count monitoring because serious blood disorders can occur.\n• Infection warning: fever, chills, sore throat or other signs of infection require prompt medical assessment.\n• Bleeding warning: unusual bruising, prolonged bleeding, black stools or marked fatigue/breathlessness need review.\n• Liver warning: report yellow eyes/skin, dark urine or pale stools.\n• Procedures/interactions: disclose treatment before surgery or dental work; check NSAIDs, anticoagulants and other antiplatelets.\n• Storage: keep dry below 30°C and protect from light and children.\n\nPatient understood.",
     "checklist": [
       "**Purpose and adherence:** take ticlopidine with food as prescribed; do not stop or alter the dose independently.",
@@ -4026,7 +4035,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=371",
     "checklistPage": 371,
@@ -4064,7 +4073,7 @@
   {
     "id": "kkm-118",
     "title": "Trihexyphenidyl (benzhexol)",
-    "category": "Other medicines",
+    "category": "Mental health & neurology",
     "text": "Counselled on Trihexyphenidyl (benzhexol):\n\n• Purpose: explain treatment of parkinsonism or medicine-induced movement symptoms; it is not a treatment for tardive dyskinesia.\n• Administration: take as prescribed; timing with meals may be adjusted for dry mouth or stomach upset.\n• Anticholinergic effects: dry mouth, constipation, blurred vision and urinary difficulty can occur; discuss appropriate mouth care and constipation measures.\n• Urgent review: eye pain or sudden vision changes, inability to pass urine, severe confusion or hallucinations need prompt assessment.\n• Heat warning: reduced sweating can lead to overheating; report unexplained fever or difficulty tolerating heat.\n• Alertness: dizziness, memory problems or confusion can affect driving and increase falls risk.\n• Monitoring and storage: review glaucoma, urinary obstruction and interacting medicines; keep below 30°C and out of children’s reach.\n\nPatient understood.",
     "checklist": [
       "**Purpose:** explain treatment of parkinsonism or medicine-induced movement symptoms; it is not a treatment for tardive dyskinesia.",
@@ -4082,7 +4091,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Mental health & neurology"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=375",
     "checklistPage": 375,
@@ -4092,7 +4101,7 @@
   {
     "id": "kkm-119",
     "title": "Trimetazidine/Trimetazidine Modified Release (MR)",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Trimetazidine/Trimetazidine Modified Release (MR):\n\n• Purpose: trimetazidine helps prevent angina episodes; explain the patient’s separate plan for an acute chest-pain attack.\n• Administration: take with food at the prescribed times; swallow modified-release tablets whole without splitting or crushing.\n• Common effects: nausea, abdominal discomfort, diarrhoea, headache, dizziness or drowsiness may occur.\n• Movement warning: report new tremor, stiffness, slowed movement or worsening walking balance promptly.\n• Safety: avoid driving or machinery if drowsy or dizzy.\n• Review: older adults and people with kidney impairment may need closer monitoring; do not change the dose independently.\n• Storage: keep below 30°C and out of children’s reach.\n\nPatient understood.",
     "checklist": [
       "**Purpose:** trimetazidine helps prevent angina episodes; explain the patient’s separate plan for an acute chest-pain attack.",
@@ -4110,7 +4119,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=377",
     "checklistPage": 377,
@@ -4271,7 +4280,7 @@
   {
     "id": "kkm-120",
     "title": "Verapamil",
-    "category": "Other medicines",
+    "category": "Cardiovascular",
     "text": "Counselled on Verapamil:\n\n• Purpose and regimen: explain the prescribed use for blood pressure, angina or heart rhythm and the specific formulation.\n• Administration: follow food and modified-release instructions; do not crush a modified-release tablet without checking.\n• Common effects: constipation, dizziness, headache, flushing and ankle swelling may occur.\n• Slow pulse/low pressure: fainting, marked dizziness, unusually slow heartbeat or worsening breathlessness require prompt review.\n• Interactions: avoid grapefruit and check beta-blockers, ivabradine, digoxin and other heart-rate medicines with the pharmacist.\n• Monitoring: attend blood-pressure, pulse, ECG and liver-function checks as directed.\n• Storage: protect from light below 30°C and keep away from children.\n\nPatient understood.",
     "checklist": [
       "**Purpose and regimen:** explain the prescribed use for blood pressure, angina or heart rhythm and the specific formulation.",
@@ -4289,7 +4298,7 @@
     "status": "Source-derived draft",
     "original": "",
     "tags": [
-      "Other medicines"
+      "Cardiovascular"
     ],
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=379",
     "checklistPage": 379,
