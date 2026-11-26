@@ -189,7 +189,8 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 :root{--review-bg:#3b3944;--review-line:#57536a;--review-shadow:inset 3px 0 0 var(--accent),0 12px 32px #00000059}
 [data-theme=light]{--review-bg:#ffffff;--review-line:#e6e1ea;--review-shadow:0 8px 26px #2a1f3214}
 .session-review .note,.session-review textarea,.session-review input{background:var(--field)}
-/* Linear editor: checklist, details and note in one top-to-bottom column, one type scale, and the outcome docked with Copy in a bar pinned to the bottom. */
+/* Counselling editor: one type scale; narrow screens run checklist, details and note top to bottom; wide editors put checklist and note side by side.
+   On every size the outcome options and Copy are one bar pinned to the bottom of the screen. */
 .counselling-session{--fs-body:15px;--fs-small:13px}
 @media(max-width:650px){.counselling-session{--fs-body:16px}}
 .counselling-session .counselling-point,.session-review .note,.counselling-session .session-field textarea,.counselling-session .session-field input{font-size:var(--fs-body);line-height:1.6}
@@ -215,5 +216,22 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 .session-actions .outcome-choices{display:grid;grid-template-columns:1fr 1fr}
 .session-actions .outcome-choice{min-height:36px;padding:5px 8px}
 .counselling-session .session-actions .note-meter{display:none}
+}
 .counselling-session .session-hint:not(.waiting){display:none}
+@container (min-width:760px){
+.counselling-session{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 24px;align-items:start}
+.session-points{grid-column:1;grid-row:1}
+/* Right column: details and note stay in view beside the checklist, above the bottom bar. */
+.session-review{grid-column:2;grid-row:1;position:sticky;top:14px;margin-top:0;height:calc(100vh - 220px);min-height:340px;overflow:auto;display:flex;flex-direction:column;background:var(--review-bg);border:1px solid var(--review-line);border-radius:12px;padding:16px 18px}
+.session-review .note{flex:1 1 220px;min-height:160px;resize:none}
+.session-review .session-field textarea{min-height:60px;height:60px}
+.session-review .save-personalised{margin-top:8px}
+/* Bottom bar spans both columns: outcome options on the left, count and Copy on the right. */
+.session-side>.session-actions{grid-column:1/-1;grid-row:2;grid-template-columns:minmax(0,1fr) minmax(260px,360px);grid-template-areas:"outcome count" "outcome meter" "outcome copy" "outcome hint" "next next";gap:6px 24px;align-items:center;padding:12px 16px;margin-top:16px}
+.session-actions>.session-outcome{grid-area:outcome;align-self:start}
+.session-actions>.editor-foot{grid-area:count;margin:0}
+.session-actions>.note-meter{grid-area:meter}
+.session-actions>.copy-note{grid-area:copy}
+.session-actions>.session-hint{grid-area:hint}
+.session-actions>.next-patient{grid-area:next}
 }
