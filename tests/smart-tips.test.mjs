@@ -24,3 +24,8 @@ test('tips rotate every 15 seconds, skip hidden tabs, and previous/next revisit 
 test('topic change starts a fresh navigation history with matching tips',()=>{const h=harness();h.render();h.tick();h.render({context:'Inhalers'});assert(['A','B'].includes(h.tip()));assert(h.button('Previous tip').props.disabled)});
 
 test('mobile Smart Tips start collapsed, rotate only when opened, and can collapse again',()=>{const h=harness(true);h.render();assert.equal(h.timers.size,0);const toggle=()=>h.button('Smart Tips');assert.equal(toggle().props['aria-expanded'],false);toggle().props.onClick();h.render();assert.equal(toggle().props['aria-expanded'],true);assert.equal([...h.timers.values()][0].ms,15000);toggle().props.onClick();h.render();assert.equal(toggle().props['aria-expanded'],false);assert.equal(h.timers.size,0)});
+test('tips hold still while a template is open and resume when it closes',()=>{
+ const h=harness();h.render();assert.equal(h.timers.size,1);
+ h.render({hold:true});assert.equal(h.timers.size,0);
+ h.render({hold:false});assert.equal(h.timers.size,1);
+});

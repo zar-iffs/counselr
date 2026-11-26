@@ -18,7 +18,7 @@ test('selections survive reopening, stay per template, invalidate changed conten
  logic.syncSelectionAccount(s,'');assert.deepEqual(logic.readSelections(s,a),points);logic.syncSelectionAccount(s,'account-a');assert.deepEqual(logic.readSelections(s,a),[]);logic.writeSelections(s,a,points);logic.syncSelectionAccount(s,'account-b');assert.deepEqual(logic.readSelections(s,a),[]);logic.writeSelections(s,a,points);logic.clearSelections(s);assert.deepEqual(logic.readSelections(s,a),[]);assert.deepEqual(logic.readSelections(storage(),a),[]);
 });
 function harness(template,s=storage()){
- const slots=[];let index=0;const React={useState(init){const i=index++;if(!(i in slots))slots[i]=typeof init==='function'?init():init;return[slots[i],v=>slots[i]=typeof v==='function'?v(slots[i]):v]},createElement(type,props,...children){return{type,props:props||{},children:children.flat()}}};
+ const slots=[];let index=0;const React={useEffect(){},useState(init){const i=index++;if(!(i in slots))slots[i]=typeof init==='function'?init():init;return[slots[i],v=>slots[i]=typeof v==='function'?v(slots[i]):v]},createElement(type,props,...children){return{type,props:props||{},children:children.flat()}}};
  const exports={},copies=[];const code=ts.transpileModule(fs.readFileSync('components/counselling-session.tsx','utf8'),{compilerOptions:{jsx:ts.JsxEmit.React,module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
  vm.runInNewContext(code,{exports,React,require:n=>n==='react'?React:logic,sessionStorage:s});
  function render(){index=0;return exports.default({template,onCopy:t=>copies.push(t),onPersonalise(){}})}
@@ -64,4 +64,17 @@ test('point labels split only on a short leading label and keep the exact point 
  assert.deepEqual(logic.pointLabel('Injection sites: Rotate abdomen.'),{label:'Injection sites',rest:'Rotate abdomen.'});
  assert.equal(logic.pointLabel('Take with food; avoid alcohol.').label,'');
  for(const t of templates)for(const p of logic.counsellingPoints(t).points){const l=logic.pointLabel(p);assert.equal(l.label?l.label+': '+l.rest:l.rest,p.replace(/^([^:]{2,40}):\s+/,'$1: '),t.title)}
+});
+test('after copying, "Start next patient" clears ticks and hands back to search',()=>{
+ const t=templates.find(t=>t.title==='Accuhaler'),s=storage();let next=0;
+ const slots=[];let index=0;const React={useEffect(){},useState(init){const i=index++;if(!(i in slots))slots[i]=typeof init==='function'?init():init;return[slots[i],v=>slots[i]=typeof v==='function'?v(slots[i]):v]},createElement(type,props,...children){return{type,props:props||{},children:children.flat()}}};
+ const exports={};const code=ts.transpileModule(fs.readFileSync('components/counselling-session.tsx','utf8'),{compilerOptions:{jsx:ts.JsxEmit.React,module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
+ vm.runInNewContext(code,{exports,React,require:n=>n==='react'?React:logic,sessionStorage:s,window:{addEventListener(){},removeEventListener(){}}});
+ const render=()=>{index=0;return exports.default({template:t,onCopy(){},onPersonalise(){},onNextPatient(){next++}})};
+ const nodes=n=>!n||typeof n!=='object'?[]:[n,...(n.children||[]).flatMap(nodes)];const find=p=>nodes(render()).find(p);
+ assert.equal(find(n=>n.props.className==='text-button next-patient'),undefined);
+ find(n=>n.type==='input'&&n.props.type==='checkbox').props.onChange();find(n=>n.props.role==='radio').props.onClick();
+ find(n=>n.type==='button'&&n.children.includes('Copy reviewed note')).props.onClick();
+ find(n=>n.props.className==='text-button next-patient').props.onClick();
+ assert.equal(next,1);assert.deepEqual(logic.readSelections(s,t),[]);assert(nodes(render()).filter(n=>n.props.role==='radio').every(n=>n.props['aria-checked']===false));
 });
