@@ -24,6 +24,8 @@ export default function CounsellingSession({template,onCopy,onPersonalise,onNext
   if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();copyNote();return}
   if(typing||e.ctrlKey||e.metaKey||e.altKey)return;const n=Number(e.key);if(n>=1&&n<=9&&model.points[n-1]){e.preventDefault();toggle(model.points[n-1])}};
   window.addEventListener('keydown',onKey);return()=>window.removeEventListener('keydown',onKey)});
+ // Two-pane layout: fit the right panel (details, note, outcome and Copy) into the visible part of the screen so Copy is in view before and while scrolling.
+ useEffect(()=>{let frame=0;const fit=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{const side=document.querySelector('.session-side') as HTMLElement|null;if(!side)return;const top=Math.max(14,side.getBoundingClientRect().top);side.style.setProperty('--side-max',Math.max(320,window.innerHeight-top-14)+'px')})};fit();window.addEventListener('scroll',fit,{passive:true});window.addEventListener('resize',fit);return()=>{cancelAnimationFrame(frame);window.removeEventListener('scroll',fit);window.removeEventListener('resize',fit)}},[]);
  const meter=Math.min(100,Math.round(note.length/phisMaxLength*100));
  return <div className="counselling-session">
   <div className="session-points">
@@ -41,7 +43,7 @@ export default function CounsellingSession({template,onCopy,onPersonalise,onNext
   <textarea className="note" aria-label="Editable PHIS counselling note" value={note} onChange={e=>setEdited(e.target.value)} placeholder="Select the points covered to build your note."/>
   <button className="text-button save-personalised" onClick={onPersonalise}>Save personalised favourite</button>
   </div>
-  {/* Outcome and Copy are one bar, pinned to the bottom of the screen while the checklist, details and note scroll past. */}
+  {/* Outcome and Copy are one unit: the foot of the sticky right panel on wide screens, a bar pinned to the bottom of the screen on phones. */}
   <div className="session-actions">
    <div className={`session-outcome ${!outcome?'required-missing':'required-complete'}`}>
     <div className="session-step-head"><span id="outcome-heading">Counselling outcome <strong className="required-star">*</strong></span></div>
