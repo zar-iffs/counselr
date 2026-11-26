@@ -15,33 +15,9 @@ This file records which KKM source each shared template in `lib/shared-seed.json
 
 | Date | Source version | Scope | Result |
 |---|---|---|---|
-| 26 Nov 2026 | Checklist ver. 1/2026 | All 181 templates, clinical review (PR #2) | 21 templates updated from manufacturer product information (SmPC/package insert) and BNF-style references. **Not yet compared line by line with the PDF**, because pharmacy.moh.gov.my refuses connections from the cloud environment. This row will be updated once the uploaded PDF has been checked. |
+| 26 Nov 2026 | Checklist ver. 1/2026 (text copy of the PDF supplied by Zar) | The 21 templates edited in PR #2, plus a storage check of every template sourced from the checklist | The 21 edits were compared section by section with the checklist and corrected to match it (for example: GTN 3-dose rule, emergency contraception 2-hour vomiting window, iron and lithium interaction intervals). The checklist marks Storage as mandatory, and 48 templates had no storage point, so one was added from each checklist page. 7 templates were moved to a better-fitting category. The other templates were not re-read line by line in this pass. |
 
-### Templates edited in PR #2, awaiting PDF check
-
-| Template | id | Checklist page |
-|---|---|---|
-| Nystatin Oral Suspension | `kkm-87` | 289 |
-| Apixaban | `kkm-14` | 51 |
-| Carbamazepine | `kkm-24` | 79 |
-| Lamotrigine | `kkm-68` | 225 |
-| Methotrexate | `kkm-75` | 252 |
-| Lithium | `kkm-72` | 234 |
-| Iron Supplements, Oral | `kkm-63` | 213 |
-| Glyceryl Trinitrate (GTN) Sublingual Spray | `kkm-57` | 191 |
-| Glyceryl Trinitrate (GTN) Sublingual Tablet | `kkm-58` | 193 |
-| Emergency Contraception | `kkm-130` | 414 |
-| Fentanyl, Transdermal Patch | `kkm-47` | 159 |
-| Buprenorphine, Transdermal Patch | `kkm-22` | 73 |
-| Adapalene | `kkm-5` | 18 |
-| Podophyllum Paint | `kkm-94` | 307 |
-| Methoxy Polyethylene-glycol Epoetin Beta | `kkm-76` | 255 |
-| Follitropin Alpha (Recombinant Human FSH) | `kkm-49` | 166 |
-| Follitropin Beta (Recombinant Human FSH) | `kkm-50` | 169 |
-| Amitriptyline | `kkm-7` | 23 |
-| Mirtazapine | `kkm-78` | 267 |
-| Minocycline | `kkm-77` | 264 |
-| Non-steroidal Anti-inflammatory Drugs (NSAIDs) / COX-2 Inhibitors | `kkm-85` | 284 |
+Points that are kept but are **not** in the checklist (taken from product information or standard practice): nystatin denture and feeding-item hygiene; methotrexate trimethoprim/co-trimoxazole warning; lamotrigine and oestrogen-containing contraceptives; amitriptyline and mirtazapine usually taken at night.
 
 ## How to re-check when KKM publishes a new version
 
