@@ -169,12 +169,14 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 .workarea.editing{grid-template-columns:minmax(0,1fr)}
 .workarea.editing>.right-panel{grid-row:auto}
 .editor{container-type:inline-size}
+.session-side{display:contents}
 @container (min-width:880px){
 .counselling-session{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 28px;align-items:start}
-.session-review{position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;display:flex;flex-direction:column;padding-bottom:2px}
+.session-side{display:flex;flex-direction:column;position:sticky;top:14px;max-height:var(--side-max,calc(100vh - 28px))}
+.session-review{flex:1 1 auto;min-height:0;overflow:auto;display:flex;flex-direction:column;padding-bottom:2px}
+.session-side>.session-actions{position:static;flex:none;margin:12px 0 0;box-shadow:none}
 .session-review>.session-field:first-child{margin-top:0}
-.session-review .note{min-height:200px;max-height:38vh}
-.session-review .session-actions{margin:14px 0 12px}
+.session-review .note{min-height:140px;max-height:38vh}
 }
 .workarea.no-tips{grid-template-columns:minmax(0,1fr)}
 .tips-head{align-items:center}
@@ -188,4 +190,4 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 .session-actions .editor-foot{margin:0;align-items:center}
 .session-actions .note-meter{display:block}
 .counselling-session .session-actions .copy-note{width:100%;min-width:0;flex:none}
-.session-actions+.full{margin-top:4px}
+.save-personalised{align-self:flex-end;justify-self:end;display:block;margin:10px 0 0 auto;font-size:13px}
