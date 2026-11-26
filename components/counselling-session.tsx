@@ -24,7 +24,7 @@ export default function CounsellingSession({template,onCopy,onPersonalise,onNext
   if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){e.preventDefault();copyNote();return}
   if(typing||e.ctrlKey||e.metaKey||e.altKey)return;const n=Number(e.key);if(n>=1&&n<=9&&model.points[n-1]){e.preventDefault();toggle(model.points[n-1])}};
   window.addEventListener('keydown',onKey);return()=>window.removeEventListener('keydown',onKey)});
- // Two-pane layout: fit the side column (review + Copy bar) into the visible part of the screen so Copy is in view before and while scrolling.
+ // Two-pane layout: fit the right panel (details, note, outcome and Copy) into the visible part of the screen so Copy is in view before and while scrolling.
  useEffect(()=>{let frame=0;const fit=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{const side=document.querySelector('.session-side') as HTMLElement|null;if(!side)return;const top=Math.max(14,side.getBoundingClientRect().top);side.style.setProperty('--side-max',Math.max(320,window.innerHeight-top-14)+'px')})};fit();window.addEventListener('scroll',fit,{passive:true});window.addEventListener('resize',fit);return()=>{cancelAnimationFrame(frame);window.removeEventListener('scroll',fit);window.removeEventListener('resize',fit)}},[]);
  const meter=Math.min(100,Math.round(note.length/phisMaxLength*100));
  return <div className="counselling-session">
@@ -37,18 +37,19 @@ export default function CounsellingSession({template,onCopy,onPersonalise,onNext
   </div>
   <div className="session-side">
   <div className="session-review">
-  <div className={`session-outcome ${!outcome?'required-missing':'required-complete'}`}>
-   <div className="session-step-head"><span id="outcome-heading">Counselling outcome <strong className="required-star">*</strong></span></div>
-   <div className="outcome-choices" role="radiogroup" aria-label="Counselling outcome (required)">{outcomeChoices(template).map((s:string)=><button key={s} type="button" role="radio" aria-checked={outcome===s} title={s==='Other'?'Describe another outcome':s} className={outcome===s?'outcome-choice selected':'outcome-choice'} onClick={()=>chooseOutcome(s)}>{outcomeLabel(s)}</button>)}</div>
-   {outcome==='Other'&&<label className="session-field other-outcome">Other outcome<input aria-label="Other counselling outcome" placeholder="Describe the outcome" value={custom} onChange={e=>{setCustom(e.target.value);setEdited(null)}}/></label>}
-  </div>
   <label className="session-field">Individualised details (optional)<textarea aria-label="Individualised details" rows={3} value={details} onChange={e=>{setDetails(e.target.value);setEdited(null)}} placeholder="Relevant barriers, technique corrections, agreed actions or follow-up. Avoid patient identifiers."/></label>
   <div className="note-label">PHIS NOTE · REVIEW AND EDIT, THEN COPY</div>
   <p className="note-reminder">Only selected points are included. Editing the selections, outcome or details rebuilds this preview.</p>
   <textarea className="note" aria-label="Editable PHIS counselling note" value={note} onChange={e=>setEdited(e.target.value)} placeholder="Select the points covered to build your note."/>
   <button className="text-button save-personalised" onClick={onPersonalise}>Save personalised favourite</button>
   </div>
+  {/* Outcome and Copy are one unit: the foot of the sticky right panel on wide screens, a bar pinned to the bottom of the screen on phones. */}
   <div className="session-actions">
+   <div className={`session-outcome ${!outcome?'required-missing':'required-complete'}`}>
+    <div className="session-step-head"><span id="outcome-heading">Counselling outcome <strong className="required-star">*</strong></span></div>
+    <div className="outcome-choices" role="radiogroup" aria-label="Counselling outcome (required)">{outcomeChoices(template).map((s:string)=><button key={s} type="button" role="radio" aria-checked={outcome===s} title={s==='Other'?'Describe another outcome':s} className={outcome===s?'outcome-choice selected':'outcome-choice'} onClick={()=>chooseOutcome(s)}>{outcomeLabel(s)}</button>)}</div>
+    {outcome==='Other'&&<label className="session-field other-outcome">Other outcome<input aria-label="Other counselling outcome" placeholder="Describe the outcome" value={custom} onChange={e=>{setCustom(e.target.value);setEdited(null)}}/></label>}
+   </div>
    <div className="editor-foot"><span className={lengthStatus==='over'?'character-count over-limit':'character-count'} role="status">{note.length.toLocaleString()} / {phisMaxLength.toLocaleString()} characters</span>{edited!==null&&<button className="text-button" onClick={()=>setEdited(null)}>Undo note edits</button>}</div>
    <div className="note-meter" aria-hidden="true"><i className={lengthStatus} style={{width:meter+'%'}}/></div>
    <button className="primary copy-note" disabled={!ready} onClick={copyNote}>Copy reviewed note</button>
