@@ -1,0 +1,31 @@
+# KKM source review log
+
+This file records which KKM source each shared template in `lib/shared-seed.json` was written from, and when it was last checked against that source. Update it whenever the templates are re-checked or a new KKM version comes out.
+
+## Sources in use (26 Nov 2026)
+
+| Source | Templates | Where the link is stored |
+|---|---|---|
+| KKM counselling checklist, *Borang Penilaian Kemahiran Kaunseling* **ver. 1/2026** (`borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf`) | 156 | `checklistSource` / `checklistPage` |
+| KKM methadone counselling manual (2019), codes 01–09 | 9 | `checklistSource` |
+| KKM TB counselling guidance | 9 | `checklistSources` / `sourceReferences` |
+| NDMaPS Protocol, 3rd edition (2026), with FUKKM for the 24-hour patch | 8 | `checklistSources` / `sourceReferences` |
+
+## Last check against the source
+
+| Date | Source version | Scope | Result |
+|---|---|---|---|
+| 26 Nov 2026 | Checklist ver. 1/2026 (text copy of the PDF supplied by Zar) | The 21 templates edited in PR #2, plus a storage check of every template sourced from the checklist | The 21 edits were compared section by section with the checklist and corrected to match it (for example: GTN 3-dose rule, emergency contraception 2-hour vomiting window, iron and lithium interaction intervals). The checklist marks Storage as mandatory, and 48 templates had no storage point, so one was added from each checklist page. 7 templates were moved to a better-fitting category. The other templates were not re-read line by line in this pass. |
+
+Points that are kept but are **not** in the checklist (taken from product information or standard practice): nystatin denture and feeding-item hygiene; methotrexate trimethoprim/co-trimoxazole warning; lamotrigine and oestrogen-containing contraceptives; amitriptyline and mirtazapine usually taken at night.
+
+## How to re-check when KKM publishes a new version
+
+1. Download the new PDF (the site may block cloud servers; download it on your own computer and upload it if so).
+2. List the templates that cite the old file: search `lib/shared-seed.json` for the old file name in `checklistSource`.
+3. For each template, open the page in `checklistPage` and compare every counselling point. The PDF's page numbers may shift between versions, so find the medicine by name.
+4. Edit `text` and `checklist` together. `text` bullets become the selectable PHIS points; `checklist` holds the same points (often with **bold** labels). Keep each `text` at 1,800 characters or less (a test enforces this).
+5. Update `source`, `checklistSource`, `checklistPage` and `sourceName` to the new version.
+6. Run `npm test`, then add a row to the table above with the date, version, scope and result.
+
+No database change is needed: shared templates are bundled with the app.
