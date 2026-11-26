@@ -39,6 +39,8 @@ The output folder is `dist`. The PDF worker is copied from the installed PDF.js 
 6. Test Guest and two separate accounts before sharing the new URL. Confirm sign-out, ownership isolation, favourites, personalised notes, deletion, PDF/URL imports, reference text, videos and backups.
 7. Restore personal data only after signing in to the verified owner account. Note author labels do not determine ownership.
 
+Security headers live in `public/_headers`. Framing is blocked and a full Content Security Policy runs in report-only mode. To enforce it later, open a Pages preview, check the browser console for `Content-Security-Policy-Report-Only` messages while signing in, importing a PDF and playing a video, then rename the header to `Content-Security-Policy`. If you use a custom Supabase domain, add it to `connect-src` first. Editing an inline `<script>` changes its hash; `tests/security-headers.test.mjs` fails until the hash in `_headers` is updated.
+
 Do not upload the old Sites ZIP to this repository. It contains a different runtime and private seed material.
 
 ## Project vocabulary
