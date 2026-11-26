@@ -34,20 +34,23 @@ export default function CounsellingSession({template,onCopy,onPersonalise,onNext
   <p className="key-hint">Keys: 1–{Math.min(9,model.points.length)} tick points · Ctrl+Enter copy · Esc back to list</p>
   </div>
   <div className="session-review">
-  <label className="session-field">Individualised details (optional)<textarea aria-label="Individualised details" rows={3} value={details} onChange={e=>{setDetails(e.target.value);setEdited(null)}} placeholder="Relevant barriers, technique corrections, agreed actions or follow-up. Avoid patient identifiers."/></label>
-  <div className="note-label">PHIS NOTE · REVIEW BEFORE COPYING</div>
-  <p className="note-reminder">Only selected points are included. Editing the selections, outcome or details rebuilds this preview.</p>
-  <textarea className="note" aria-label="Editable PHIS counselling note" value={note} onChange={e=>setEdited(e.target.value)} placeholder="Select the points covered to build your note."/>
-  <div className="editor-foot"><span className={lengthStatus==='over'?'character-count over-limit':lengthStatus==='long'?'character-count near-limit':'character-count'} role="status">{note.length.toLocaleString()} / {phisMaxLength.toLocaleString()} characters · {phisRecommendedLength.toLocaleString()} recommended</span><button className="text-button" onClick={()=>setEdited(null)}>Undo note edits</button></div>
-  <button className="secondary full" onClick={onPersonalise}>Save personalised favourite</button>
-  <div className={`session-actions ${!outcome?'required-missing':'required-complete'}`}>
-   <div className="session-actions-head"><span id="outcome-heading">Counselling outcome <strong className="required-star">*</strong></span><span className={lengthStatus==='over'?'bar-count over-limit':lengthStatus==='long'?'bar-count near-limit':'bar-count'}>{note.length.toLocaleString()} / {phisRecommendedLength.toLocaleString()}</span></div>
+  <div className={`session-outcome ${!outcome?'required-missing':'required-complete'}`}>
+   <div className="session-step-head"><span id="outcome-heading">Counselling outcome <strong className="required-star">*</strong></span></div>
    <div className="outcome-choices" role="radiogroup" aria-label="Counselling outcome (required)">{outcomeChoices(template).map((s:string)=><button key={s} type="button" role="radio" aria-checked={outcome===s} title={s==='Other'?'Describe another outcome':s} className={outcome===s?'outcome-choice selected':'outcome-choice'} onClick={()=>chooseOutcome(s)}>{outcomeLabel(s)}</button>)}</div>
    {outcome==='Other'&&<label className="session-field other-outcome">Other outcome<input aria-label="Other counselling outcome" placeholder="Describe the outcome" value={custom} onChange={e=>{setCustom(e.target.value);setEdited(null)}}/></label>}
-   <div className="session-actions-foot"><div className="note-meter" aria-hidden="true"><i className={lengthStatus} style={{width:meter+'%'}}/></div><button className="primary copy-note" disabled={!ready} onClick={copyNote}>Copy reviewed note</button></div>
+  </div>
+  <label className="session-field">Individualised details (optional)<textarea aria-label="Individualised details" rows={3} value={details} onChange={e=>{setDetails(e.target.value);setEdited(null)}} placeholder="Relevant barriers, technique corrections, agreed actions or follow-up. Avoid patient identifiers."/></label>
+  <div className="note-label">PHIS NOTE · REVIEW AND EDIT, THEN COPY</div>
+  <p className="note-reminder">Only selected points are included. Editing the selections, outcome or details rebuilds this preview.</p>
+  <textarea className="note" aria-label="Editable PHIS counselling note" value={note} onChange={e=>setEdited(e.target.value)} placeholder="Select the points covered to build your note."/>
+  <div className="session-actions">
+   <div className="editor-foot"><span className={lengthStatus==='over'?'character-count over-limit':lengthStatus==='long'?'character-count near-limit':'character-count'} role="status">{note.length.toLocaleString()} / {phisMaxLength.toLocaleString()} characters · {phisRecommendedLength.toLocaleString()} recommended</span>{edited!==null&&<button className="text-button" onClick={()=>setEdited(null)}>Undo note edits</button>}</div>
+   <div className="note-meter" aria-hidden="true"><i className={lengthStatus} style={{width:meter+'%'}}/></div>
+   <button className="primary copy-note" disabled={!ready} onClick={copyNote}>Copy reviewed note</button>
    <p className={ready?'session-hint':'session-hint waiting'}>{hint}</p>
    {copied&&onNextPatient&&<button className="text-button next-patient" onClick={nextPatient}>Start next patient: clear ticks and search</button>}
   </div>
+  <button className="secondary full" onClick={onPersonalise}>Save personalised favourite</button>
   </div>
  </div>
 }
