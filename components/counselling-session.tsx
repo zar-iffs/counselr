@@ -1,6 +1,6 @@
 'use client';
 import {useEffect,useState} from 'react';
-import {counsellingPoints,buildNote,readSelections,writeSelections,outcomeChoices,outcomeLabel,pointLabel,phisMaxLength,phisRecommendedLength,noteLengthStatus} from '../lib/counselling-session.mjs';
+import {counsellingPoints,buildNote,readSelections,writeSelections,outcomeChoices,outcomeLabel,pointLabel,phisMaxLength,noteLengthStatus} from '../lib/counselling-session.mjs';
 export default function CounsellingSession({template,onCopy,onPersonalise,onNextPatient}:{template:any;onCopy:(text:string)=>void;onPersonalise:()=>void;onNextPatient?:()=>void}){
  const model=counsellingPoints(template);
  const [checked,setChecked]=useState<string[]>(()=>readSelections(sessionStorage,template));
@@ -16,7 +16,7 @@ export default function CounsellingSession({template,onCopy,onPersonalise,onNext
  function chooseOutcome(value:string){setOutcome(value);setEdited(null)}
  const lengthStatus=noteLengthStatus(note.length);
  const ready=checked.length>0&&!!actualOutcome.trim()&&!!note.trim()&&lengthStatus!=='over';
- const hint=!checked.length?'Tick the points you covered.':!actualOutcome.trim()?(outcome==='Other'?'Describe the outcome to copy.':'Choose an outcome to copy.'):lengthStatus==='over'?'Shorten the note before copying.':lengthStatus==='long'?`Longer than the recommended ${phisRecommendedLength.toLocaleString()} characters. Consider shortening; up to ${phisMaxLength.toLocaleString()} can still be copied.`:'Check the note matches what you covered, then copy.';
+ const hint=!checked.length?'Tick the points you covered.':!actualOutcome.trim()?(outcome==='Other'?'Describe the outcome to copy.':'Choose an outcome to copy.'):lengthStatus==='over'?'Shorten the note before copying.':'Check the note matches what you covered, then copy.';
  function copyNote(){if(ready){onCopy(note);setCopied(true)}}
  function nextPatient(){clearCarried();setOutcome('');setCustom('');setDetails('');setCopied(false);onNextPatient?.()}
  // Desktop keys while the editor is open: 1–9 tick points, Ctrl/Cmd+Enter copies. Typing in a field is never intercepted except Ctrl/Cmd+Enter.
@@ -26,7 +26,7 @@ export default function CounsellingSession({template,onCopy,onPersonalise,onNext
   window.addEventListener('keydown',onKey);return()=>window.removeEventListener('keydown',onKey)});
  // Two-pane layout: fit the side column (review + Copy bar) into the visible part of the screen so Copy is in view before and while scrolling.
  useEffect(()=>{let frame=0;const fit=()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{const side=document.querySelector('.session-side') as HTMLElement|null;if(!side)return;const top=Math.max(14,side.getBoundingClientRect().top);side.style.setProperty('--side-max',Math.max(320,window.innerHeight-top-14)+'px')})};fit();window.addEventListener('scroll',fit,{passive:true});window.addEventListener('resize',fit);return()=>{cancelAnimationFrame(frame);window.removeEventListener('scroll',fit);window.removeEventListener('resize',fit)}},[]);
- const meter=Math.min(100,Math.round(note.length/phisRecommendedLength*100));
+ const meter=Math.min(100,Math.round(note.length/phisMaxLength*100));
  return <div className="counselling-session">
   <div className="session-points">
   {carried>0&&<div className="carried-banner" role="alert"><span><b>{carried} {carried===1?'point is':'points are'} still ticked from earlier this session.</b> Check they apply to this patient.</span><span className="carried-actions"><button className="text-button" onClick={clearCarried}>Clear all</button><button className="text-button" onClick={()=>setCarried(0)}>Keep</button></span></div>}
@@ -49,7 +49,7 @@ export default function CounsellingSession({template,onCopy,onPersonalise,onNext
   <button className="text-button save-personalised" onClick={onPersonalise}>Save personalised favourite</button>
   </div>
   <div className="session-actions">
-   <div className="editor-foot"><span className={lengthStatus==='over'?'character-count over-limit':lengthStatus==='long'?'character-count near-limit':'character-count'} role="status">{note.length.toLocaleString()} / {phisMaxLength.toLocaleString()} characters · {phisRecommendedLength.toLocaleString()} recommended</span>{edited!==null&&<button className="text-button" onClick={()=>setEdited(null)}>Undo note edits</button>}</div>
+   <div className="editor-foot"><span className={lengthStatus==='over'?'character-count over-limit':'character-count'} role="status">{note.length.toLocaleString()} / {phisMaxLength.toLocaleString()} characters</span>{edited!==null&&<button className="text-button" onClick={()=>setEdited(null)}>Undo note edits</button>}</div>
    <div className="note-meter" aria-hidden="true"><i className={lengthStatus} style={{width:meter+'%'}}/></div>
    <button className="primary copy-note" disabled={!ready} onClick={copyNote}>Copy reviewed note</button>
    <p className={ready?'session-hint':'session-hint waiting'}>{hint}</p>

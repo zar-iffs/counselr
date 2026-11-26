@@ -34,12 +34,12 @@ test('actual editor gates copying, excludes unchecked content, resets patient da
  reopened.choose('Other');assert(reopened.button('Copy reviewed note').props.disabled);reopened.field('Other counselling outcome').props.onChange({target:{value:'Review needed.'}});reopened.field('Editable PHIS counselling note').props.onChange({target:{value:'x'.repeat(2001)}});assert(reopened.button('Copy reviewed note').props.disabled);reopened.button('Copy reviewed note').props.onClick();assert.equal(reopened.copies.length,0);
  reopened.button('Reset selections').props.onClick();assert(reopened.checks().every(n=>!n.props.checked));assert.deepEqual(logic.readSelections(h.storage,t),[]);
 });
-test('notes above the 1,800-character recommendation warn but stay copyable up to the 2,000-character maximum',()=>{
- assert.equal(logic.noteLengthStatus(1800),'ok');assert.equal(logic.noteLengthStatus(1801),'long');assert.equal(logic.noteLengthStatus(2000),'long');assert.equal(logic.noteLengthStatus(2001),'over');
+test('notes stay copyable up to the 2,000-character maximum with no recommended-length wording',()=>{
+ assert.equal(logic.noteLengthStatus(1801),'ok');assert.equal(logic.noteLengthStatus(2000),'ok');assert.equal(logic.phisRecommendedLength,undefined);assert.equal(logic.noteLengthStatus(2001),'over');
  const t=templates.find(t=>t.title==='Accuhaler'),h=harness(t);
  h.checks()[0].props.onChange();h.choose('Patient understood.');
  h.field('Editable PHIS counselling note').props.onChange({target:{value:'x'.repeat(1900)}});
- const count=h.find(n=>n.props.role==='status');assert.match(count.props.className,/near-limit/);assert.equal(h.button('Copy reviewed note').props.disabled,false);
+ const count=h.find(n=>n.props.role==='status');assert.doesNotMatch(count.props.className,/near-limit/);assert.doesNotMatch(JSON.stringify(count.children),/recommended|1,800/);assert.doesNotMatch(JSON.stringify(h.find(n=>/session-hint/.test(n.props?.className||'')).children),/recommended/);assert.equal(h.button('Copy reviewed note').props.disabled,false);
  h.button('Copy reviewed note').props.onClick();assert.equal(h.copies.length,1);assert.equal(h.copies[0].length,1900);
  h.field('Editable PHIS counselling note').props.onChange({target:{value:'x'.repeat(2001)}});assert.match(h.find(n=>n.props.role==='status').props.className,/over-limit/);assert(h.button('Copy reviewed note').props.disabled);
 });
