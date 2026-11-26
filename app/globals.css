@@ -193,7 +193,10 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 .save-personalised{align-self:flex-end;justify-self:end;display:block;margin:10px 0 0 auto;font-size:13px}
 /* Review side: a faint lavender panel so the checklist (left) and the note workflow (right) read as two sections. */
 .session-review{background:var(--review-bg);border:1px solid var(--review-line);box-shadow:var(--review-shadow);border-radius:12px;padding:16px 16px 18px;margin-top:18px}
-:root{--review-bg:#302e36;--review-line:#45424d;--review-shadow:0 10px 28px #00000040}
+/* Dark review panel: lighter neutral surface with a lavender edge. Alternatives Zar can pick:
+   D (lighter, no edge): --review-bg:#42404a;--review-line:#5c5867;--review-shadow:0 12px 32px #00000059
+   F (lightest, no edge): --review-bg:#4a4753;--review-line:#6a6676;--review-shadow:0 14px 36px #00000066 */
+:root{--review-bg:#3b3944;--review-line:#57536a;--review-shadow:inset 3px 0 0 var(--accent),0 12px 32px #00000059}
 [data-theme=light]{--review-bg:#ffffff;--review-line:#e6e1ea;--review-shadow:0 8px 26px #2a1f3214}
 .session-review .note,.session-review textarea,.session-review input{background:var(--field)}
 .session-review>.session-outcome{margin-top:0}
