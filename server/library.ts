@@ -24,7 +24,7 @@ export async function GET(req:Request,bindings:RuntimeEnv){const env={...binding
 async function referenceRecord(data:any,userId:string){
  const uploaded=data.entryMethod==='upload';
  if(uploaded&&(typeof data.sourceText!=='string'||!data.sourceText.trim()||data.sourceText.length>150000))throw Error('Choose a readable PDF with up to 150,000 characters of text.');
- let url='';if(data.url){let u;try{u=new URL(data.url)}catch{throw Error('Use a valid public HTTPS source URL.')}if(u.protocol!=='https:'||u.username||u.password||u.port)throw Error('Use a valid public HTTPS source URL.');url=u.href;}
+ let url='';if(data.url){let u;try{u=new URL(data.url)}catch{throw Error('Use a valid public HTTPS source URL.')}if(u.protocol!=='https:'||u.username||u.password||u.port)throw Error('Use a valid public HTTPS source URL.');if(u.href.length>2048)throw Error('Use a source URL of up to 2,048 characters.');url=u.href;}
  if(!url&&!uploaded)throw Error('Add a source URL or upload a PDF.');
  let pageTitle='';if(!String(data.title||'').trim()&&url&&!uploaded){try{const r=await importSource(new Request('https://counselr.local/api/import',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({url})}));if(r.ok)pageTitle=(await r.json() as any).title||'';}catch{}}
  const title=referenceTitle({...data,url,pageTitle}),isKkm=data.sourceChoice==='kkm-derived';

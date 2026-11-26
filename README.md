@@ -25,11 +25,13 @@ npm test
 npm run build
 ```
 
+To test the database rules, point `DATABASE_URL` at a disposable Postgres 16 database (never the real Supabase project) and run `scripts/test-database.sh`. CI runs both checks on every pull request.
+
 The output folder is `dist`. The PDF worker is copied from the installed PDF.js package during the build.
 
 ## Cloudflare Pages setup
 
-1. Create the Supabase project and run `supabase/schema.sql` in its SQL Editor.
+1. Create the Supabase project and run `supabase/schema.sql` in its SQL Editor. The script is safe to run again: re-running it on an existing project applies the current database rules without changing stored rows.
 2. Connect this private repository to a new **Cloudflare Pages** project. Prefer `counselr`, then `counselr-pharmacy`, subject to availability.
 3. Build command: `npm run build`. Output directory: `dist`. Production branch: `main`. Set `NODE_VERSION` to `22` or newer.
 4. Set runtime configuration: `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY`. Use the public publishable key, never a secret/service-role key. Restart/redeploy after changing runtime configuration.
@@ -70,7 +72,7 @@ Tuberculosis, Anti-infectives and Antiretrovirals are separate topics. Retired `
 
 
 ## Counselling workflow
-Open a template, select the actual counselling points covered, choose the assessed outcome, then review and copy the generated note. No select-all or direct card copy. Points map to exact bullet text; legacy personal notes use one point per nonempty line (or a single point for a prose paragraph). Methadone codes remain in the note introduction.
+Open a template, select the actual counselling points covered, choose the assessed outcome, then review and copy the generated note. PHIS notes have a 2,000-character hard maximum; above the recommended 1,800 characters the counter turns amber and suggests shortening, but copying stays available. No select-all or direct card copy. Points map to exact bullet text; legacy personal notes use one point per nonempty line (or a single point for a prose paragraph). Methadone codes remain in the note introduction.
 
 Only reusable point selections are kept in tab sessionStorage, scoped to the account. Logout/account changes clear them. Outcomes, individualised details and final preview edits live only in the mounted editor and reset when the template is reopened. Source-tab navigation preserves the current editor. Personalised favourites start from the reusable template, excluding the session outcome/details. Token refresh does not close the editor.
 
