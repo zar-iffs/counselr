@@ -269,3 +269,11 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 .request-actions{margin-bottom:14px}.about-points b{font-weight:700;color:var(--ink)}
 footer .sync{white-space:nowrap}@media(max-width:650px){footer .sync{font-size:12.5px;letter-spacing:-.1px}}
 @media(max-width:360px){footer .sync{font-size:11px;letter-spacing:-.2px}}
+/* Info menu: one round button at the far right of the top bar, holding How it works, FAQ and About. */
+.info-menu{position:relative}.info-toggle{color:var(--accent)}.info-toggle.open{border-color:var(--accent);background:var(--lav)}
+.info-dropdown{position:absolute;right:0;top:calc(100% + 8px);width:290px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 50px #0006;padding:8px;z-index:60;display:grid;gap:2px}
+html[data-theme=light] .info-dropdown{box-shadow:0 18px 50px #1d2b2e26}
+.info-dropdown>button{display:flex;align-items:center;gap:12px;width:100%;min-height:44px;padding:12px 10px;border-radius:10px;text-align:left;font-size:14px;color:var(--ink)}
+.info-dropdown>button:hover,.info-dropdown>button:focus-visible{background:var(--raised)}
+.info-dropdown svg{color:var(--accent)}.info-dropdown small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+@media(max-width:650px){.info-dropdown{position:fixed;left:12px;right:12px;top:70px;width:auto}}
