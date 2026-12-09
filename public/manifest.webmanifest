@@ -2,7 +2,7 @@
   "id": "/",
   "name": "Counselr \u2014 Your medication counselling room",
   "short_name": "Counselr",
-  "description": "Pharmacy counselling templates and checklists for PHIS.",
+  "description": "Medication counselling checklists, references and videos.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

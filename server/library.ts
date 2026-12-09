@@ -36,7 +36,7 @@ async function referenceRecord(data:any,userId:string){
  return {id,title,ownerId:userId,visibility:isKkm?'shared':'private',url,publisher:isKkm?'KKM':'Personal',edition:isKkm?'Community-contributed KKM source':'Personal working source',topics:[topicFor(data.category,title,uploaded?data.sourceText:url)],coverage:isKkm?'KKM-derived source declared by a contributor. Not independently verified.':'Personal working source. Not independently verified.',points:[],status:isKkm?'Contributor-declared · shared':'Only you',checked:'',fileName:uploaded?String(data.fileName||'Uploaded PDF').slice(0,180):undefined,documentText:uploaded?data.sourceText:undefined,sourceClassification:data.sourceChoice?manualClassification(data.sourceChoice):classifySource('',url)};
 }
 export async function POST(req:Request,bindings:RuntimeEnv){const env={...bindings,DB:database(bindings,req)};try{
- const {userId,email}=await identity(req,env);if(!userId)return json({error:'Log in to add templates, references or videos.'},401);
+ const {userId,email}=await identity(req,env);if(!userId)return json({error:'Log in to add checklists, references or videos.'},401);
  const {kind,data}=await req.json() as any;
  if(!['template','profile','topic','video','reference'].includes(kind)||!data)return json({error:'Choose a valid item to add.'},400);
  let safe:any,reference:any;
@@ -49,10 +49,10 @@ export async function POST(req:Request,bindings:RuntimeEnv){const env={...bindin
   if(typeof data.title!=='string'||!data.title.trim()||data.title.length>180)throw Error('Enter a title of up to 180 characters.');
   safe={id:crypto.randomUUID(),title:data.title.trim(),ownerId:userId,visibility:'private'};
   if(kind==='template'){
-   if(typeof data.text!=='string'||!data.text.trim()||data.text.length>25000)throw Error('Template text is required (maximum 25,000 characters).');
-   if(data.sourceChoice==='kkm-derived'&&!data.referenceSource)throw Error('KKM-derived templates require a PDF or URL source. The reference will be shared; your template stays private.');
+   if(typeof data.text!=='string'||!data.text.trim()||data.text.length>25000)throw Error('Checklist points are required (maximum 25,000 characters).');
+   if(data.sourceChoice==='kkm-derived'&&!data.referenceSource)throw Error('KKM-derived checklists require a PDF or URL source. The reference will be shared; your checklist stays private.');
    if(data.referenceSource)reference=await referenceRecord({...data.referenceSource,sourceChoice:data.sourceChoice==='kkm-derived'?'kkm-derived':'other'},userId);
-   safe={...safe,text:data.text,category:topicFor(data.category,data.title,data.text),author:email||'Counselr user',checklist:Array.isArray(data.checklist)?data.checklist.map(String).slice(0,40):[],source:reference?.url||String(data.source||''),sourceName:reference?.title||String(data.sourceName||'Personal source'),referenceId:reference?.id||String(data.referenceId||'').slice(0,180),personalised:!!data.personalised,status:'Personal template',original:String(data.original||'').slice(0,25000),checklistSource:String(data.checklistSource||''),checklistSources:Array.isArray(data.checklistSources)?data.checklistSources.map(String):[],page:data.page,checklistPage:data.checklistPage,sourceClassification:data.sourceChoice?manualClassification(data.sourceChoice):classifySource('',String(data.source||''))};
+   safe={...safe,text:data.text,category:topicFor(data.category,data.title,data.text),author:email||'Counselr user',checklist:Array.isArray(data.checklist)?data.checklist.map(String).slice(0,40):[],source:reference?.url||String(data.source||''),sourceName:reference?.title||String(data.sourceName||'Personal source'),referenceId:reference?.id||String(data.referenceId||'').slice(0,180),personalised:!!data.personalised,status:'Personal checklist',original:String(data.original||'').slice(0,25000),checklistSource:String(data.checklistSource||''),checklistSources:Array.isArray(data.checklistSources)?data.checklistSources.map(String):[],page:data.page,checklistPage:data.checklistPage,sourceClassification:data.sourceChoice?manualClassification(data.sourceChoice):classifySource('',String(data.source||''))};
   }
   if(kind==='video'){
    const parsed=videoSource(data.url),isKkm=data.sourceChoice==='kkm-derived';
@@ -67,27 +67,27 @@ export async function POST(req:Request,bindings:RuntimeEnv){const env={...bindin
  }catch(e:any){return json({error:e.message||'Could not save. Check the details and retry.'},400)}}
 
 export async function DELETE(req:Request,bindings:RuntimeEnv){const env={...bindings,DB:database(bindings,req)};try{
- const {userId,legacyOwner}=await identity(req,env);if(!userId)return json({error:'Sign in to delete personal templates.'},401);
- const {id}=await req.json() as any;if(typeof id!=='string')return json({error:'Template ID required.'},400);
- if(shared.some(t=>t.id===id))return json({error:'KKM-derived templates cannot be deleted.'},403);
+ const {userId,legacyOwner}=await identity(req,env);if(!userId)return json({error:'Sign in to delete personal checklists.'},401);
+ const {id}=await req.json() as any;if(typeof id!=='string')return json({error:'Checklist ID required.'},400);
+ if(shared.some(t=>t.id===id))return json({error:'KKM-derived checklists cannot be deleted.'},403);
  if(legacy.some(t=>t.id===id)){
-  if(!legacyOwner)return json({error:'Personal template not found.'},404);
+  if(!legacyOwner)return json({error:'Personal checklist not found.'},404);
   const deletionId='deleted-template:'+userId+':'+id;
   await env.DB!.prepare('INSERT OR IGNORE INTO records(id,kind,payload) VALUES(?,?,?)').bind(deletionId,'deleted-template',JSON.stringify({ownerId:userId,visibility:'private',templateId:id})).run();
   return json({deleted:true});
  }
  const row=await env.DB!.prepare("SELECT payload FROM records WHERE id=? AND kind='template'").bind(id).first() as any;
- if(!row)return json({error:'Personal template not found.'},404);
- const record=JSON.parse(row.payload);if(!canDeleteTemplate(record,userId))return json({error:'Only your own private templates can be deleted.'},403);
+ if(!row)return json({error:'Personal checklist not found.'},404);
+ const record=JSON.parse(row.payload);if(!canDeleteTemplate(record,userId))return json({error:'Only your own private checklists can be deleted.'},403);
  await env.DB!.prepare("DELETE FROM records WHERE id=? AND kind='template' AND payload=?").bind(id,row.payload).run();return json({deleted:true});
- }catch{return json({error:'Could not delete template. Retry.'},400)}}
+ }catch{return json({error:'Could not delete checklist. Retry.'},400)}}
 
 export async function PUT(req:Request,bindings:RuntimeEnv){const env={...bindings,DB:database(bindings,req)};try{
  const {userId,legacyOwner}=await identity(req,env);if(!userId)return json({error:'Sign in to save favourites.'},401);
- const {templateId,enabled}=await req.json() as any;if(typeof templateId!=='string'||typeof enabled!=='boolean')return json({error:'Valid template and favourite state required.'},400);
+ const {templateId,enabled}=await req.json() as any;if(typeof templateId!=='string'||typeof enabled!=='boolean')return json({error:'Valid checklist and favourite state required.'},400);
  let readable=shared.some(t=>t.id===templateId)||(legacyOwner&&legacy.some(t=>t.id===templateId));
  if(!readable){const row=await env.DB!.prepare("SELECT payload FROM records WHERE id=? AND kind='template'").bind(templateId).first() as any;readable=!!row&&canRead(JSON.parse(row.payload),userId,legacyOwner)}
- if(!readable)return json({error:'Template not found.'},404);
+ if(!readable)return json({error:'Checklist not found.'},404);
  const id='favourite:'+userId+':'+templateId;
  if(enabled)await env.DB!.prepare('INSERT OR REPLACE INTO records(id,kind,payload) VALUES(?,?,?)').bind(id,'favourite',JSON.stringify({ownerId:userId,visibility:'private',templateId})).run();
  else await env.DB!.prepare("DELETE FROM records WHERE id=? AND kind='favourite'").bind(id).run();
