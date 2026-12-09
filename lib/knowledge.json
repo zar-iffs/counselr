@@ -113,11 +113,11 @@
     ],
     "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/dmtac-protocol-2022_0.pdf",
     "checked": "24 Oct 2026",
-    "coverage": "Diabetes counselling, adherence assessment, pharmaceutical care planning and follow-up, including PHIS documentation.",
+    "coverage": "Diabetes counselling, adherence assessment, pharmaceutical care planning and follow-up, including MyPhIS documentation.",
     "points": [
       "Review adherence, medicine knowledge, glucose records and relevant monitoring at each visit.",
       "Record identified problems, actions and the next care plan; reassess progress at follow-up.",
-      "Appendix 6 addresses PHIS documentation; Appendix 8 contains session checklists."
+      "Appendix 6 addresses MyPhIS documentation; Appendix 8 contains session checklists."
     ],
     "status": "Workflow summary"
   },
@@ -178,7 +178,7 @@
     "points": [
       "Combine medicine counselling with behavioural support and an individual quit plan.",
       "At follow-up, review technique, adherence, adverse effects, withdrawal and barriers.",
-      "Appendix 5 provides pharmacotherapy counselling points; record assessments and plans in PHIS."
+      "Appendix 5 provides pharmacotherapy counselling points; record assessments and plans in MyPhIS."
     ],
     "status": "Counselling summary"
   },
@@ -351,7 +351,7 @@
     "checked": "28 Oct 2026",
     "coverage": "Source for nine category-based counselling checklists, codes 1–9, excluding Lain-lain. Read the extracted uploaded document below; the manual link opens the KKM facility reference directory.",
     "points": [
-      "PHIS notes and checklists are adapted drafts; review against the session delivered.",
+      "MyPhIS notes and checklists are adapted drafts; review against the session delivered.",
       "Category and follow-up structure follows the 2019 manual. Legacy dosing tables are not instructions for patients to adjust doses.",
       "Supplementary naloxone guidance is identified separately in relevant checklists."
     ],
@@ -373,7 +373,7 @@
     "checked": "28 Oct 2026",
     "coverage": "Source for nine category-based counselling checklists, codes 1–9, excluding Lain-lain. Read the extracted uploaded document below; the manual link opens the KKM facility reference directory.",
     "points": [
-      "PHIS notes and checklists are adapted drafts; review against the session delivered.",
+      "MyPhIS notes and checklists are adapted drafts; review against the session delivered.",
       "Category and follow-up structure follows the 2019 manual. Legacy dosing tables are not instructions for patients to adjust doses.",
       "Supplementary naloxone guidance is identified separately in relevant checklists."
     ],

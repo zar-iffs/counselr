@@ -30,7 +30,7 @@ export default function CounsellingSession({template,onCopy,onNextPatient}:{temp
  return <div className="counselling-session">
   <div className="session-points">
   {carried>0&&<div className="carried-banner" role="alert"><span><b>{carried} {carried===1?'point is':'points are'} still ticked from earlier this session.</b> Check they apply to this patient.</span><span className="carried-actions"><button className="text-button" onClick={clearCarried}>Clear all</button><button className="text-button" onClick={()=>setCarried(0)}>Keep</button></span></div>}
-  <p className="checklist-purpose compact">Tick the points you covered with this patient. Outcome and details reset each time you open a checklist.</p>
+  <p className="checklist-purpose compact">Tick the points you covered with this patient. Outcome and details reset each time you open a checklist.<span className="checklist-disclaimer">Quick-reference aid only, not the full KKM guideline checklist. The official guideline remains the authority.</span></p>
   <div className="session-progress"><span>{checked.length} / {model.points.length} points selected</span><button className="text-button" onClick={reset}>Reset selections</button></div>
   {model.points.map((point:string,i:number)=>{const p=pointLabel(point);return <label className="checklist counselling-point" key={point}><input type="checkbox" checked={checked.includes(point)} onChange={()=>toggle(point)}/>{i<9&&<kbd className="point-key" aria-hidden="true">{i+1}</kbd>}<span>{/urgent|warning|emergency|contraindicat/i.test(point)&&<small className="safety-point">Key safety point</small>}{p.label&&<b className="point-label">{p.label}: </b>}{p.rest}</span></label>})}
   <p className="key-hint">Keys: 1–{Math.min(9,model.points.length)} tick points · Ctrl+Enter copy · Esc back to list</p>
@@ -38,9 +38,9 @@ export default function CounsellingSession({template,onCopy,onNextPatient}:{temp
   <div className="session-side">
   <div className="session-review">
   <label className="session-field">Individualised details (optional)<textarea aria-label="Individualised details" rows={3} value={details} onChange={e=>{setDetails(e.target.value);setEdited(null)}} placeholder="Relevant barriers, technique corrections, agreed actions or follow-up. Avoid patient identifiers."/></label>
-  <div className="note-label">PHIS NOTE · REVIEW AND EDIT, THEN COPY</div>
+  <div className="note-label">MyPhIS NOTE · REVIEW AND EDIT, THEN COPY</div>
   <p className="note-reminder">Only selected points are included. Editing the selections, outcome or details rebuilds this preview.</p>
-  <textarea className="note" aria-label="Editable PHIS counselling note" value={note} onChange={e=>setEdited(e.target.value)} placeholder="Select the points covered to build your note."/>
+  <textarea className="note" aria-label="Editable MyPhIS counselling note" value={note} onChange={e=>setEdited(e.target.value)} placeholder="Select the points covered to build your note."/>
   </div>
   {/* Outcome and Copy are one unit: the foot of the sticky right panel on wide screens, a bar pinned to the bottom of the screen on phones. */}
   <div className="session-actions">

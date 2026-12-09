@@ -8,8 +8,8 @@ Counselr is a static, local-first web app: **no account needed, no data collecte
 
 ## Current state
 
-- Desktop-first React workspace, KKM-derived checklist library (`lib/shared-seed.json`), detailed PHIS notes, one rotating Smart Tip, videos (`lib/core-videos.json`) and references (`lib/knowledge.json`).
-- No login. Favourites, theme, tip settings and recently copied history live in the browser's `localStorage` (favourites key `cm-fav`). Ticked points live in `sessionStorage` for the tab.
+- Desktop-first React workspace, KKM-derived checklist library (`lib/shared-seed.json`), detailed MyPhIS notes, one rotating Smart Tip, videos (`lib/core-videos.json`) and references (`lib/knowledge.json`).
+- No login. Favourites, theme, tip settings and recently opened history live in the browser's `localStorage` (favourites key `cm-fav`). Ticked points live in `sessionStorage` for the tab.
 - Favourites can be exported to a JSON file and imported on another device (Favourites view). Import also reads the older full-library backup format, matching favourites by title.
 - Users cannot add their own checklists, references or videos. **Request a checklist** and **Report an update** open the user's own email app with a prefilled message to the maintainer (`lib/request-link.mjs`); the app sends nothing itself. A Copy request fallback covers computers without an email app.
 - To add or update a checklist, edit `lib/shared-seed.json` (keep `text` and `checklist` in step) and merge to `main`.
@@ -50,7 +50,7 @@ Tuberculosis, Anti-infectives and Antiretrovirals are separate topics. Retired `
 
 
 ## Counselling workflow
-Open a template, select the actual counselling points covered, choose the assessed outcome, then review and copy the generated note. PHIS notes have a 2,000-character hard maximum. No select-all or direct card copy. Points map to exact bullet text; legacy personal notes use one point per nonempty line (or a single point for a prose paragraph). Methadone codes remain in the note introduction.
+Open a template, select the actual counselling points covered, choose the assessed outcome, then review and copy the generated note. MyPhIS notes have a 2,000-character hard maximum. No select-all or direct card copy. Points map to exact bullet text; legacy personal notes use one point per nonempty line (or a single point for a prose paragraph). Methadone codes remain in the note introduction.
 
 Only reusable point selections are kept in tab sessionStorage. Outcomes, individualised details and final preview edits live only in the mounted editor and reset when the template is reopened. Source-tab navigation preserves the current editor.
 

@@ -24,7 +24,7 @@ Points that are kept but are **not** in the checklist (taken from product inform
 1. Download the new PDF (the site may block cloud servers; download it on your own computer and upload it if so).
 2. List the templates that cite the old file: search `lib/shared-seed.json` for the old file name in `checklistSource`.
 3. For each template, open the page in `checklistPage` and compare every counselling point. The PDF's page numbers may shift between versions, so find the medicine by name.
-4. Edit `text` and `checklist` together. `text` bullets become the selectable PHIS points; `checklist` holds the same points (often with **bold** labels). Keep each `text` at 1,800 characters or less (a test enforces this).
+4. Edit `text` and `checklist` together. `text` bullets become the selectable MyPhIS points; `checklist` holds the same points (often with **bold** labels). Keep each `text` at 1,800 characters or less (a test enforces this).
 5. Update `source`, `checklistSource`, `checklistPage` and `sourceName` to the new version.
 6. Run `npm test`, then add a row to the table above with the date, version, scope and result.
 
