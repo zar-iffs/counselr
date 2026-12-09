@@ -121,8 +121,8 @@
   },
   {
     "id": "dmtac-phis",
-    "title": "A useful PHIS reference",
-    "text": "DMTAC Protocol 2022 includes PHIS documentation in Appendix 6 and session checklists in Appendix 8.",
+    "title": "A useful MyPhIS reference",
+    "text": "DMTAC Protocol 2022 includes MyPhIS documentation in Appendix 6 and session checklists in Appendix 8.",
     "reference": "dmtac",
     "topics": [
       "Insulin & diabetes"

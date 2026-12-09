@@ -26,22 +26,22 @@ function harness(template,s=storage()){
  const find=(predicate)=>nodes(render()).find(predicate);
  return{copies,storage:s,find,button:name=>find(n=>n.type==='button'&&n.children.includes(name)),field:name=>find(n=>n.props['aria-label']===name),checks:()=>nodes(render()).filter(n=>n.type==='input'&&n.props.type==='checkbox'),outcomes:()=>nodes(render()).filter(n=>n.props.role==='radio'),choose:value=>nodes(render()).find(n=>n.props.role==='radio'&&n.props.key===value).props.onClick()};
 }
-test('actual editor gates copying, excludes unchecked content, resets patient data on reopening and enforces PHIS limit',()=>{
+test('actual editor gates copying, excludes unchecked content, resets patient data on reopening and enforces MyPhIS limit',()=>{
  const t=templates.find(t=>t.title==='Accuhaler'),h=harness(t);
  assert(h.button('Copy reviewed note').props.disabled);h.checks()[0].props.onChange();assert(h.button('Copy reviewed note').props.disabled);
  h.choose(logic.demonstrationOutcome);h.field('Individualised details').props.onChange({target:{value:'Loading technique corrected.'}});assert.equal(h.button('Copy reviewed note').props.disabled,false);h.button('Copy reviewed note').props.onClick();assert.equal(h.copies.length,1);assert(h.copies[0].includes(logic.demonstrationOutcome));assert(h.copies[0].includes('Loading technique corrected.'));assert(!h.copies[0].includes(logic.counsellingPoints(t).points[1]));
- const reopened=harness(t,h.storage);assert(reopened.checks()[0].props.checked);assert(reopened.outcomes().every(n=>n.props['aria-checked']===false));assert.equal(reopened.field('Individualised details').props.value,'');assert(reopened.button('Copy reviewed note').props.disabled);assert(!reopened.field('Editable PHIS counselling note').props.value.includes('Loading technique corrected.'));
- reopened.choose('Other');assert(reopened.button('Copy reviewed note').props.disabled);reopened.field('Other counselling outcome').props.onChange({target:{value:'Review needed.'}});reopened.field('Editable PHIS counselling note').props.onChange({target:{value:'x'.repeat(2001)}});assert(reopened.button('Copy reviewed note').props.disabled);reopened.button('Copy reviewed note').props.onClick();assert.equal(reopened.copies.length,0);
+ const reopened=harness(t,h.storage);assert(reopened.checks()[0].props.checked);assert(reopened.outcomes().every(n=>n.props['aria-checked']===false));assert.equal(reopened.field('Individualised details').props.value,'');assert(reopened.button('Copy reviewed note').props.disabled);assert(!reopened.field('Editable MyPhIS counselling note').props.value.includes('Loading technique corrected.'));
+ reopened.choose('Other');assert(reopened.button('Copy reviewed note').props.disabled);reopened.field('Other counselling outcome').props.onChange({target:{value:'Review needed.'}});reopened.field('Editable MyPhIS counselling note').props.onChange({target:{value:'x'.repeat(2001)}});assert(reopened.button('Copy reviewed note').props.disabled);reopened.button('Copy reviewed note').props.onClick();assert.equal(reopened.copies.length,0);
  reopened.button('Reset selections').props.onClick();assert(reopened.checks().every(n=>!n.props.checked));assert.deepEqual(logic.readSelections(h.storage,t),[]);
 });
 test('notes stay copyable up to the 2,000-character maximum with no recommended-length wording',()=>{
  assert.equal(logic.noteLengthStatus(1801),'ok');assert.equal(logic.noteLengthStatus(2000),'ok');assert.equal(logic.phisRecommendedLength,undefined);assert.equal(logic.noteLengthStatus(2001),'over');
  const t=templates.find(t=>t.title==='Accuhaler'),h=harness(t);
  h.checks()[0].props.onChange();h.choose('Patient understood.');
- h.field('Editable PHIS counselling note').props.onChange({target:{value:'x'.repeat(1900)}});
+ h.field('Editable MyPhIS counselling note').props.onChange({target:{value:'x'.repeat(1900)}});
  const count=h.find(n=>n.props.role==='status');assert.doesNotMatch(count.props.className,/near-limit/);assert.doesNotMatch(JSON.stringify(count.children),/recommended|1,800/);assert.doesNotMatch(JSON.stringify(h.find(n=>/session-hint/.test(n.props?.className||'')).children),/recommended/);assert.equal(h.button('Copy reviewed note').props.disabled,false);
  h.button('Copy reviewed note').props.onClick();assert.equal(h.copies.length,1);assert.equal(h.copies[0].length,1900);
- h.field('Editable PHIS counselling note').props.onChange({target:{value:'x'.repeat(2001)}});assert.match(h.find(n=>n.props.role==='status').props.className,/over-limit/);assert(h.button('Copy reviewed note').props.disabled);
+ h.field('Editable MyPhIS counselling note').props.onChange({target:{value:'x'.repeat(2001)}});assert.match(h.find(n=>n.props.role==='status').props.className,/over-limit/);assert(h.button('Copy reviewed note').props.disabled);
 });
 test('one-tap outcomes record the full outcome sentence, and device-only outcomes stay on device templates',()=>{
  const device=templates.find(t=>t.title==='Accuhaler'),plain=templates.find(t=>!logic.isDevice(t));
