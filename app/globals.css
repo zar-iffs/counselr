@@ -246,3 +246,24 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 /* Smart Tips: calm tinted side card. */
 .right-panel{background:color-mix(in srgb,var(--accent) 7%,var(--surface));border:1px solid color-mix(in srgb,var(--accent) 22%,transparent);border-top-width:1px}
 .tips-head h3{color:var(--ink)}
+/* No-login, local-first (Dec 2026): request button, welcome strip, favourites export/import */
+.heading .request-button{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:8px 14px;font-size:14px;font-weight:600;margin-left:auto;border:1px solid color-mix(in srgb,var(--blue) 45%,var(--line));color:var(--blue);background:color-mix(in srgb,var(--blue) 7%,transparent)}
+.heading .request-button:hover{background:color-mix(in srgb,var(--blue) 14%,transparent)}
+.heading:not(.compact-heading){flex-direction:row;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+.welcome-strip{display:flex;align-items:flex-start;gap:14px;justify-content:space-between;border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--surface);border-radius:12px;padding:14px 16px;margin:0 0 16px}
+.welcome-strip strong{display:block;font-size:15px;margin-bottom:3px}.welcome-strip span{color:var(--muted);font-size:14px;line-height:1.6}
+.welcome-strip .icon{flex:none;border:0;padding:4px;color:var(--muted)}
+.favourite-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:12px 14px;margin:0 0 16px}
+.favourite-tools p{display:flex;gap:9px;align-items:flex-start;margin:0;flex:1 1 320px;color:var(--muted);font-size:14px;line-height:1.6}.favourite-tools p svg{flex:none;margin-top:3px;color:var(--accent)}
+.favourite-tools>div{display:flex;gap:10px;flex-wrap:wrap}.favourite-tools .secondary{min-height:40px;padding:8px 13px;font-size:14px;display:inline-flex;align-items:center;gap:7px}
+.local-status{align-items:center}.local-status .account-avatar{color:var(--accent)}.local-status .account-details span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.related-video-slot{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.report-update{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--blue);border:0;background:none;padding:4px 0}
+.empty-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.empty-actions .request-button{display:inline-flex;align-items:center;gap:7px}
+.request-modal{max-width:540px}.request-modal p{line-height:1.65}
+.request-actions{justify-content:flex-start;gap:12px}.request-actions a.primary{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border-radius:9px;min-height:44px}
+.request-actions .secondary{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.about-points{margin:4px 0 14px;padding-left:20px;line-height:1.7}.about-points li{margin:4px 0}
+@media(min-width:651px) and (max-width:1100px){.local-status .account-details{display:none}.local-status{justify-content:center}}
+@media(max-width:650px){.heading .request-button{min-height:40px;padding:7px 11px;font-size:13px}.welcome-strip{padding:12px 13px}.welcome-strip span{font-size:13px}.favourite-tools>div{width:100%}.favourite-tools .secondary{flex:1;justify-content:center}}
+.request-actions{margin-bottom:14px}.about-points b{font-weight:700;color:var(--ink)}

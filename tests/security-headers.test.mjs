@@ -13,5 +13,6 @@ test('the report-only policy allows every inline script the pages ship, so it ca
  for(const file of ['index.html','public/privacy.html','public/terms.html'])for(const [,code] of fs.readFileSync(file,'utf8').matchAll(/<script>([\s\S]*?)<\/script>/g)){
   const hash="'sha256-"+crypto.createHash('sha256').update(code).digest('base64')+"'";assert(policy.includes(hash),`${file} inline script needs ${hash} in public/_headers`);
  }
- for(const need of ['https://*.supabase.co','https://www.youtube-nocookie.com','https://cdn.jsdelivr.net','https://fonts.googleapis.com','https://fonts.gstatic.com',"worker-src 'self' blob:"])assert(policy.includes(need),need);
+ for(const need of ['https://www.youtube-nocookie.com','https://fonts.googleapis.com','https://fonts.gstatic.com',"worker-src 'self' blob:"])assert(policy.includes(need),need);
 });
+test('the policy no longer allows account or database hosts',()=>{const policy=value('Content-Security-Policy-Report-Only');assert(!policy.includes('supabase'));assert.match(policy,/connect-src 'self';/)});

@@ -1,1 +1,0 @@
-import*as library from'../../server/library';export const onRequest=({request,env}:any)=>{const fn=(library as any)[request.method];return fn?fn(request,env):new Response('Method not allowed',{status:405})};
