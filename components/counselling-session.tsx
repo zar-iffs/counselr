@@ -1,7 +1,7 @@
 'use client';
 import {useEffect,useState} from 'react';
 import {counsellingPoints,buildNote,readSelections,writeSelections,outcomeChoices,outcomeLabel,pointLabel,phisMaxLength,noteLengthStatus} from '../lib/counselling-session.mjs';
-export default function CounsellingSession({template,onCopy,onPersonalise,onNextPatient}:{template:any;onCopy:(text:string)=>void;onPersonalise:()=>void;onNextPatient?:()=>void}){
+export default function CounsellingSession({template,onCopy,onNextPatient}:{template:any;onCopy:(text:string)=>void;onNextPatient?:()=>void}){
  const model=counsellingPoints(template);
  const [checked,setChecked]=useState<string[]>(()=>readSelections(sessionStorage,template));
  // Ticks restored from earlier in this browser session may belong to a previous patient, so say so until the pharmacist acts on it.
@@ -41,7 +41,6 @@ export default function CounsellingSession({template,onCopy,onPersonalise,onNext
   <div className="note-label">PHIS NOTE · REVIEW AND EDIT, THEN COPY</div>
   <p className="note-reminder">Only selected points are included. Editing the selections, outcome or details rebuilds this preview.</p>
   <textarea className="note" aria-label="Editable PHIS counselling note" value={note} onChange={e=>setEdited(e.target.value)} placeholder="Select the points covered to build your note."/>
-  <button className="text-button save-personalised" onClick={onPersonalise}>Save personalised favourite</button>
   </div>
   {/* Outcome and Copy are one unit: the foot of the sticky right panel on wide screens, a bar pinned to the bottom of the screen on phones. */}
   <div className="session-actions">

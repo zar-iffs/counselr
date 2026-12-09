@@ -2,7 +2,7 @@
   "id": "/",
   "name": "Counselr \u2014 Your medication counselling room",
   "short_name": "Counselr",
-  "description": "Medication counselling checklists, references and videos.",
+  "description": "Medication counselling checklists, references and videos. No login required, nothing sent, favourites remembered on your device.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
