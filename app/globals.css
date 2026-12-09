@@ -267,3 +267,5 @@ main,.content,.workarea,.library,.template-list,.editor{min-width:0}
 @media(min-width:651px) and (max-width:1100px){.local-status .account-details{display:none}.local-status{justify-content:center}}
 @media(max-width:650px){.heading .request-button{min-height:40px;padding:7px 11px;font-size:13px}.welcome-strip{padding:12px 13px}.welcome-strip span{font-size:13px}.favourite-tools>div{width:100%}.favourite-tools .secondary{flex:1;justify-content:center}}
 .request-actions{margin-bottom:14px}.about-points b{font-weight:700;color:var(--ink)}
+footer .sync{white-space:nowrap}@media(max-width:650px){footer .sync{font-size:12.5px;letter-spacing:-.1px}}
+@media(max-width:360px){footer .sync{font-size:11px;letter-spacing:-.2px}}

@@ -4,7 +4,7 @@
 
 Notes, checklists, videos and references. All in one place.
 
-Counselr is a static, local-first web app: **no login, no accounts, nothing sent**. The checklist library, references and videos ship inside the app, and Cloudflare Pages serves it as plain static files. There are no server functions and no database.
+Counselr is a static, local-first web app: **no account needed, no data collected, favourites stay on your device**. The checklist library, references and videos ship inside the app, and Cloudflare Pages serves it as plain static files. There are no server functions and no database.
 
 ## Current state
 

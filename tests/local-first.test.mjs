@@ -32,7 +32,7 @@ test('request links open the user\'s email app with a prefilled message and no p
 });
 test('the app no longer depends on accounts or a remote library',()=>{
  const pkg=JSON.parse(fs.readFileSync('package.json'));assert(!pkg.dependencies['@supabase/supabase-js']);
- for(const file of ['app/page.tsx','components/knowledge-base.tsx','components/video-library.tsx','src/main.tsx']){const s=fs.readFileSync(file,'utf8');assert(!/\/api\/|supabase|auth-client|signIn|Log in/i.test(s),file)}
+ for(const file of ['app/page.tsx','components/knowledge-base.tsx','components/video-library.tsx','src/main.tsx']){const s=fs.readFileSync(file,'utf8');assert(!/\/api\/|supabase|auth-client|signIn|Log in|Nothing sent/i.test(s),file)}
  assert(!fs.existsSync('functions'));
 });
 test('request wording matches the section: checklists, videos and references',async()=>{
