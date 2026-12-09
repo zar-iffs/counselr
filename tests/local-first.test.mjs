@@ -35,3 +35,9 @@ test('the app no longer depends on accounts or a remote library',()=>{
  for(const file of ['app/page.tsx','components/knowledge-base.tsx','components/video-library.tsx','src/main.tsx']){const s=fs.readFileSync(file,'utf8');assert(!/\/api\/|supabase|auth-client|signIn|Log in/i.test(s),file)}
  assert(!fs.existsSync('functions'));
 });
+test('request wording matches the section: checklists, videos and references',async()=>{
+ const {requestCopy}=await import('../lib/request-link.mjs');
+ assert.equal(requestCopy.video.label,'Suggest a video');assert.equal(requestCopy.reference.label,'Suggest a reference');assert.equal(requestCopy.checklist.label,'Request a checklist');
+ assert.match(requestMessage({kind:'video'}).subject,/video suggestion/);assert.match(requestMessage({kind:'reference'}).subject,/reference suggestion/);
+ for(const f of ['components/video-library.tsx','components/knowledge-base.tsx'])assert(!fs.readFileSync(f,'utf8').includes('Request a checklist'),f);
+});
