@@ -6,8 +6,8 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#151d21",
-  "theme_color": "#151d21",
+  "background_color": "#f6f9f9",
+  "theme_color": "#f6f9f9",
   "icons": [
     {
       "src": "/icons/counselr-192.png?v=teal-1",
