@@ -202,6 +202,26 @@
     "status": "Supporting service reference"
   },
   {
+    "id": "asthma-adult-cpg",
+    "title": "Management of Asthma in Adults",
+    "edition": "Second edition · 2024",
+    "publisher": "KKM",
+    "topics": [
+      "Inhalers",
+      "Asthma",
+      "Action plans"
+    ],
+    "url": "https://mymahtas2.moh.gov.my/files/e-CPG_Management_of_Asthma_in_Adults_(Second_Edition)_-_11_4_25.pdf",
+    "checked": "11 Dec 2026",
+    "coverage": "KKM / MaHTAS clinical practice guideline for adult asthma. Used for reliever and MART counselling points.",
+    "points": [
+      "SABA should always be taken together with ICS; avoid SABA-only treatment.",
+      "With ICS-formoterol as reliever (MART), the maximum total dose is 12 puffs a day.",
+      "Check inhaler technique and other modifiable factors before labelling asthma as severe."
+    ],
+    "status": "Counselling context"
+  },
+  {
     "id": "rmtac",
     "title": "Respiratory MTAC Protocol · Asthma/COPD",
     "edition": "Second edition · 2015",
