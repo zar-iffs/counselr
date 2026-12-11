@@ -1439,14 +1439,14 @@
     "id": "kkm-131",
     "title": "Emollient/ Moisturisers",
     "category": "Topical",
-    "text": "Counselled on Emollient/ Moisturisers:\n\n• Regular use: apply the prescribed emollient liberally and repeatedly, especially after washing while skin is still slightly moist.\n• Technique: smooth gently in the direction of hair growth; do not rub vigorously.\n• Soap substitute: demonstrate how the specific preparation is used and rinsed, if prescribed for washing.\n• Other skin medicines: separate emollient and other topical treatments by the advised interval; the KKM checklist suggests 20–30 minutes.\n• Effects: stinging, irritation or folliculitis may occur; review a product that consistently worsens the skin.\n• Safety: emollients can make floors/baths slippery. Keep impregnated clothing/bedding away from flames and smoking.\n• Hygiene/storage: avoid contaminating pots, close the container and follow its labelled storage/expiry.\n\nPatient understood.",
+    "text": "Counselled on Emollient/ Moisturisers:\n\n• Regular use: apply the prescribed emollient liberally, at least 2–4 times a day, especially after washing while skin is still slightly moist.\n• Technique: smooth gently in the direction of hair growth; do not rub vigorously.\n• Soap substitute: put the cream/ointment on cotton wool, wet the body, smear it onto the skin and wash; then wipe off excess with dry cotton wool.\n• Other skin medicines: separate emollient and other topical treatments by the advised interval; the KKM checklist suggests 20–30 minutes.\n• Effects: stinging, irritation or folliculitis may occur; review a product that consistently worsens the skin.\n• Safety: emollients make floors/baths slippery; use a stool, non-slip mat or handrail, and a carer should accompany elderly patients. Keep impregnated clothing/bedding away from flames and smoking.\n• Hygiene/storage: avoid contaminating pots, close the container and follow its labelled storage/expiry.\n\nPatient understood.",
     "checklist": [
-      "**Regular use:** apply the prescribed emollient liberally and repeatedly, especially after washing while skin is still slightly moist.",
+      "**Regular use:** apply the prescribed emollient liberally, at least 2–4 times a day, especially after washing while skin is still slightly moist.",
       "**Technique:** smooth gently in the direction of hair growth; do not rub vigorously.",
-      "**Soap substitute:** demonstrate how the specific preparation is used and rinsed, if prescribed for washing.",
+      "**Soap substitute:** put the cream/ointment on cotton wool, wet the body, smear it onto the skin and wash; then wipe off excess with dry cotton wool.",
       "**Other skin medicines:** separate emollient and other topical treatments by the advised interval; the KKM checklist suggests 20–30 minutes.",
       "**Effects:** stinging, irritation or folliculitis may occur; review a product that consistently worsens the skin.",
-      "**Safety:** emollients can make floors/baths slippery. Keep impregnated clothing/bedding away from flames and smoking.",
+      "**Safety:** emollients make floors/baths slippery; use a stool, non-slip mat or handrail, and a carer should accompany elderly patients. Keep impregnated clothing/bedding away from flames and smoking.",
       "**Hygiene/storage:** avoid contaminating pots, close the container and follow its labelled storage/expiry."
     ],
     "author": "KKM-derived library",
@@ -1461,7 +1461,19 @@
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=416",
     "checklistPage": 416,
     "briefText": "Counselled on Emollient/ Moisturisers: indication and prescribed dose, frequency and duration, correct administration and adherence, relevant adverse effects and their management, storage and safe handling. Patient understood.",
-    "visibility": "shared"
+    "visibility": "shared",
+    "sourceReferences": [
+      {
+        "title": "KKM Counselling Skills Checklists · version 1/2026",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=416",
+        "pages": "Emollient/Moisturisers: PDF p416"
+      },
+      {
+        "title": "KKM · Topical Preparations Counselling Guide for Pharmacist, 1st edition (2018)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=29",
+        "pages": "Emollients (soap substitute, frequency, fall precautions): printed pp22–23: printed p22 / PDF p29"
+      }
+    ]
   },
   {
     "id": "kkm-41",
@@ -3872,12 +3884,14 @@
     "id": "kkm-111",
     "title": "Tar, Topical",
     "category": "Topical",
-    "text": "Counselled on Tar, Topical:\n\n• Select preparation: shampoo and leave-on coal-tar preparations have different application and contact-time instructions.\n• Application: use only on the affected skin; a small test area can help identify irritation before wider use.\n• Shampoo: wet the hair, massage into the affected scalp and leave for the labelled contact time before rinsing.\n• Avoid: eyes, open wounds, inflamed skin, body folds and genital/rectal areas unless specifically directed.\n• Adverse effects: staining, irritation, folliculitis and photosensitivity can occur; report marked irritation.\n• Sun/fire precautions: avoid sun exposure after application as directed; keep flammable products away from flames and ignition sources.\n• Storage: close tightly and protect from heat, moisture and light below 30°C; do not freeze.\n\nPatient understood.",
+    "text": "Counselled on Tar, Topical:\n\n• Select preparation: shampoo, leave-on ointment and bath solution have different application and contact-time instructions.\n• Coal tar in Vaseline (LPC 1%, 3%, 6%): start with 1% and increase strength only as directed. Test a small area first; if irritation occurs, see the doctor. Usually applied at night because of the smell.\n• Coal tar solution 20% bath: add 1 capful (15 ml) to 10 litres of water in a pail; soak for 20 minutes. Do not rinse afterwards with tap water.\n• Scalp (Ung Cocois Co): part the hair, apply to the scalp at night, cover with a towel or shower cap and protect the pillow; shampoo off the next morning.\n• Coal tar and salicylic acid shampoo: use 2 to 3 times a week; leave on for 5 minutes, then rinse. Do not scratch the scalp.\n• Avoid: eyes, open wounds, inflamed skin, face, body folds and genital/rectal areas unless specifically directed.\n• Adverse effects: staining, irritation, folliculitis and photosensitivity can occur; report marked irritation.\n• Sun/fire precautions: avoid sun exposure after application as directed; keep flammable products away from flames and ignition sources.\n• Storage: close tightly and protect from heat, moisture and light below 30°C; do not freeze.\n\nPatient understood.",
     "checklist": [
-      "**Select preparation:** shampoo and leave-on coal-tar preparations have different application and contact-time instructions.",
-      "**Application:** use only on the affected skin; a small test area can help identify irritation before wider use.",
-      "**Shampoo:** wet the hair, massage into the affected scalp and leave for the labelled contact time before rinsing.",
-      "**Avoid:** eyes, open wounds, inflamed skin, body folds and genital/rectal areas unless specifically directed.",
+      "**Select preparation:** shampoo, leave-on ointment and bath solution have different application and contact-time instructions.",
+      "**Coal tar in Vaseline (LPC 1%, 3%, 6%):** start with 1% and increase strength only as directed. Test a small area first; if irritation occurs, see the doctor. Usually applied at night because of the smell.",
+      "**Coal tar solution 20% bath:** add 1 capful (15 ml) to 10 litres of water in a pail; soak for 20 minutes. Do not rinse afterwards with tap water.",
+      "**Scalp (Ung Cocois Co):** part the hair, apply to the scalp at night, cover with a towel or shower cap and protect the pillow; shampoo off the next morning.",
+      "**Coal tar and salicylic acid shampoo:** use 2 to 3 times a week; leave on for 5 minutes, then rinse. Do not scratch the scalp.",
+      "**Avoid:** eyes, open wounds, inflamed skin, face, body folds and genital/rectal areas unless specifically directed.",
       "**Adverse effects:** staining, irritation, folliculitis and photosensitivity can occur; report marked irritation.",
       "**Sun/fire precautions:** avoid sun exposure after application as directed; keep flammable products away from flames and ignition sources.",
       "**Storage:** close tightly and protect from heat, moisture and light below 30°C; do not freeze."
@@ -3894,7 +3908,19 @@
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=360",
     "checklistPage": 360,
     "briefText": "Counselled on Tar, Topical: indication and prescribed dose, frequency and duration, correct administration and adherence, relevant adverse effects and their management, storage and safe handling. Patient understood.",
-    "visibility": "shared"
+    "visibility": "shared",
+    "sourceReferences": [
+      {
+        "title": "KKM Counselling Skills Checklists · version 1/2026",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=360",
+        "pages": "Tar, Topical: PDF p360"
+      },
+      {
+        "title": "KKM · Topical Preparations Counselling Guide for Pharmacist, 1st edition (2018)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=37",
+        "pages": "Tar-based preparations (LPC, coal tar solution 20%, Ung Cocois Co, shampoo): printed p30 / PDF p37"
+      }
+    ]
   },
   {
     "id": "kkm-112",
@@ -5500,5 +5526,234 @@
         "pages": "Pregnancy: printed pp20–21 / PDF pp37–38"
       }
     ]
+  },
+  {
+    "id": "kkm-topical-kmno4",
+    "title": "Potassium Permanganate Solution (KMnO4)",
+    "category": "Topical",
+    "text": "Counselled on Potassium Permanganate Solution (KMnO4):\n\n• Purpose: Dries weeping, oozing or blistering skin (\"dry the wet\"). Use as a wash or final rinse, dab, or wet wrap; stop once the skin is dry, as continued use can crack the skin.\n• Dilute first (5% stock): 2 drops (0.1 ml) in 50 ml normal saline or water gives 1:10,000; 2 drops in 100 ml gives 1:20,000. Use the dilution prescribed. Never apply undiluted; check the label strength, as other strengths need a different dilution.\n• Check the colour: Correctly diluted solution is light pink. Dark purple is too strong (severe dryness, cracked skin, burns); almost colourless is too weak to work. If unsure, do not use it.\n• Use fresh: Prepare just before each use and discard what is left; solution left standing turns brown and no longer works.\n• How to use: Soak gauze or a cloth and apply as a wet wrap or compress, or soak the area, for about 20 minutes. Petroleum jelly on the nails reduces staining.\n• Side effects: Brown staining of skin, nails, clothes, towels and basins; stinging in some people. Report marked irritation.\n• Safety and storage: Never swallow; it can be fatal. If swallowed, go to hospital urgently. Keep tightly closed and labelled, away from children, food, drinks and oral medicines.\n\nPatient understood.",
+    "checklist": [
+      "**Purpose:** Dries weeping, oozing or blistering skin (\"dry the wet\"). Use as a wash or final rinse, dab, or wet wrap; stop once the skin is dry, as continued use can crack the skin.",
+      "**Dilute first (5% stock):** 2 drops (0.1 ml) in 50 ml normal saline or water gives 1:10,000; 2 drops in 100 ml gives 1:20,000. Use the dilution prescribed. Never apply undiluted; check the label strength, as other strengths need a different dilution.",
+      "**Check the colour:** Correctly diluted solution is light pink. Dark purple is too strong (severe dryness, cracked skin, burns); almost colourless is too weak to work. If unsure, do not use it.",
+      "**Use fresh:** Prepare just before each use and discard what is left; solution left standing turns brown and no longer works.",
+      "**How to use:** Soak gauze or a cloth and apply as a wet wrap or compress, or soak the area, for about 20 minutes. Petroleum jelly on the nails reduces staining.",
+      "**Side effects:** Brown staining of skin, nails, clothes, towels and basins; stinging in some people. Report marked irritation.",
+      "**Safety and storage:** Never swallow; it can be fatal. If swallowed, go to hospital urgently. Keep tightly closed and labelled, away from children, food, drinks and oral medicines."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=13",
+    "sourceName": "KKM Topical Preparations Counselling Guide for Pharmacist, 1st ed. (2018)",
+    "page": 13,
+    "status": "Source-derived draft",
+    "original": "",
+    "tags": [
+      "Topical"
+    ],
+    "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=13",
+    "checklistPage": 13,
+    "briefText": "Counselled on Potassium Permanganate Solution (KMnO4): indication, dilution and colour check, correct application and duration, relevant adverse effects and their management, storage and safe handling. Patient understood.",
+    "visibility": "shared",
+    "sourceReferences": [
+      {
+        "title": "KKM · Topical Preparations Counselling Guide for Pharmacist, 1st edition (2018)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=13",
+        "pages": "Potassium permanganate 5%, dilution table and Figure 5: printed p6 / PDF p13"
+      },
+      {
+        "title": "British Association of Dermatologists · Potassium permanganate solution soaks (patient leaflet, March 2026)",
+        "url": "https://www.skinhealthinfo.org.uk/wp-content/uploads/2018/11/Potassium-permanganate-solution-soaks-PIL-Mar-2026.pdf",
+        "pages": "Light-pink colour, fresh solution, nail protection, never swallow, safe storage"
+      },
+      {
+        "title": "NHS England · National Patient Safety Alert: inadvertent oral administration of potassium permanganate (April 2022)",
+        "url": "https://www.england.nhs.uk/wp-content/uploads/2022/04/NaPSA-Inadvertent-oral-administration-of-potassium-permanganate-April-2022.pdf",
+        "pages": "Risk of fatal ingestion; safe storage and labelling"
+      }
+    ],
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "publisher-url",
+      "reason": "KKM Topical Preparations Counselling Guide for Pharmacist (2018); storage and safety points from the product information or patient leaflet listed."
+    }
+  },
+  {
+    "id": "kkm-topical-whitfield",
+    "title": "Whitfield Ointment (Benzoic Acid Compound)",
+    "category": "Topical",
+    "text": "Counselled on Whitfield Ointment (Benzoic Acid Compound):\n\n• Indication: Fungal skin infection such as ringworm (tinea) or athlete's foot; contains benzoic acid 6% with salicylic acid 3%.\n• Apply: Wash the skin with soap and water and dry well. Rub a thin layer into the affected skin only, twice daily.\n• Duration: Treatment may take several weeks (commonly 3 to 6); continue as prescribed and seek review if not improving.\n• Avoid: Eyes, mouth, other mucous membranes and weeping (oozing) lesions. If it gets into the eyes, flush with plenty of water.\n• Side effects: Local irritation or redness; stop and seek advice if severe.\n• Storage: Keep tightly closed below 25°C, out of children's reach. If it has separated after heat, mix before use.\n\nPatient understood.",
+    "checklist": [
+      "**Indication:** Fungal skin infection such as ringworm (tinea) or athlete's foot; contains benzoic acid 6% with salicylic acid 3%.",
+      "**Apply:** Wash the skin with soap and water and dry well. Rub a thin layer into the affected skin only, twice daily.",
+      "**Duration:** Treatment may take several weeks (commonly 3 to 6); continue as prescribed and seek review if not improving.",
+      "**Avoid:** Eyes, mouth, other mucous membranes and weeping (oozing) lesions. If it gets into the eyes, flush with plenty of water.",
+      "**Side effects:** Local irritation or redness; stop and seek advice if severe.",
+      "**Storage:** Keep tightly closed below 25°C, out of children's reach. If it has separated after heat, mix before use."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=25",
+    "sourceName": "KKM Topical Preparations Counselling Guide for Pharmacist, 1st ed. (2018)",
+    "page": 25,
+    "status": "Source-derived draft",
+    "original": "",
+    "tags": [
+      "Topical"
+    ],
+    "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=25",
+    "checklistPage": 25,
+    "briefText": "Counselled on Whitfield Ointment (Benzoic Acid Compound): indication, correct application and duration, relevant adverse effects and their management, storage and safe handling. Patient understood.",
+    "visibility": "shared",
+    "sourceReferences": [
+      {
+        "title": "KKM · Topical Preparations Counselling Guide for Pharmacist, 1st edition (2018)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=25",
+        "pages": "Whitfield ointment: printed p18 / PDF p25"
+      },
+      {
+        "title": "MSF Essential Drugs · Benzoic acid + salicylic acid ointment (Whitfield's ointment)",
+        "url": "https://medicalguidelines.msf.org/viewport/EssDr/english/benzoic-acid-+-salicylic-acid-ointment-whitfields-ointment-16687860.html",
+        "pages": "Duration 3–6 weeks, avoid exudative lesions, storage below 25°C"
+      }
+    ],
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "publisher-url",
+      "reason": "KKM Topical Preparations Counselling Guide for Pharmacist (2018); storage and safety points from the product information or patient leaflet listed."
+    }
+  },
+  {
+    "id": "kkm-topical-tacrolimus",
+    "title": "Tacrolimus Ointment, Topical (0.03% / 0.1%)",
+    "category": "Topical",
+    "text": "Counselled on Tacrolimus Ointment, Topical (0.03% / 0.1%):\n\n• Indication: Steroid-free ointment for moderate to severe eczema (atopic dermatitis) in patients aged 2 years and above; children use the 0.03% strength.\n• Apply: Thin layer to the affected skin twice daily (or as prescribed); rub in gently and completely. Wash hands afterwards unless treating the hands. Do not cover with an occlusive dressing.\n• Emollients: Do not apply a moisturiser to the same area within 2 hours of the ointment.\n• Duration: Improvement is usually seen within 1 week. Continue for 1 more week after the eczema clears, unless told otherwise; seek review if no better after 2 weeks.\n• Avoid: Skin with an active viral infection (e.g. cold sores, chickenpox) or infected skin.\n• Side effects: Burning, stinging or itching, usually settling within the first week; facial flushing or irritation after alcohol; folliculitis or cold sores.\n• Sun: Minimise sun exposure and avoid sunbeds; use sunscreen and protective clothing.\n• Storage: Below 25°C, tube tightly closed, out of children's reach.\n\nPatient understood.",
+    "checklist": [
+      "**Indication:** Steroid-free ointment for moderate to severe eczema (atopic dermatitis) in patients aged 2 years and above; children use the 0.03% strength.",
+      "**Apply:** Thin layer to the affected skin twice daily (or as prescribed); rub in gently and completely. Wash hands afterwards unless treating the hands. Do not cover with an occlusive dressing.",
+      "**Emollients:** Do not apply a moisturiser to the same area within 2 hours of the ointment.",
+      "**Duration:** Improvement is usually seen within 1 week. Continue for 1 more week after the eczema clears, unless told otherwise; seek review if no better after 2 weeks.",
+      "**Avoid:** Skin with an active viral infection (e.g. cold sores, chickenpox) or infected skin.",
+      "**Side effects:** Burning, stinging or itching, usually settling within the first week; facial flushing or irritation after alcohol; folliculitis or cold sores.",
+      "**Sun:** Minimise sun exposure and avoid sunbeds; use sunscreen and protective clothing.",
+      "**Storage:** Below 25°C, tube tightly closed, out of children's reach."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=34",
+    "sourceName": "KKM Topical Preparations Counselling Guide for Pharmacist, 1st ed. (2018)",
+    "page": 34,
+    "status": "Source-derived draft",
+    "original": "",
+    "tags": [
+      "Topical"
+    ],
+    "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=34",
+    "checklistPage": 34,
+    "briefText": "Counselled on Tacrolimus Ointment, Topical (0.03% / 0.1%): indication, age and strength, correct application and duration, relevant adverse effects and their management, storage and safe handling. Patient understood.",
+    "visibility": "shared",
+    "sourceReferences": [
+      {
+        "title": "KKM · Topical Preparations Counselling Guide for Pharmacist, 1st edition (2018)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=34",
+        "pages": "Tacrolimus 0.03% & 0.1% ointment: printed p27 / PDF p34"
+      },
+      {
+        "title": "Protopic 0.1% ointment · Summary of Product Characteristics (emc)",
+        "url": "https://www.medicines.org.uk/emc/product/1608/smpc",
+        "pages": "Emollient 2-hour gap, alcohol flushing, sun/UV, no occlusion, storage below 25°C"
+      }
+    ],
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "publisher-url",
+      "reason": "KKM Topical Preparations Counselling Guide for Pharmacist (2018); storage and safety points from the product information or patient leaflet listed."
+    }
+  },
+  {
+    "id": "kkm-topical-silver-nitrate",
+    "title": "Silver Nitrate Solution, Topical (0.5% / 2% / 5% / 10%)",
+    "category": "Topical",
+    "text": "Counselled on Silver Nitrate Solution, Topical (0.5% / 2% / 5% / 10%):\n\n• Indication: Applied to macerated (soggy) or fissured (cracked) skin as prescribed.\n• Apply with an orange stick: Dip a sharpened orange stick (wooden applicator) into the solution and touch it on the inside of the bottle to remove drips. Hold the moistened tip on the macerated or cracked skin for 1 to 2 minutes.\n• Schedule: Once daily at night, for a maximum of 3 days.\n• Avoid: Normal surrounding skin, eyes and mucous membranes; the solution is caustic.\n• Side effects: Stinging and burning at the site. It stains skin, nails, clothing and linen dark grey to black.\n• Safety and storage: Never swallow. Keep in the original bottle, tightly closed and protected from light, at 20–25°C; do not freeze. Keep out of children's reach.\n\nPatient understood.",
+    "checklist": [
+      "**Indication:** Applied to macerated (soggy) or fissured (cracked) skin as prescribed.",
+      "**Apply with an orange stick:** Dip a sharpened orange stick (wooden applicator) into the solution and touch it on the inside of the bottle to remove drips. Hold the moistened tip on the macerated or cracked skin for 1 to 2 minutes.",
+      "**Schedule:** Once daily at night, for a maximum of 3 days.",
+      "**Avoid:** Normal surrounding skin, eyes and mucous membranes; the solution is caustic.",
+      "**Side effects:** Stinging and burning at the site. It stains skin, nails, clothing and linen dark grey to black.",
+      "**Safety and storage:** Never swallow. Keep in the original bottle, tightly closed and protected from light, at 20–25°C; do not freeze. Keep out of children's reach."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=34",
+    "sourceName": "KKM Topical Preparations Counselling Guide for Pharmacist, 1st ed. (2018)",
+    "page": 34,
+    "status": "Source-derived draft",
+    "original": "",
+    "tags": [
+      "Topical"
+    ],
+    "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=34",
+    "checklistPage": 34,
+    "briefText": "Counselled on Silver Nitrate Solution, Topical (0.5% / 2% / 5% / 10%): indication, strength, correct application and duration, relevant adverse effects and their management, storage and safe handling. Patient understood.",
+    "visibility": "shared",
+    "sourceReferences": [
+      {
+        "title": "KKM · Topical Preparations Counselling Guide for Pharmacist, 1st edition (2018)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=34",
+        "pages": "Silver nitrate 0.5%, 2%, 5% & 10% solution: printed p27 / PDF p34"
+      },
+      {
+        "title": "Silver nitrate monograph (Drugs.com, AHFS)",
+        "url": "https://www.drugs.com/monograph/silver-nitrate.html",
+        "pages": "Staining, caustic to skin and mucous membranes, protect from light, 20–25°C"
+      }
+    ],
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "publisher-url",
+      "reason": "KKM Topical Preparations Counselling Guide for Pharmacist (2018); storage and safety points from the product information or patient leaflet listed."
+    }
+  },
+  {
+    "id": "kkm-topical-dithranol",
+    "title": "Dithranol (Anthralin), Topical",
+    "category": "Topical",
+    "text": "Counselled on Dithranol (Anthralin), Topical:\n\n• Indication: Psoriasis plaques. Not for the face, skin folds (flexures) or genital area.\n• Start low: Begin with a low strength (such as 0.1%) for a week, then increase gradually as directed. Patches usually clear within about 4 to 6 weeks.\n• Short contact: Apply a thin layer to the plaques only, once daily, leave on for 30 minutes (or the prescribed time), then wash off in the shower or bath.\n• Protect: Wash hands after applying or wear gloves. Avoid normal skin and the eyes; if it gets in the eyes, rinse with warm water straight away.\n• Side effects: Mild warmth is common. Burning, soreness or marked redness means the strength is too high or it was left on too long; stop and seek advice.\n• Staining: Stains skin, hair, clothing, bedding, baths and sinks purple-brown. Use old clothes and linen, and clean the bath promptly. Skin staining fades after stopping.\n• Storage: Cool, dry place away from heat and light, out of children's reach.\n\nPatient understood.",
+    "checklist": [
+      "**Indication:** Psoriasis plaques. Not for the face, skin folds (flexures) or genital area.",
+      "**Start low:** Begin with a low strength (such as 0.1%) for a week, then increase gradually as directed. Patches usually clear within about 4 to 6 weeks.",
+      "**Short contact:** Apply a thin layer to the plaques only, once daily, leave on for 30 minutes (or the prescribed time), then wash off in the shower or bath.",
+      "**Protect:** Wash hands after applying or wear gloves. Avoid normal skin and the eyes; if it gets in the eyes, rinse with warm water straight away.",
+      "**Side effects:** Mild warmth is common. Burning, soreness or marked redness means the strength is too high or it was left on too long; stop and seek advice.",
+      "**Staining:** Stains skin, hair, clothing, bedding, baths and sinks purple-brown. Use old clothes and linen, and clean the bath promptly. Skin staining fades after stopping.",
+      "**Storage:** Cool, dry place away from heat and light, out of children's reach."
+    ],
+    "author": "KKM-derived library",
+    "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=38",
+    "sourceName": "KKM Topical Preparations Counselling Guide for Pharmacist, 1st ed. (2018)",
+    "page": 38,
+    "status": "Source-derived draft",
+    "original": "",
+    "tags": [
+      "Topical"
+    ],
+    "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=38",
+    "checklistPage": 38,
+    "briefText": "Counselled on Dithranol (Anthralin), Topical: indication, strength titration, correct application and duration, relevant adverse effects and their management, storage and safe handling. Patient understood.",
+    "visibility": "shared",
+    "sourceReferences": [
+      {
+        "title": "KKM · Topical Preparations Counselling Guide for Pharmacist, 1st edition (2018)",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf#page=38",
+        "pages": "Dithranol (Anthralin): printed p31 / PDF p38"
+      },
+      {
+        "title": "Patient.info · Dithranol for psoriasis (patient leaflet)",
+        "url": "https://patient.info/medicine/dithranol-for-psoriasis-dithrocream",
+        "pages": "Once daily, wash hands, eye rinse, staining, burning means too strong, storage"
+      }
+    ],
+    "sourceClassification": {
+      "label": "kkm-derived",
+      "method": "publisher-url",
+      "reason": "KKM Topical Preparations Counselling Guide for Pharmacist (2018); storage and safety points from the product information or patient leaflet listed."
+    }
   }
 ]
