@@ -3259,7 +3259,7 @@
     "id": "kkm-139",
     "title": "Pressurised Metered-dose Inhaler (pMDI)",
     "category": "Inhalers",
-    "text": "Counselled on Pressurised Metered-dose Inhaler (pMDI):\n\n• Check/prime: confirm remaining doses, expiry and a clear mouthpiece; priming sprays and non-use intervals are product-specific.\n• Prepare: remove cap and hold upright; shake suspension pMDIs as directed. Solution products may not require shaking.\n• Exhale: sit/stand upright and breathe out fully away from the device.\n• Coordinate: seal lips around the mouthpiece; begin a slow deep inhalation and press the canister once at its start.\n• Continue: keep breathing in slowly and deeply for about 4–5 seconds.\n• Hold: remove the inhaler and hold the breath for 5–10 seconds or as comfortable, then exhale gently.\n• Repeat: wait about 30–60 seconds before another prescribed puff and repeat the preparation steps.\n• Finish/care: recap; rinse/gargle and spit after an inhaled corticosteroid. Cleaning depends on the exact product; do not immerse the metal canister.\n• Assess: observe a return demonstration and consider a compatible spacer if coordination is difficult.\n• Storage: Store in a clean, cool, dry place away from extreme heat and humidity (not in cars or bathrooms), out of children’s reach.\n\nPatient understood and able to demonstrate the technique.",
+    "text": "Counselled on Pressurised Metered-dose Inhaler (pMDI):\n\n• Check/prime: confirm remaining doses, expiry and a clear mouthpiece; priming sprays and non-use intervals are product-specific.\n• Prepare: remove cap and hold upright; shake suspension pMDIs as directed. Solution products may not require shaking.\n• Exhale: sit/stand upright and breathe out fully away from the device.\n• Coordinate: seal lips around the mouthpiece; begin a slow deep inhalation and press the canister once at its start.\n• Continue: keep breathing in slowly and deeply for about 4–5 seconds.\n• Hold: remove the inhaler and hold the breath for 5–10 seconds or as comfortable, then exhale gently.\n• Repeat: wait about 30–60 seconds before another prescribed puff and repeat the preparation steps.\n• Finish/care: recap; rinse/gargle and spit after an inhaled corticosteroid. Cleaning depends on the exact product; do not immerse the metal canister.\n• Two inhalers: reliever (e.g. salbutamol) vs ICS preventer (e.g. budesonide). KKM and GINA set no fixed gap between them; allow about 30–60 seconds between puffs. If prescribed ICS with each reliever use, take it straight after the reliever.\n• SMART/MART: only with ICS-formoterol (e.g. budesonide-formoterol): use the same inhaler for daily maintenance and 1 extra inhalation when needed for symptoms. Seek care if more than 12 inhalations in total are needed in 24 hours or symptoms worsen. Not for salmeterol- or vilanterol-based inhalers.\n• Assess: observe a return demonstration and consider a compatible spacer if coordination is difficult.\n• Storage: Store in a clean, cool, dry place away from extreme heat and humidity (not in cars or bathrooms), out of children’s reach.\n\nPatient understood and able to demonstrate the technique.",
     "checklist": [
       "**Check/prime:** confirm remaining doses, expiry and a clear mouthpiece; priming sprays and non-use intervals are product-specific.",
       "**Prepare:** remove cap and hold upright; shake suspension pMDIs as directed. Solution products may not require shaking.",
@@ -3269,6 +3269,8 @@
       "**Hold:** remove the inhaler and hold the breath for 5–10 seconds or as comfortable, then exhale gently.",
       "**Repeat:** wait about 30–60 seconds before another prescribed puff and repeat the preparation steps.",
       "**Finish/care:** recap; rinse/gargle and spit after an inhaled corticosteroid. Cleaning depends on the exact product; do not immerse the metal canister.",
+      "**Two inhalers:** reliever (e.g. salbutamol) vs ICS preventer (e.g. budesonide). KKM and GINA set no fixed gap between them; allow about 30–60 seconds between puffs. If prescribed ICS with each reliever use, take it straight after the reliever.",
+      "**SMART/MART:** only with ICS-formoterol (e.g. budesonide-formoterol): use the same inhaler for daily maintenance and 1 extra inhalation when needed for symptoms. Seek care if more than 12 inhalations in total are needed in 24 hours or symptoms worsen. Not for salmeterol- or vilanterol-based inhalers.",
       "**Assess:** observe a return demonstration and consider a compatible spacer if coordination is difficult.",
       "**Storage:** Store in a clean, cool, dry place away from extreme heat and humidity (not in cars or bathrooms), out of children’s reach."
     ],
@@ -3284,7 +3286,19 @@
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=439",
     "checklistPage": 439,
     "briefText": "Counselled on Pressurised Metered-dose Inhaler (pMDI): indication, prescribed regimen, device preparation, correct inhalation technique, device care, storage and remaining-dose checks. Mouth rinsing discussed where applicable. Patient understood and able to demonstrate the technique.",
-    "visibility": "shared"
+    "visibility": "shared",
+    "sourceReferences": [
+      {
+        "title": "KKM Counselling Skills Checklists · version 1/2026",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=439",
+        "pages": "pMDI: printed pp48–50 / PDF p439 onwards"
+      },
+      {
+        "title": "GINA Summary Guide 2026 · Global Initiative for Asthma",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=24",
+        "pages": "MART: pp24, 29–30, 33–34; ICS taken with SABA: pp22, 25"
+      }
+    ]
   },
   {
     "id": "kkm-140",
@@ -4130,7 +4144,7 @@
     "id": "kkm-144",
     "title": "Turbuhaler",
     "category": "Inhalers",
-    "text": "Counselled on Turbuhaler:\n\n• New device: prime a newly opened Turbuhaler by the leaflet’s initial loading sequence; this is separate from routine dose loading.\n• Load: remove cover, hold upright with grip at the bottom and twist the grip fully one way then back until it clicks.\n• Keep upright: do not hold the mouthpiece while twisting or shake/tip the loaded device.\n• Exhale: breathe out fully away from it, then seal lips around the mouthpiece without blocking air vents.\n• Inhale: breathe in forcefully and deeply through the mouth.\n• Hold: remove and hold breath for 5–10 seconds or as comfortable; exhale away.\n• Repeat: load a fresh dose for each additional prescribed inhalation, then replace the cover tightly.\n• Finish/care: rinse/gargle and spit after steroid-containing products; keep dry and wipe with a dry cloth, not water.\n• Assess: check the dose indicator and observe loading and inspiratory effort; clarify maintenance/reliever instructions for the actual medicine.\n\nPatient understood and able to demonstrate the technique.",
+    "text": "Counselled on Turbuhaler:\n\n• New device: prime a newly opened Turbuhaler by the leaflet’s initial loading sequence; this is separate from routine dose loading.\n• Load: remove cover, hold upright with grip at the bottom and twist the grip fully one way then back until it clicks.\n• Keep upright: do not hold the mouthpiece while twisting or shake/tip the loaded device.\n• Exhale: breathe out fully away from it, then seal lips around the mouthpiece without blocking air vents.\n• Inhale: breathe in forcefully and deeply through the mouth.\n• Hold: remove and hold breath for 5–10 seconds or as comfortable; exhale away.\n• Repeat: load a fresh dose for each additional prescribed inhalation, then replace the cover tightly.\n• Finish/care: rinse/gargle and spit after steroid-containing products; keep dry and wipe with a dry cloth, not water.\n• SMART/MART: only with ICS-formoterol (e.g. budesonide-formoterol): use the same inhaler for daily maintenance and 1 extra inhalation when needed for symptoms. Seek care if more than 12 inhalations in total are needed in 24 hours or symptoms worsen. Not for salmeterol- or vilanterol-based inhalers.\n• Assess: check the dose indicator and observe loading and inspiratory effort.\n\nPatient understood and able to demonstrate the technique.",
     "checklist": [
       "**New device:** prime a newly opened Turbuhaler by the leaflet’s initial loading sequence; this is separate from routine dose loading.",
       "**Load:** remove cover, hold upright with grip at the bottom and twist the grip fully one way then back until it clicks.",
@@ -4140,7 +4154,8 @@
       "**Hold:** remove and hold breath for 5–10 seconds or as comfortable; exhale away.",
       "**Repeat:** load a fresh dose for each additional prescribed inhalation, then replace the cover tightly.",
       "**Finish/care:** rinse/gargle and spit after steroid-containing products; keep dry and wipe with a dry cloth, not water.",
-      "**Assess:** check the dose indicator and observe loading and inspiratory effort; clarify maintenance/reliever instructions for the actual medicine."
+      "**SMART/MART:** only with ICS-formoterol (e.g. budesonide-formoterol): use the same inhaler for daily maintenance and 1 extra inhalation when needed for symptoms. Seek care if more than 12 inhalations in total are needed in 24 hours or symptoms worsen. Not for salmeterol- or vilanterol-based inhalers.",
+      "**Assess:** check the dose indicator and observe loading and inspiratory effort."
     ],
     "author": "KKM-derived library",
     "source": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=455",
@@ -4154,7 +4169,19 @@
     "checklistSource": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=455",
     "checklistPage": 455,
     "briefText": "Counselled on Turbuhaler: indication, prescribed regimen, device preparation, correct inhalation technique, device care, storage and remaining-dose checks. Mouth rinsing discussed where applicable. Patient understood and able to demonstrate the technique.",
-    "visibility": "shared"
+    "visibility": "shared",
+    "sourceReferences": [
+      {
+        "title": "KKM Counselling Skills Checklists · version 1/2026",
+        "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/borang-penilaian-kemahiran-kaunseling-ver.1.2026.pdf#page=455",
+        "pages": "Turbuhaler: printed p64 / PDF p455 onwards"
+      },
+      {
+        "title": "GINA Summary Guide 2026 · Global Initiative for Asthma",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=24",
+        "pages": "MART: pp24, 29–30, 33–34"
+      }
+    ]
   },
   {
     "id": "kkm-145",

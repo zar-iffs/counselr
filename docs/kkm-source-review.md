@@ -19,6 +19,8 @@ This file records which KKM source each shared template in `lib/shared-seed.json
 
 Points that are kept but are **not** in the checklist (taken from product information or standard practice): nystatin denture and feeding-item hygiene; methotrexate trimethoprim/co-trimoxazole warning; lamotrigine and oestrogen-containing contraceptives; amitriptyline and mirtazapine usually taken at night.
 
+Asthma inhaler points added 11 Dec 2026 from the **GINA Summary Guide 2026** (pp22–25, 29–30, 33–34), because the KKM checklist ver. 1/2026 has no SMART/MART content and no interval between a salbutamol and a budesonide inhaler: SMART/MART with ICS-formoterol (pMDI and Turbuhaler) and the two-inhaler point (pMDI). Neither KKM nor GINA states a fixed gap between salbutamol and an ICS inhaler; the 30–60 seconds wording reuses KKM's interval between puffs, and GINA only says to take ICS straight after SABA where ICS is prescribed with each reliever use.
+
 ## How to re-check when KKM publishes a new version
 
 1. Download the new PDF (the site may block cloud servers; download it on your own computer and upload it if so).

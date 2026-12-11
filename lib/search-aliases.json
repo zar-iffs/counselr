@@ -824,6 +824,21 @@
       "ids": [
         "kkm-142"
       ]
+    },
+    {
+      "terms": [
+        "smart",
+        "mart",
+        "maintenance and reliever",
+        "single maintenance and reliever",
+        "ics-formoterol",
+        "reliever and preventer",
+        "salbutamol budesonide"
+      ],
+      "ids": [
+        "kkm-144",
+        "kkm-139"
+      ]
     }
   ]
 }
