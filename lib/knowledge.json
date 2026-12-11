@@ -262,6 +262,28 @@
     "status": "Counselling summary"
   },
   {
+    "id": "npra-symbicort-turbuhaler",
+    "title": "Symbicort Turbuhaler · NPRA-hosted package insert",
+    "edition": "80/4.5 and 160/4.5 µg · revised 30 Sep 2024",
+    "publisher": "KKM / NPRA",
+    "topics": [
+      "Inhalers",
+      "Asthma",
+      "COPD",
+      "Budesonide-formoterol"
+    ],
+    "url": "https://quest3plus.bpfk.gov.my/front-end/attachment/668/pharma/210780/V_99100_20241023_093242_D3.pdf",
+    "checked": "11 Dec 2026",
+    "coverage": "Malaysian product information for budesonide-formoterol Turbuhaler: reliever-only, maintenance-plus-reliever (SMART) and fixed maintenance regimens, dose limits and device handling.",
+    "points": [
+      "SMART (age 12+): daily maintenance dose plus 1 inhalation as needed, a further one after a few minutes if symptoms persist; no more than 6 on one occasion.",
+      "More than 8 inhalations a day is not normally needed; up to 12 can be used for a limited period. Reassess after 3 days of worsening symptoms.",
+      "Rinse the mouth after maintenance doses; also after as-needed doses if thrush occurs.",
+      "Not recommended for SMART or reliever-only use in children under 12. No interval with other inhalers is stated."
+    ],
+    "status": "Product-specific reference"
+  },
+  {
     "id": "cdc-rinse",
     "title": "Safe Nasal and Sinus Rinsing",
     "edition": "CDC · updated 2025",
