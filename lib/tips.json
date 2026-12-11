@@ -270,6 +270,16 @@
     "kind": "Counselling"
   },
   {
+    "id": "gina-mart",
+    "title": "SMART uses one inhaler for both",
+    "text": "On maintenance-and-reliever therapy, the same ICS-formoterol inhaler is the daily maintenance and the reliever. Only ICS-formoterol inhalers are used this way.",
+    "reference": "gina",
+    "topics": [
+      "Inhalers"
+    ],
+    "kind": "Counselling"
+  },
+  {
     "id": "gold-coaching",
     "title": "COPD: turn advice into a skill",
     "text": "Ask the patient to practise how they will respond to worsening symptoms, using their individual action plan.",
