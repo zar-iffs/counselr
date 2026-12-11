@@ -16,6 +16,7 @@ This file records which KKM source each shared template in `lib/shared-seed.json
 | Date | Source version | Scope | Result |
 |---|---|---|---|
 | 26 Nov 2026 | Checklist ver. 1/2026 (text copy of the PDF supplied by Zar) | The 21 templates edited in PR #2, plus a storage check of every template sourced from the checklist | The 21 edits were compared section by section with the checklist and corrected to match it (for example: GTN 3-dose rule, emergency contraception 2-hour vomiting window, iron and lithium interaction intervals). The checklist marks Storage as mandatory, and 48 templates had no storage point, so one was added from each checklist page. 7 templates were moved to a better-fitting category. The other templates were not re-read line by line in this pass. |
+| 11 Dec 2026 | Checklist ver. 1/2026 (text copy) | Cleaning section (marked mandatory) of all 9 inhaler and VHC checklists | Added a Cleaning point to each from its KKM page: dry wipe for Accuhaler, Breezhaler, Ellipta and Turbuhaler (Turbuhaler also matches the Symbicort insert); damp wipe for Respimat; weekly casing rinse for pMDI; weekly cleaning per product insert for the three VHCs, because KKM gives no generic VHC steps. |
 
 Points that are kept but are **not** in the checklist (taken from product information or standard practice): nystatin denture and feeding-item hygiene; methotrexate trimethoprim/co-trimoxazole warning; lamotrigine and oestrogen-containing contraceptives; amitriptyline and mirtazapine usually taken at night.
 
