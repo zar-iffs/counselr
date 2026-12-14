@@ -537,10 +537,10 @@
     },
     {
       "terms": [
-        "calcitriol",
-        "alfacalcidol",
-        "rocaltrol",
-        "one-alpha"
+        "calcipotriol",
+        "daivobet",
+        "xamiol",
+        "daivonex"
       ],
       "ids": [
         "kkm-121"
@@ -838,6 +838,91 @@
       "ids": [
         "kkm-144",
         "kkm-139"
+      ]
+    },
+    {
+      "terms": [
+        "potassium permanganate",
+        "pot permanganate",
+        "kmno4",
+        "permanganate",
+        "condy",
+        "pp soak",
+        "wet wrap",
+        "weeping skin"
+      ],
+      "ids": [
+        "kkm-topical-kmno4"
+      ]
+    },
+    {
+      "terms": [
+        "whitfield",
+        "whitfield's",
+        "benzoic acid",
+        "benzoic acid compound"
+      ],
+      "ids": [
+        "kkm-topical-whitfield"
+      ]
+    },
+    {
+      "terms": [
+        "protopic",
+        "tacrolimus ointment",
+        "topical tacrolimus",
+        "calcineurin inhibitor"
+      ],
+      "ids": [
+        "kkm-topical-tacrolimus"
+      ]
+    },
+    {
+      "terms": [
+        "silver nitrate",
+        "agno3",
+        "orange stick"
+      ],
+      "ids": [
+        "kkm-topical-silver-nitrate"
+      ]
+    },
+    {
+      "terms": [
+        "dithranol",
+        "anthralin",
+        "dithrocream"
+      ],
+      "ids": [
+        "kkm-topical-dithranol"
+      ]
+    },
+    {
+      "terms": [
+        "coal tar",
+        "lpc",
+        "liquor picis carbonis",
+        "ung cocois",
+        "cocois",
+        "sebitar",
+        "coal tar bath"
+      ],
+      "ids": [
+        "kkm-111"
+      ]
+    },
+    {
+      "terms": [
+        "emulsifying ointment",
+        "liquid paraffin",
+        "soft paraffin",
+        "vaseline",
+        "glycerin aqueous cream",
+        "urea cream",
+        "soap substitute"
+      ],
+      "ids": [
+        "kkm-131"
       ]
     }
   ]

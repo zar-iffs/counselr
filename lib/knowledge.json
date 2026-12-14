@@ -44,6 +44,25 @@
     "status": "156 checklists adapted"
   },
   {
+    "id": "kkm-topical-guide",
+    "title": "Topical Preparations Counselling Guide for Pharmacist",
+    "edition": "First edition · 2018 (published 1 Aug 2019)",
+    "publisher": "KKM",
+    "topics": [
+      "Topical",
+      "Dermatology"
+    ],
+    "url": "https://pharmacy.moh.gov.my/sites/default/files/document-upload/topical-preparation-counselling-guide-pharmacist-ed1.2018-01.08.2019.pdf",
+    "checked": "11 Dec 2026",
+    "coverage": "Counselling points for topical preparations in the MOH formulary: skin infections, scabies and lice, fungal infections, warts, eczema, psoriasis and acne. Source for potassium permanganate dilution, Whitfield ointment, topical tacrolimus, silver nitrate, dithranol and tar preparations.",
+    "points": [
+      "Potassium permanganate 5%: 2 drops (0.1 ml) in 50 ml gives 1:10,000; in 100 ml gives 1:20,000. Use fresh; stop once the skin is dry (printed p6).",
+      "Apply emollient first and wait several minutes before a topical corticosteroid; apply creams before ointments (Appendix iii).",
+      "'Wet the dry' with emollients and 'dry the wet' with potassium permanganate (Appendix iii)."
+    ],
+    "status": "Counselling summary"
+  },
+  {
     "id": "fukkm",
     "title": "FUKKM · MOH Medicines Formulary",
     "edition": "Live online formulary",

@@ -36,3 +36,4 @@ test('body-only matches explain themselves with a snippet, and words must start 
 test('an empty query keeps every template in its original order',()=>{
  assert.deepEqual(searchTemplates(templates,'  ',aliases).map(r=>r.template.id),templates.map(t=>t.id));
 });
+test('topical guide preparations are findable by common names',()=>{for(const [q,id] of [['potassium permanganate','kkm-topical-kmno4'],['kmno4','kkm-topical-kmno4'],['whitfield','kkm-topical-whitfield'],['protopic','kkm-topical-tacrolimus'],['silver nitrate','kkm-topical-silver-nitrate'],['anthralin','kkm-topical-dithranol'],['ung cocois','kkm-111'],['emulsifying ointment','kkm-131']])assert.equal(searchTemplates(templates,q,aliases)[0]?.template.id,id,q);assert(!searchTemplates(templates,'calcitriol',aliases).some(r=>r.template.id==='kkm-121'));});
