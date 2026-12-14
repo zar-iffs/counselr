@@ -17,10 +17,10 @@ test('selections survive reopening, stay per template, invalidate changed conten
  logic.syncSelectionAccount(s,'');logic.writeSelections(s,a,points);assert.deepEqual(logic.readSelections(s,a),points);assert.deepEqual(logic.readSelections(s,b),[]);assert.deepEqual(logic.readSelections(s,{...a,text:a.text+' changed'}),[]);
  logic.syncSelectionAccount(s,'');assert.deepEqual(logic.readSelections(s,a),points);logic.syncSelectionAccount(s,'account-a');assert.deepEqual(logic.readSelections(s,a),[]);logic.writeSelections(s,a,points);logic.syncSelectionAccount(s,'account-b');assert.deepEqual(logic.readSelections(s,a),[]);logic.writeSelections(s,a,points);logic.clearSelections(s);assert.deepEqual(logic.readSelections(s,a),[]);assert.deepEqual(logic.readSelections(storage(),a),[]);
 });
-function harness(template,s=storage()){
+function harness(template,s=storage(),local){
  const slots=[];let index=0;const React={useEffect(){},useState(init){const i=index++;if(!(i in slots))slots[i]=typeof init==='function'?init():init;return[slots[i],v=>slots[i]=typeof v==='function'?v(slots[i]):v]},createElement(type,props,...children){return{type,props:props||{},children:children.flat()}}};
  const exports={},copies=[];const code=ts.transpileModule(fs.readFileSync('components/counselling-session.tsx','utf8'),{compilerOptions:{jsx:ts.JsxEmit.React,module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText;
- vm.runInNewContext(code,{exports,React,require:n=>n==='react'?React:logic,sessionStorage:s});
+ vm.runInNewContext(code,{exports,React,require:n=>n==='react'?React:logic,sessionStorage:s,...(local?{localStorage:local}:{})});
  function render(){index=0;return exports.default({template,onCopy:t=>copies.push(t),onPersonalise(){}})}
  const nodes=(node)=>!node||typeof node!=='object'?[]:[node,...(node.children||[]).flatMap(nodes)];
  const find=(predicate)=>nodes(render()).find(predicate);
@@ -105,11 +105,30 @@ test('phones: the note bar stays hidden until a point is ticked, then a slim bar
  h.choose('Patient understood.');toggle().props.onClick();assert.match(bar().props.className,/sheet-closed/);assert.match(text(toggle()),/Ready to copy/);
  toggle().props.onClick();h.button('Reset selections').props.onClick();assert.match(bar().props.className,/no-ticks/);assert.match(bar().props.className,/sheet-closed/);
 });
-test('collapsed note bar only applies to phone widths; tablets and desktops keep the full bar',()=>{
+test('collapsed note bar applies to phones and portrait tablets with a single-column editor; landscape tablets and desktops keep the full bar',()=>{
  const css=fs.readFileSync('app/globals.css','utf8');
- assert.match(css,/\.session-bar-toggle\{display:none\}/);
- const phone=css.slice(css.lastIndexOf('@media(max-width:650px){\n.session-actions.no-ticks'));
- assert.match(phone,/^@media\(max-width:650px\)\{\n\.session-actions\.no-ticks\{display:none\}/);
- assert.match(phone,/\.session-actions\.sheet-closed>:not\(\.session-bar-toggle\)\{display:none\}/);
- assert.match(phone,/\.session-bar-toggle\{display:flex/);
+ assert.match(css,/\.session-bar-toggle,\.note-bar-setting\{display:none\}/);
+ const at=css.indexOf('@media(max-width:650px),(max-width:1100px) and (orientation:portrait){\n@container (max-width:759px){');assert(at>0);
+ const block=css.slice(at);
+ assert.match(block,/\.session-actions\.bar-after-tick\.no-ticks\{display:none\}/);
+ assert.match(block,/\.session-actions\.bar-after-tick\.sheet-closed>:not\(\.session-bar-toggle\)\{display:none\}/);
+ assert.match(block,/\.session-actions\.bar-after-tick \.session-bar-toggle\{display:flex/);
+ assert.match(block,/\.note-bar-setting\{display:flex/);
+ // "Always show" has no collapse rules of its own, so it keeps the full bar.
+ assert.doesNotMatch(css,/\.bar-always[^{]*\{display:none/);
+});
+test('note bar setting defaults to show after first tick, switches to always show, and is remembered on the device',()=>{
+ assert.equal(logic.readNoteBarMode(storage()),'after-tick');assert.equal(logic.readNoteBarMode(null),'after-tick');assert.equal(logic.readNoteBarMode({getItem(){throw new Error('blocked')}}),'after-tick');
+ const t=templates.find(t=>t.title==='Accuhaler'),local=storage(),h=harness(t,storage(),local);
+ const bar=()=>h.find(n=>/(^| )session-actions( |$)/.test(n.props?.className||''));
+ const option=label=>h.find(n=>n.type==='button'&&/note-bar-option/.test(n.props.className||'')&&n.children.includes(label));
+ const text=n=>typeof n==='object'&&n?(n.children||[]).map(text).join(''):String(n??'');
+ assert.match(bar().props.className,/bar-after-tick/);assert.equal(option('Show after first tick').props['aria-pressed'],true);assert.equal(option('Always show').props['aria-pressed'],false);
+ assert.match(text(h.find(n=>n.props?.className==='note-bar-setting')),/^Note bar/);
+ option('Always show').props.onClick();
+ assert.match(bar().props.className,/bar-always/);assert.equal(option('Always show').props['aria-pressed'],true);assert.equal(local.getItem(logic.noteBarKey),'always');
+ const reopened=harness(t,storage(),local);assert.match(reopened.find(n=>/(^| )session-actions( |$)/.test(n.props?.className||'')).props.className,/bar-always/);
+ // Outcome radios are unaffected by the setting buttons.
+ assert(reopened.outcomes().every(n=>n.props['aria-checked']===false));
+ option('Show after first tick').props.onClick();assert.equal(local.getItem(logic.noteBarKey),'after-tick');assert.match(bar().props.className,/bar-after-tick/);
 });
