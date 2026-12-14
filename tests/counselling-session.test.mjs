@@ -88,3 +88,28 @@ test('individualised details join the note as plain sentences, without a field l
  assert.equal(logic.noteDetails('   \n '),'');
  assert.equal(logic.buildNote(model,model.points,'Patient verbalised understanding.',''),'Counselled on Amlodipine:\n• Daily use: Take at a consistent time.\n• Missed dose: Never double.\nPatient verbalised understanding.');
 });
+
+test('phones: the note bar stays hidden until a point is ticked, then a slim bar opens into the outcome and Copy sheet',()=>{
+ const t=templates.find(t=>t.title==='Accuhaler'),h=harness(t);
+ const bar=()=>h.find(n=>/(^| )session-actions( |$)/.test(n.props?.className||''));
+ const toggle=()=>h.find(n=>n.props?.className==='session-bar-toggle');
+ const text=n=>typeof n==='object'&&n?(n.children||[]).map(text).join(''):String(n??'');
+ assert.match(bar().props.className,/no-ticks/);assert.match(bar().props.className,/sheet-closed/);
+ h.checks()[0].props.onChange();
+ assert.match(bar().props.className,/has-ticks/);assert.equal(toggle().props['aria-expanded'],false);
+ assert.match(text(toggle()),/Note · 1 point ticked/);assert.match(text(toggle()),/Outcome needed/);
+ h.checks()[1].props.onChange();assert.match(text(toggle()),/2 points ticked/);
+ toggle().props.onClick();assert.match(bar().props.className,/sheet-open/);assert.equal(toggle().props['aria-expanded'],true);
+ // The sheet holds the same outcome chips, counter and Copy as before.
+ assert(h.outcomes().length);assert(h.find(n=>n.props.role==='status'));assert(h.button('Copy reviewed note'));
+ h.choose('Patient understood.');toggle().props.onClick();assert.match(bar().props.className,/sheet-closed/);assert.match(text(toggle()),/Ready to copy/);
+ toggle().props.onClick();h.button('Reset selections').props.onClick();assert.match(bar().props.className,/no-ticks/);assert.match(bar().props.className,/sheet-closed/);
+});
+test('collapsed note bar only applies to phone widths; tablets and desktops keep the full bar',()=>{
+ const css=fs.readFileSync('app/globals.css','utf8');
+ assert.match(css,/\.session-bar-toggle\{display:none\}/);
+ const phone=css.slice(css.lastIndexOf('@media(max-width:650px){\n.session-actions.no-ticks'));
+ assert.match(phone,/^@media\(max-width:650px\)\{\n\.session-actions\.no-ticks\{display:none\}/);
+ assert.match(phone,/\.session-actions\.sheet-closed>:not\(\.session-bar-toggle\)\{display:none\}/);
+ assert.match(phone,/\.session-bar-toggle\{display:flex/);
+});
