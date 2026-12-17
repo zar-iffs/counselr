@@ -31,7 +31,7 @@ The output folder is `dist`. CI runs tests and the build on every pull request.
 1. Connect this repository to Cloudflare Pages. Build command: `npm run build`. Output directory: `dist`. Production branch: `main`. Set `NODE_VERSION` to `22` or newer.
 2. No runtime variables are needed. `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` are no longer read and can be deleted.
 
-Security headers live in `public/_headers`. Framing is blocked and a full Content Security Policy runs in report-only mode with `connect-src 'self'`. To enforce it later, open a Pages preview, check the browser console for `Content-Security-Policy-Report-Only` messages while using the app and playing a video, then rename the header to `Content-Security-Policy`. Editing an inline `<script>` changes its hash; `tests/security-headers.test.mjs` fails until the hash in `_headers` is updated.
+Security headers live in `public/_headers`. Framing is blocked and a full Content Security Policy is enforced with `connect-src 'self'`. Any new third-party host (fonts, video, analytics) must be added to it, or the browser blocks it. Editing an inline `<script>` changes its hash; `tests/security-headers.test.mjs` fails until the hash in `_headers` is updated.
 
 The earlier Supabase account service (login, personal checklists, contributed references and videos) was removed in December 2026. Its code remains in Git history.
 
