@@ -1,18 +1,24 @@
 'use client';
 import {useEffect,useState} from 'react';
-import {counsellingPoints,buildNote,readSelections,writeSelections,outcomeChoices,outcomeLabel,pointLabel,phisMaxLength,noteLengthStatus} from '../lib/counselling-session.mjs';
+import {ChevronUp} from 'lucide-react';
+import {counsellingPoints,buildNote,readSelections,writeSelections,outcomeChoices,outcomeLabel,pointLabel,phisMaxLength,noteLengthStatus,readNoteBarMode,writeNoteBarMode} from '../lib/counselling-session.mjs';
 export default function CounsellingSession({template,onCopy,onNextPatient}:{template:any;onCopy:(text:string)=>void;onNextPatient?:()=>void}){
  const model=counsellingPoints(template);
  const [checked,setChecked]=useState<string[]>(()=>readSelections(sessionStorage,template));
  // Ticks restored from earlier in this browser session may belong to a previous patient, so say so until the pharmacist acts on it.
  const [carried,setCarried]=useState<number>(()=>readSelections(sessionStorage,template).length);
  const [copied,setCopied]=useState(false);
+ // Phones and portrait tablets: the outcome and Copy bar stays out of the way while revising. It appears as a slim bar once a point is ticked and opens into a sheet on tap.
+ const [sheetOpen,setSheetOpen]=useState(false);
+ const deviceStorage=()=>typeof localStorage==='undefined'?null:localStorage;
+ const [barMode,setBarMode]=useState<string>(()=>readNoteBarMode(deviceStorage()));
+ function chooseBarMode(mode:string){setBarMode(mode);writeNoteBarMode(deviceStorage(),mode);setSheetOpen(false)}
  const [outcome,setOutcome]=useState(''),[custom,setCustom]=useState(''),[details,setDetails]=useState(''),[edited,setEdited]=useState<string|null>(null);
  const actualOutcome=outcome==='Other'?custom:outcome;
  const note=edited??buildNote(model,checked,actualOutcome,details);
  function toggle(point:string){const next=checked.includes(point)?checked.filter(p=>p!==point):[...checked,point];setChecked(next);writeSelections(sessionStorage,template,next);setEdited(null)}
- function reset(){setChecked([]);writeSelections(sessionStorage,template,[]);setOutcome('');setCustom('');setDetails('');setEdited(null);setCarried(0)}
- function clearCarried(){setChecked([]);writeSelections(sessionStorage,template,[]);setEdited(null);setCarried(0)}
+ function reset(){setChecked([]);writeSelections(sessionStorage,template,[]);setOutcome('');setCustom('');setDetails('');setEdited(null);setCarried(0);setSheetOpen(false)}
+ function clearCarried(){setChecked([]);writeSelections(sessionStorage,template,[]);setEdited(null);setCarried(0);setSheetOpen(false)}
  function chooseOutcome(value:string){setOutcome(value);setEdited(null)}
  const lengthStatus=noteLengthStatus(note.length);
  const ready=checked.length>0&&!!actualOutcome.trim()&&!!note.trim()&&lengthStatus!=='over';
@@ -42,8 +48,10 @@ export default function CounsellingSession({template,onCopy,onNextPatient}:{temp
   <p className="note-reminder">Only selected points are included. Editing the selections, outcome or details rebuilds this preview.</p>
   <textarea className="note" aria-label="Editable MyPhIS counselling note" value={note} onChange={e=>setEdited(e.target.value)} placeholder="Select the points covered to build your note."/>
   </div>
-  {/* Outcome and Copy are one unit: the foot of the sticky right panel on wide screens, a bar pinned to the bottom of the screen on phones. */}
-  <div className="session-actions">
+  {/* Outcome and Copy are one unit: the foot of the sticky right panel on wide screens, a bar pinned to the bottom of the screen on tablets.
+      On phones and portrait tablets it is hidden until a point is ticked, then a slim bar that opens into a sheet (or always shown, by the pharmacist's choice). */}
+  <div className={`session-actions ${barMode==='always'?'bar-always':'bar-after-tick'} ${checked.length?'has-ticks':'no-ticks'} ${sheetOpen?'sheet-open':'sheet-closed'}`}>
+   <button type="button" className="session-bar-toggle" aria-expanded={sheetOpen} onClick={()=>setSheetOpen(!sheetOpen)}><span className="session-bar-label"><b>Note</b> · {checked.length} {checked.length===1?'point':'points'} ticked</span>{!sheetOpen&&<span className={ready?'session-bar-status ready':'session-bar-status'}>{ready?'Ready to copy':lengthStatus==='over'?'Note too long':'Outcome needed'}</span>}<ChevronUp className="session-bar-chevron" size={18} aria-hidden="true"/><span className="sr-only">{sheetOpen?'Hide note actions':'Show outcome and Copy'}</span></button>
    <div className={`session-outcome ${!outcome?'required-missing':'required-complete'}`}>
     <div className="session-step-head"><span id="outcome-heading">Counselling outcome <strong className="required-star">*</strong></span></div>
     <div className="outcome-choices" role="radiogroup" aria-label="Counselling outcome (required)">{outcomeChoices(template).map((s:string)=><button key={s} type="button" role="radio" aria-checked={outcome===s} title={s==='Other'?'Describe another outcome':s} className={outcome===s?'outcome-choice selected':'outcome-choice'} onClick={()=>chooseOutcome(s)}>{outcomeLabel(s)}</button>)}</div>
@@ -54,6 +62,7 @@ export default function CounsellingSession({template,onCopy,onNextPatient}:{temp
    <button className="primary copy-note" disabled={!ready} onClick={copyNote}>Copy reviewed note</button>
    <p className={ready?'session-hint':'session-hint waiting'}>{hint}</p>
    {copied&&onNextPatient&&<button className="text-button next-patient" onClick={nextPatient}>Start next patient: clear ticks and search</button>}
+   <div className="note-bar-setting" role="group" aria-label="Note bar"><span>Note bar</span>{[['after-tick','Show after first tick'],['always','Always show']].map(([mode,label])=><button key={mode} type="button" className={barMode===mode?'note-bar-option selected':'note-bar-option'} aria-pressed={barMode===mode} onClick={()=>chooseBarMode(mode)}>{label}</button>)}</div>
   </div>
   </div>
  </div>
